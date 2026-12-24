@@ -1,0 +1,16 @@
+\begin{tabular}{@{}p{37mm}cccc@{}}
+\toprule
+ & \multicolumn{2}{c}{Confirmation set (3 seeds)} & \multicolumn{2}{c}{Test set} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Category & All errors, n (\%) & Worsened, n (\%) & All errors, n (\%) & Worsened, n (\%) \\
+\midrule
+\raggedright No parsable answer & 3353 (6.6) & 183 (4.6) & 1081 (6.5) & 66 (4.8) \\
+\raggedright Pattern lookup not executed & 5836 (11.6) & 1 (0.0) & 1917 (11.5) & 0 (0.0) \\
+\raggedright Lookup found no matching disease & 4848 (9.6) & 0 (0.0) & 1579 (9.5) & 0 (0.0) \\
+\raggedright Gold syndrome among candidates but not selected & 13527 (26.8) & 1288 (32.4) & 4487 (26.9) & 440 (32.3) \\
+\raggedright Wrong disease retrieved (gold syndrome exists under the recorded disease) & 9120 (18.1) & 1168 (29.3) & 3093 (18.6) & 374 (27.5) \\
+\raggedright Knowledge gap (gold syndrome absent even under the recorded disease) & 13798 (27.3) & 1340 (33.7) & 4495 (27.0) & 481 (35.3) \\
+\midrule
+Total & 50482 (100) & 3980 (100) & 16652 (100) & 1361 (100) \\
+\bottomrule
+\end{tabular}

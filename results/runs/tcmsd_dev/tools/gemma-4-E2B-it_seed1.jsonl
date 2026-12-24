@@ -1,0 +1,347 @@
+{"i": 0, "answer": "气不摄血证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "上消化道出血", "western_name": "上消化道出血"}}]}
+{"i": 1, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "气血瘀滞"}}]}
+{"i": 2, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "心脉痹阻"}}, {"name": "bingzheng_fenxing", "args": {"disease": "气滞血瘀证"}}]}
+{"i": 3, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "心脉痹阻病"}}]}
+{"i": 4, "answer": "正虚瘀结证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "腔隙性脑梗塞"}}]}
+{"i": 5, "answer": "痰瘀痹阻证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "冠心病"}}]}
+{"i": 6, "answer": "气血两虚证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "心脉痹阻证"}}, {"name": "zhengsu_hedui", "args": {"elements": ["气虚", "血虚"]}}]}
+{"i": 7, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "心脉痹阻病"}}]}
+{"i": 8, "answer": "痰瘀痹阻证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "冠心病", "western_name": "冠心病"}}]}
+{"i": 9, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "消渴病", "western_name": "2型糖尿病"}}]}
+{"i": 10, "answer": "气虚血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "2型糖尿病性周围神经病"}}]}
+{"i": 11, "answer": "气血亏虚证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "眩晕病"}}]}
+{"i": 12, "answer": "脾肾两虚证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肾虚证", "western_name": "肾虚"}}]}
+{"i": 13, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "心脉痹阻"}}]}
+{"i": 14, "answer": "气血两虚证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "气血两虚证", "western_name": "气血亏虚证"}}, {"name": "bingzheng_fenxing", "args": {"disease": "眩晕病"}}]}
+{"i": 15, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "心脉痹阻"}}]}
+{"i": 16, "answer": "风痰上扰证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "痰瘀痹阻证", "western_name": "脑梗死"}}]}
+{"i": 17, "answer": "痰瘀滞络证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "冠状动脉粥样硬化性心脏病", "western_name": "冠状动脉粥样硬化性心脏病"}}, {"name": "zhengsu_hedui", "args": {"elements": ["气虚", "血瘀"]}}]}
+{"i": 18, "answer": "脾肾两虚证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "脾肾两虚"}}]}
+{"i": 19, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肥厚型心肌病"}}]}
+{"i": 20, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "心脉痹阻"}}, {"name": "bingzheng_fenxing", "args": {"disease": "胸痹心痛病"}}]}
+{"i": 21, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "心绞痛", "western_name": "冠心病心绞痛"}}]}
+{"i": 22, "answer": "痰瘀痹阻证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "冠状动脉粥样硬化性心脏病", "western_name": "冠状动脉粥样硬化性心脏病"}}]}
+{"i": 23, "answer": "气血瘀滞证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "脑梗死"}}]}
+{"i": 24, "answer": "痰浊内蕴证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "胸痹"}}]}
+{"i": 25, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "心绞痛", "western_name": "冠心病心绞痛"}}]}
+{"i": 26, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "心脉痹阻病"}}]}
+{"i": 27, "answer": "痰湿阻滞证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "痰湿痹阻证"}}]}
+{"i": 28, "answer": "气血瘀滞证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "2型糖尿病", "western_name": "2型糖尿病"}}]}
+{"i": 29, "answer": "脾肾两虚证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "脾肾两虚证"}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾", "肾", "虚"]}}]}
+{"i": 30, "answer": "痰瘀痹阻证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "中风", "western_name": "脑梗塞"}}]}
+{"i": 31, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "气血瘀滞证"}}]}
+{"i": 32, "answer": "心肺气虚证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "心肺气虚"}}]}
+{"i": 33, "answer": "痰热壅肺证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "痰热壅肺证", "western_name": "肺部感染"}}]}
+{"i": 34, "answer": "气虚证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "心脉痹阻病"}}, {"name": "bingzheng_fenxing", "args": {"disease": "心肺气虚证"}}]}
+{"i": 35, "answer": "痰蒙清窍证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "脑梗死", "western_name": "脑梗塞"}}]}
+{"i": 36, "answer": "脾肾两虚证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "心脉痹阻证"}}, {"name": "bingzheng_fenxing", "args": {"disease": "心肺气虚证"}}]}
+{"i": 37, "answer": "气虚血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "痰湿阻滞证"}}, {"name": "bingzheng_fenxing", "args": {"disease": "脑梗死"}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾虚", "肾虚"]}}]}
+{"i": 38, "answer": "气血瘀滞证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "气血瘀滞证"}}]}
+{"i": 39, "answer": "气虚血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "脑梗死", "western_name": "脑梗死"}}]}
+{"i": 40, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "心脉痹阻病"}}]}
+{"i": 41, "answer": "气虚血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "冠心病"}}]}
+{"i": 42, "answer": "气虚血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "糖尿病"}}]}
+{"i": 43, "answer": "气血两虚证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "气滞血瘀证"}}]}
+{"i": 44, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "急性心肌梗死", "western_name": "Acute Myocardial Infarction"}}]}
+{"i": 45, "answer": "肺肾气虚证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肺气虚"}}]}
+{"i": 46, "answer": "气虚血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "胸痹心痛病"}}]}
+{"i": 47, "answer": "痰蒙神窍证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "脑梗死", "western_name": "脑梗死"}}]}
+{"i": 48, "answer": "气虚血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "2型糖尿病", "western_name": "2型糖尿病"}}]}
+{"i": 49, "answer": "痰瘀痹阻证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "脑梗死", "western_name": "脑梗死"}}]}
+{"i": 50, "answer": "气虚血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "心绞痛"}}]}
+{"i": 51, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "腰椎间盘突出症"}}]}
+{"i": 52, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "胸痹心痛病", "western_name": "冠心病"}}, {"name": "zhengsu_hedui", "args": {"elements": ["气滞血瘀证"]}}]}
+{"i": 53, "answer": "痰瘀滞络证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "气血瘀滞", "western_name": "（无明确西医病名，主要考虑心脑血管相关症状或慢性病变）"}}]}
+{"i": 54, "answer": "脾肾两虚证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肾虚证"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肝肾亏虚证"}}]}
+{"i": 55, "answer": "脾肾两虚证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肾虚证"}}, {"name": "bingzheng_fenxing", "args": {"disease": "脾肾两虚证"}}]}
+{"i": 56, "answer": "气虚血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "急性左心衰"}}]}
+{"i": 57, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "胸闷病"}}, {"name": "zhengsu_hedui", "args": {"elements": ["气滞", "血瘀"]}}]}
+{"i": 58, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "气滞血瘀证"}}]}
+{"i": 59, "answer": "痰瘀痹阻证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "中风病", "western_name": "脑内出血"}}]}
+{"i": 60, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "高血压脑病"}}]}
+{"i": 61, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "子宫内粘连"}}]}
+{"i": 62, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肛周脓肿"}}]}
+{"i": 63, "answer": "湿热瘀阻证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "湿热蕴结证"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肛肠湿热"}}]}
+{"i": 64, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肛周脓肿"}}]}
+{"i": 65, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "痔疮"}}]}
+{"i": 66, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "痔疾"}}]}
+{"i": 67, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "痔疮"}}]}
+{"i": 68, "answer": "湿热瘀滞证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肛肠湿热"}}]}
+{"i": 69, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肛周脓肿"}}, {"name": "zhengsu_hedui", "args": {"elements": ["气滞", "血瘀"]}}]}
+{"i": 70, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "痔疮"}}]}
+{"i": 71, "answer": "湿热瘀滞证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肛内肿物脱出伴肿痛", "western_name": "肛周肿物脱出"}}]}
+{"i": 72, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肛瘘伴脓肿形成、混合痔"}}, {"name": "zhengsu_hedui", "args": {"elements": ["湿热瘀滞证"]}}]}
+{"i": 73, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "混合痔"}}]}
+{"i": 74, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "痔疾"}}]}
+{"i": 75, "answer": "湿热下注证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肛瘘"}}]}
+{"i": 76, "answer": "湿热瘀滞证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "湿热蕴结证"}}, {"name": "zhengsu_hedui", "args": {"elements": ["湿热", "瘀滞"]}}]}
+{"i": 77, "answer": "湿热瘀阻证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "痔疾"}}]}
+{"i": 78, "answer": "湿热蕴结证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肾虚证"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肾虚证"}}]}
+{"i": 79, "answer": "湿热蕴结证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肛内肿物脱出"}}]}
+{"i": 80, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肛旁肿痛"}}]}
+{"i": 81, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "混合痔"}}]}
+{"i": 82, "answer": "湿热瘀滞证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "湿热蕴结证"}}]}
+{"i": 83, "answer": "气血瘀滞证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肛周疾病"}}]}
+{"i": 84, "answer": "湿热瘀阻证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "湿热蕴结证"}}]}
+{"i": 85, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "混合痔"}}]}
+{"i": 86, "answer": "湿热瘀滞证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肛肠疾病"}}]}
+{"i": 87, "answer": "湿热下注证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肛瘘"}}]}
+{"i": 88, "answer": "湿热瘀阻证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肛门湿热证"}}]}
+{"i": 89, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "混合痔、脱肛", "western_name": "混合痔、脱肛"}}]}
+{"i": 90, "answer": "痰瘀滞络证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "痔疾"}}, {"name": "zhengsu_hedui", "args": {"elements": ["痰", "瘀", "滞", "络"]}}]}
+{"i": 91, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "混合痔"}}]}
+{"i": 92, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "混合痔嵌顿、脱肛"}}]}
+{"i": 93, "answer": "湿热瘀滞证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肛肠湿热蕴结证"}}, {"name": "zhengsu_hedui", "args": {"elements": ["湿热", "瘀滞"]}}]}
+{"i": 94, "answer": "湿热瘀滞证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肛周肿物病"}}]}
+{"i": 95, "answer": "肝胃郁热证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "2型糖尿病"}}]}
+{"i": 96, "answer": "湿热瘀阻证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "湿热瘀阻证"}}]}
+{"i": 97, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "混合痔"}}]}
+{"i": 98, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "痔疾"}}, {"name": "zhengsu_hedui", "args": {"elements": ["气滞血瘀证"]}}]}
+{"i": 99, "answer": "脾虚湿蕴证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "脾虚湿蕴证"}}]}
+{"i": 100, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "气滞血瘀证"}}]}
+{"i": 101, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肛瘘伴脓肿形成、混合痔", "western_name": "肛瘘伴脓肿形成、混合痔"}}]}
+{"i": 102, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "混合痔术后出血"}}]}
+{"i": 103, "answer": "湿热瘀滞证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肛周脓肿"}}]}
+{"i": 104, "answer": "湿热蕴结证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "大肠疾病"}}]}
+{"i": 105, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "混合痔"}}]}
+{"i": 106, "answer": "湿热下注证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "混合痔"}}]}
+{"i": 107, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "混合痔"}}]}
+{"i": 108, "answer": "湿热瘀滞证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肛周脓肿"}}]}
+{"i": 109, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "混合痔"}}]}
+{"i": 110, "answer": "湿热下注证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "混合痔"}}]}
+{"i": 111, "answer": "湿热下注证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "痔疮"}}]}
+{"i": 112, "answer": "肝肾亏虚证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "膜性肾病", "western_name": "Membranous Nephropathy"}}]}
+{"i": 113, "answer": "脾肾两虚证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肾虚水泛证"}}]}
+{"i": 114, "answer": "湿热瘀滞证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "脑梗塞", "western_name": "脑梗塞"}}]}
+{"i": 115, "answer": "湿热蕴结证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "水肿病"}}]}
+{"i": 116, "answer": "阴虚血热证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "狼疮性肾炎", "western_name": "系统性红斑狼疮"}}]}
+{"i": 117, "answer": "脾肾两虚证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肾虚证", "western_name": "慢性肾功能不全"}}]}
+{"i": 118, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "子宫肉瘤病"}}]}
+{"i": 119, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "十二指肠癌", "western_name": "十二指肠癌"}}]}
+{"i": 120, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "小细胞肺癌"}}]}
+{"i": 121, "answer": "痰瘀滞络证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "胆管癌"}}]}
+{"i": 122, "answer": "痰瘀痹阻证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肺部占位"}}]}
+{"i": 123, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "卵巢癌", "western_name": "卵巢癌"}}]}
+{"i": 124, "answer": "瘀血阻络证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "直肠癌"}}]}
+{"i": 125, "answer": "痰热壅肺证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肺癌"}}]}
+{"i": 126, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "鼻咽癌"}}]}
+{"i": 127, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "卵巢癌"}}]}
+{"i": 128, "answer": "痰瘀互结证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "胆管腺癌"}}]}
+{"i": 129, "answer": "瘀血阻滞证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "胰腺癌", "western_name": "胰腺癌"}}]}
+{"i": 130, "answer": "痰瘀痹阻证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "子宫内膜癌", "western_name": "宫颈癌/宫内癌"}}]}
+{"i": 131, "answer": "气阴两虚证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肺癌术后乏力加重"}}]}
+{"i": 132, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肺癌", "western_name": "肺腺癌"}}]}
+{"i": 133, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "腰痛病"}}]}
+{"i": 134, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "颈背痛伴头晕视物旋转"}}]}
+{"i": 135, "answer": "阴虚血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "绝经后子宫内膜增厚"}}]}
+{"i": 136, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肱骨外科颈骨折"}}, {"name": "zhengsu_hedui", "args": {"elements": ["气滞", "血瘀"]}}]}
+{"i": 137, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "股骨骨折"}}, {"name": "zhengsu_hedui", "args": {"elements": ["瘀血阻络"]}}]}
+{"i": 138, "answer": "痰瘀痹阻证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "腰痛痹阻病"}}]}
+{"i": 139, "answer": "痰瘀滞络证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "皮肤赘生物"}}]}
+{"i": 140, "answer": "痰瘀痹阻证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "手部麻痹"}}]}
+{"i": 141, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "卵巢肿物"}}]}
+{"i": 142, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "带状疱疹"}}]}
+{"i": 143, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "骨折病", "western_name": "左侧股骨颈骨折"}}]}
+{"i": 144, "answer": "瘀血阻络证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "跟腱损伤"}}]}
+{"i": 145, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "髋关节脱位痹症"}}]}
+{"i": 146, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肩袖损伤"}}]}
+{"i": 147, "answer": "风痰瘀阻证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "外伤后痹痛"}}]}
+{"i": 148, "answer": "气血瘀滞证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "宫颈病变"}}]}
+{"i": 149, "answer": "湿热瘀阻证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "湿热瘀阻证"}}]}
+{"i": 150, "answer": "湿热瘀滞证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "湿热蕴结"}}, {"name": "bingzheng_fenxing", "args": {"disease": "湿热瘀滞证"}}]}
+{"i": 151, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "子宫内膜异位症/卵巢囊肿"}}]}
+{"i": 152, "answer": "瘀血阻络证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "子宫肌瘤"}}]}
+{"i": 153, "answer": "肝肾亏虚证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "腰痛病"}}]}
+{"i": 154, "answer": "湿热瘀阻证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "盆腔炎"}}]}
+{"i": 155, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "股骨颈骨折病"}}]}
+{"i": 156, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "气滞血瘀证"}}]}
+{"i": 157, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "气血瘀滞证"}}]}
+{"i": 158, "answer": "瘀血阻络证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "挫伤"}}]}
+{"i": 159, "answer": "肝肾亏虚证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肝肾亏虚"}}]}
+{"i": 160, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "子宫肌瘤"}}]}
+{"i": 161, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "右肩关节脱位"}}]}
+{"i": 162, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "骨折", "western_name": "骨折"}}, {"name": "zhengsu_hedui", "args": {"elements": ["瘀血阻络证"]}}]}
+{"i": 163, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "子宫肌瘤"}}]}
+{"i": 164, "answer": "气虚血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "冠心病", "western_name": "冠心病"}}]}
+{"i": 165, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "骨折", "western_name": "粉碎性骨折"}}]}
+{"i": 166, "answer": "湿热瘀阻证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "盆腔炎"}}]}
+{"i": 167, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "子宫内膜息肉"}}]}
+{"i": 168, "answer": "湿热瘀阻证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "湿热蕴结证"}}]}
+{"i": 169, "answer": "脾虚湿盛证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "脾虚湿盛证"}}]}
+{"i": 170, "answer": "湿热蕴结证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "湿疹"}}]}
+{"i": 171, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "气滞血瘀证"}}]}
+{"i": 172, "answer": "痰瘀痹阻证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "脑梗死", "western_name": "脑梗死"}}]}
+{"i": 173, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "气滞血瘀证"}}]}
+{"i": 174, "answer": "痰瘀痹阻证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "脑梗死", "western_name": "脑梗死"}}]}
+{"i": 175, "answer": "痰瘀滞络证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "痰瘀痹阻证"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肝郁脾虚证"}}]}
+{"i": 176, "answer": "痰瘀滞络证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "脑梗死", "western_name": "脑梗死"}}]}
+{"i": 177, "answer": "痰瘀痹阻证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "痰湿阻滞"}}]}
+{"i": 178, "answer": "气血亏虚证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "眩晕病"}}]}
+{"i": 179, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肢体痹阻"}}]}
+{"i": 180, "answer": "痰蒙清窍证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "脑梗死", "western_name": "脑梗死"}}]}
+{"i": 181, "answer": "气虚血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "脑梗塞病"}}]}
+{"i": 182, "answer": "气血瘀滞证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "中风病", "western_name": "脑梗死/脑卒中"}}]}
+{"i": 183, "answer": "气血瘀滞证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "中风病", "western_name": "脑出血"}}]}
+{"i": 184, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肢体麻痹"}}]}
+{"i": 185, "answer": "气血瘀滞证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "气血瘀滞"}}]}
+{"i": 186, "answer": "气虚血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "气血瘀滞"}}]}
+{"i": 187, "answer": "气虚血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "脑梗死"}}]}
+{"i": 188, "answer": "痰瘀痹阻证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "痰瘀痹阻证"}}]}
+{"i": 189, "answer": "痰瘀痹阻证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "中风病", "western_name": "急性脑干梗死"}}]}
+{"i": 190, "answer": "痰瘀痹阻证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "中风病", "western_name": "脑梗死"}}]}
+{"i": 191, "answer": "气虚血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "脑出血"}}]}
+{"i": 192, "answer": "湿热瘀滞证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "输卵管积水"}}]}
+{"i": 193, "answer": "痰瘀滞络证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "输卵管积水"}}]}
+{"i": 194, "answer": "湿热瘀阻证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "输卵管梗阻"}}]}
+{"i": 195, "answer": "湿热瘀阻证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "宫颈嵌顿", "western_name": "Intrauterine device impaction"}}]}
+{"i": 196, "answer": "湿热瘀阻证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "双侧输卵管梗阻"}}]}
+{"i": 197, "answer": "湿热瘀阻证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "输卵管积水"}}]}
+{"i": 198, "answer": "气血瘀滞证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "心力衰竭", "western_name": "心功能IV级"}}]}
+{"i": 199, "answer": "气虚血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "心力衰竭", "western_name": "左心衰竭"}}]}
+{"i": 200, "answer": "痰瘀痹阻证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "心力衰竭", "western_name": "心力衰竭"}}]}
+{"i": 201, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "急性心肌梗死", "western_name": "急性心肌梗死"}}]}
+{"i": 202, "answer": "风热犯肺证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "慢性阻塞性肺疾病", "western_name": "COPD"}}]}
+{"i": 203, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "心脉痹阻病"}}, {"name": "zhengsu_hedui", "args": {"elements": ["气滞", "血瘀", "肝郁", "脾虚"]}}]}
+{"i": 204, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "心脉痹阻病"}}]}
+{"i": 205, "answer": "湿热瘀阻证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "银屑病关节炎"}}]}
+{"i": 206, "answer": "湿热瘀阻证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "湿热蕴结证", "western_name": "泌尿系统感染"}}]}
+{"i": 207, "answer": "肝胃气滞证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肝胃气滞"}}]}
+{"i": 208, "answer": "湿热瘀滞证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "湿热蕴结证"}}]}
+{"i": 209, "answer": "肝胃气滞证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "胃炎"}}]}
+{"i": 210, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肝胃气滞证"}}]}
+{"i": 211, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肝胃气滞"}}]}
+{"i": 212, "answer": "脾胃气虚证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "脾胃气虚证"}}]}
+{"i": 213, "answer": "肝胃气滞证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肝胃气滞"}}]}
+{"i": 214, "answer": "肝胃气滞证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "胃病"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肝胃郁热证"}}]}
+{"i": 215, "answer": "痰湿证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肥胖症"}}]}
+{"i": 216, "answer": "肝胃郁热证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肝胃郁热"}}]}
+{"i": 217, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肝胃气滞证"}}]}
+{"i": 218, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "脾胃虚弱"}}]}
+{"i": 219, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肝胃气滞证"}}]}
+{"i": 220, "answer": "脾胃虚寒证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "脾胃虚弱证"}}]}
+{"i": 221, "answer": "肝胃郁热证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肝胃郁热证"}}]}
+{"i": 222, "answer": "肝胃郁热证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肝胃郁热"}}]}
+{"i": 223, "answer": "热毒蕴结证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "急性胰腺炎"}}]}
+{"i": 224, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "气滞血瘀证"}}]}
+{"i": 225, "answer": "痰热内扰证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "脑出血", "western_name": "脑出血"}}]}
+{"i": 226, "answer": "气虚血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "脑出血"}}]}
+{"i": 227, "answer": "痰瘀痹阻证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "中风"}}]}
+{"i": 228, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "脑梗塞", "western_name": "脑梗塞"}}, {"name": "zhengsu_hedui", "args": {"elements": ["气滞", "血瘀"]}}]}
+{"i": 229, "answer": "脾虚湿盛证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "脾肾两虚证"}}, {"name": "bingzheng_fenxing", "args": {"disease": "脾虚湿盛证"}}]}
+{"i": 230, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "膝关节骨关节炎"}}]}
+{"i": 231, "answer": "痰瘀痹阻证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "膝关节疼痛"}}]}
+{"i": 232, "answer": "湿热瘀滞证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "类风湿关节炎", "western_name": "Rheumatoid Arthritis"}}, {"name": "zhengsu_hedui", "args": {"elements": ["湿热瘀阻证"]}}]}
+{"i": 233, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "膝关节痹痛"}}, {"name": "bingzheng_fenxing", "args": {"disease": "气滞血瘀证"}}]}
+{"i": 234, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "颈椎病"}}]}
+{"i": 235, "answer": "肝肾亏虚证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肝肾亏虚"}}]}
+{"i": 236, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "腰椎间盘突出症", "western_name": "腰椎间盘突出症"}}]}
+{"i": 237, "answer": "痰湿蒙窍证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "痰湿蒙窍证"}}]}
+{"i": 238, "answer": "脾肾两虚证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肾虚"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肾虚"}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾", "肾"]}}]}
+{"i": 239, "answer": "湿热下注证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "混合痔"}}]}
+{"i": 240, "answer": "湿热瘀阻证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "湿热蕴结"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肝郁血瘀证"}}]}
+{"i": 241, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肛肠疾病"}}]}
+{"i": 242, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肛肠疾病"}}]}
+{"i": 243, "answer": "湿热蕴结证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肛肠疾病"}}]}
+{"i": 244, "answer": "湿热瘀滞证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肛肠肿痛"}}]}
+{"i": 245, "answer": "湿热瘀滞证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肛肠肿痛"}}]}
+{"i": 246, "answer": "湿热蕴结证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "湿热蕴结证"}}]}
+{"i": 247, "answer": "湿热瘀阻证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肛周脓肿"}}]}
+{"i": 248, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肛旁肿痛"}}]}
+{"i": 249, "answer": "湿热瘀滞证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肛肠湿热"}}]}
+{"i": 250, "answer": "风热犯肺证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "慢性阻塞性肺疾病"}}]}
+{"i": 251, "answer": "痰热壅肺证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肺癌", "western_name": "鳞状细胞癌"}}]}
+{"i": 252, "answer": "气阴两虚证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肺癌"}}]}
+{"i": 253, "answer": "风热犯肺证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "慢性阻塞性肺病", "western_name": "COPD"}}]}
+{"i": 254, "answer": "痰湿阻滞证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "左上肺占位", "western_name": "磨玻璃结节"}}, {"name": "zhengsu_hedui", "args": {"elements": ["痰湿", "阻滞"]}}]}
+{"i": 255, "answer": "痰湿蕴肺证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "慢阻肺"}}]}
+{"i": 256, "answer": "痰热壅肺证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肺癌"}}]}
+{"i": 257, "answer": "风热犯肺证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "慢性阻塞性肺疾病", "western_name": "COPD"}}]}
+{"i": 258, "answer": "肺阴虚证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肺癌"}}]}
+{"i": 259, "answer": "风热犯肺证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "慢性阻塞性肺疾病", "western_name": "COPD"}}]}
+{"i": 260, "answer": "风热犯肺证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "慢性阻塞性肺疾病"}}]}
+{"i": 261, "answer": "风热犯肺证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "慢性阻塞性肺疾病"}}]}
+{"i": 262, "answer": "风热犯肺证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "慢性阻塞性肺疾病"}}]}
+{"i": 263, "answer": "风热犯肺证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "慢性阻塞性肺疾病", "western_name": "COPD"}}]}
+{"i": 264, "answer": "风热犯肺证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "慢性阻塞性肺疾病"}}]}
+{"i": 265, "answer": "痰瘀痹阻证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肺间质纤维化"}}]}
+{"i": 266, "answer": "脾肾两虚证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "子宫脱垂", "western_name": "Uterine prolapse"}}]}
+{"i": 267, "answer": "肝胃气滞证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "慢性胃炎"}}]}
+{"i": 268, "answer": "气血两虚证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "糖尿病", "western_name": "2型糖尿病"}}]}
+{"i": 269, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "子宫内粘连"}}]}
+{"i": 270, "answer": "气虚血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "月经不调"}}]}
+{"i": 271, "answer": "阴虚火旺证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "女性更年期综合征", "western_name": "Menopausal Syndrome"}}]}
+{"i": 272, "answer": "气虚血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "宫内早孕"}}, {"name": "bingzheng_fenxing", "args": {"disease": "气血瘀滞证"}}]}
+{"i": 273, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肝占位", "western_name": "肝占位"}}]}
+{"i": 274, "answer": "气血瘀滞证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "妊娠相关不适"}}]}
+{"i": 275, "answer": "痰湿中阻证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "眩晕病"}}]}
+{"i": 276, "answer": "痰湿中阻证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "眩晕病"}}]}
+{"i": 277, "answer": "痰瘀痹阻证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "脑梗死"}}]}
+{"i": 278, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "头晕病"}}]}
+{"i": 279, "answer": "脾肾两虚证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "眩晕病"}}]}
+{"i": 280, "answer": "脾胃气虚证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "脾胃气虚"}}]}
+{"i": 281, "answer": "脾肾两虚证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "脾肾两虚证"}}]}
+{"i": 282, "answer": "痰湿蕴肺证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肺部慢性炎症"}}, {"name": "zhengsu_hedui", "args": {"elements": ["痰", "湿", "肺"]}}]}
+{"i": 283, "answer": "风痰入络证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "慢性咳嗽咳痰病"}}]}
+{"i": 284, "answer": "痰浊蒙窍证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "胸痹"}}]}
+{"i": 285, "answer": "气血两虚证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "甲状腺炎", "western_name": "自身免疫性甲状腺炎"}}]}
+{"i": 286, "answer": "脾肾气虚证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "桥本甲状腺炎", "western_name": "桥本甲状腺炎"}}]}
+{"i": 287, "answer": "痰湿证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "2型糖尿病", "western_name": "2型糖尿病"}}]}
+{"i": 288, "answer": "气阴亏虚证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "消渴病", "western_name": "2型糖尿病"}}]}
+{"i": 289, "answer": "痰湿证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "2型糖尿病性肾病"}}]}
+{"i": 290, "answer": "气阴两虚证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "2型糖尿病", "western_name": "2型糖尿病"}}]}
+{"i": 291, "answer": "阴虚津亏证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "干燥综合征"}}]}
+{"i": 292, "answer": "脾肾两虚证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "糖尿病"}}, {"name": "zhengsu_hedui", "args": {"elements": ["痰湿"]}}]}
+{"i": 293, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "心脉痹阻病"}}]}
+{"i": 294, "answer": "脾肾两虚证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "糖尿病", "western_name": "2型糖尿病/糖尿病性周围神经病"}}]}
+{"i": 295, "answer": "痰火扰心证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肝郁不寐"}}]}
+{"i": 296, "answer": "脾肾两虚证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "糖尿病"}}]}
+{"i": 297, "answer": "气血两虚证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "眩晕病"}}]}
+{"i": 298, "answer": "痰瘀互结证、阴虚阳亢证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "高血压病", "western_name": "高血压"}}]}
+{"i": 299, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "高血压亚急症"}}]}
+{"i": 300, "answer": "痰瘀痹阻证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "多发性脑梗死"}}]}
+{"i": 301, "answer": "痰蒙清窍证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "脑梗死", "western_name": "脑梗死"}}]}
+{"i": 302, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "十二指肠溃疡"}}]}
+{"i": 303, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "心律失常"}}]}
+{"i": 304, "answer": "肝胃气滞证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肝胃气滞"}}]}
+{"i": 305, "answer": "脾胃气虚证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "慢性胃炎"}}]}
+{"i": 306, "answer": "气虚血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "气血瘀滞证"}}]}
+{"i": 307, "answer": "痰瘀互结证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肝郁气滞证", "western_name": "高血压病"}}]}
+{"i": 308, "answer": "气血亏虚证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "颤证"}}]}
+{"i": 309, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "气滞血瘀证"}}]}
+{"i": 310, "answer": "痰湿证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "眩晕病"}}]}
+{"i": 311, "answer": "肝胃郁热证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "慢性胃炎"}}]}
+{"i": 312, "answer": "痰瘀痹阻证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "神经内分泌癌", "western_name": "神经内分泌癌"}}]}
+{"i": 313, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "银屑病"}}]}
+{"i": 314, "answer": "阴虚血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "阴虚血瘀证"}}, {"name": "zhengsu_hedui", "args": {"elements": ["阴虚", "血瘀"]}}]}
+{"i": 315, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "气滞血瘀证"}}]}
+{"i": 316, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "脑梗死", "western_name": "脑梗死"}}]}
+{"i": 317, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "宫颈癌"}}]}
+{"i": 318, "answer": "痰湿证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肥胖症"}}]}
+{"i": 319, "answer": "肝胃气滞证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "慢性胃炎", "western_name": "慢性胃炎"}}]}
+{"i": 320, "answer": "脾胃气虚证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "慢性胃炎", "western_name": "Chronic Gastritis"}}]}
+{"i": 321, "answer": "脾胃气虚证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "脾胃气虚", "western_name": "消化不良/营养不良"}}]}
+{"i": 322, "answer": "脾胃湿热证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肠炎"}}]}
+{"i": 323, "answer": "脾胃虚弱证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "妊娠剧吐", "western_name": "妊娠期并发症"}}]}
+{"i": 324, "answer": "湿热阻络证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "类风湿关节炎", "western_name": "类风湿关节炎"}}]}
+{"i": 325, "answer": "湿热阻络证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "类风湿关节炎"}}]}
+{"i": 326, "answer": "心血虚证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "zhengsu_hedui", "args": {"elements": ["气虚", "血虚"]}}, {"name": "bingzheng_fenxing", "args": {"disease": "心脉痹阻证"}}, {"name": "bingzheng_fenxing", "args": {"disease": "心血虚证"}}]}
+{"i": 327, "answer": "气虚血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "丘脑出血后遗症"}}]}
+{"i": 328, "answer": "气虚不摄证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "脑血管畸形出血"}}]}
+{"i": 329, "answer": "气虚血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "脑出血"}}]}
+{"i": 330, "answer": "痰瘀互结证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "高血压"}}]}
+{"i": 331, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肩关节周围炎"}}]}
+{"i": 332, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "带状疱疹"}}]}
+{"i": 333, "answer": "热毒蕴结证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "紫癜病"}}]}
+{"i": 334, "answer": "肝胆湿热证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肝胆湿热"}}, {"name": "bingzheng_fenxing", "args": {"disease": "肝胆结石病"}}]}
+{"i": 335, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "气滞血瘀证"}}]}
+{"i": 336, "answer": "风热伤络证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "头晕耳鸣病"}}]}
+{"i": 337, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "风湿痹阻"}}]}
+{"i": 338, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "带状疱疹", "western_name": "Herpes Zoster"}}]}
+{"i": 339, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "混合痔"}}]}
+{"i": 340, "answer": "脾虚湿蕴证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "溃疡性结肠炎"}}]}
+{"i": 341, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "痹症"}}]}
+{"i": 342, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "紫癜"}}]}
+{"i": 343, "answer": "气滞血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "便秘"}}]}
+{"i": 344, "answer": "阴虚血瘀证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "绝经后阴虚"}}]}
+{"i": 345, "answer": "气血瘀滞证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "关节痹痛"}}]}
+{"i": 346, "answer": "湿热蕴结证", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证型"}}, {"name": "bingzheng_fenxing", "args": {"disease": "湿疹"}}]}

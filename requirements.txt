@@ -1,0 +1,7 @@
+numpy==2.5.3
+scipy==1.18.1
+matplotlib==3.11.2
+# analysis/supervised.py only
+scikit-learn==1.9.1
+# scripts/run.py with --mode raw only
+transformers==5.17.0

@@ -1,0 +1,3 @@
+model,cases,zero_shot_correct,lookup_correct,gain_lo,gain_hi
+qwen3.8-max-0902,347,149,174,0.023,0.121
+deepseek-v4-pro,347,130,177,0.092,0.182

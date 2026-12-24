@@ -1,0 +1,400 @@
+{"i": 0, "answer": "{\"out\": [\"脾\", \"肾\", \"气虚\"], \"prob\": [0.85, 0.85, 0.85]}", "calls": []}
+{"i": 1, "answer": "{\n  \"out\": [\"热\", \"气滞\"],\n  \"prob\": [0.90, 0.85]\n}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 2, "answer": "{\"out\": [\"痰\", \"湿\", \"热\"], \"prob\": [0.85, 0.85, 0.85]}", "calls": []}
+{"i": 3, "answer": "{\"out\": [\"脾\", \"肾\"], \"prob\": [0.85, 0.85]}", "calls": []}
+{"i": 4, "answer": "{\"out\": [\"热\", \"湿\", \"气虚\"], \"prob\": [0.85, 0.85, 0.85]}", "calls": []}
+{"i": 5, "answer": "{\"out\": [\"湿\", \"热\"], \"prob\": [0.95, 0.95]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["痰", "湿", "热", "气滞"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾", "气虚"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "肝", "肾", "脾", "血瘀", "阳虚"]}}]}
+{"i": 6, "answer": "{\"out\": [\"心\", \"肝\", \"湿\", \"气滞\", \"气虚\"], \"prob\": [0.85, 0.85, 0.85, 0.85, 0.85]}", "calls": []}
+{"i": 7, "answer": "{\"out\": [\"痰\", \"气滞\"], \"prob\": [0.94, 0.93]}", "calls": []}
+{"i": 8, "answer": "{\n  \"out\": [\"血瘀\", \"气虚\"],\n  \"prob\": [0.93, 0.86]\n}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "痰", "血瘀", "气虚"]}}]}
+{"i": 9, "answer": "{\"out\": [\"脾\", \"气虚\"], \"prob\": [0.95, 0.95]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾", "气虚"]}}]}
+{"i": 10, "answer": "{\"out\": [\"痰\",\"湿\"], \"prob\": [0.95, 0.80]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["痰", "湿"]}}]}
+{"i": 11, "answer": "{\"out\": [\"肾\", \"气滞\"], \"prob\": [0.90, 0.80]}", "calls": []}
+{"i": 12, "answer": "{\"out\": [\"心\", \"热\"], \"prob\": [0.92, 0.89]}", "calls": []}
+{"i": 13, "answer": "{\n  \"out\": [\"气滞\", \"血瘀\"],\n  \"prob\": [0.75, 0.95]\n}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["气滞", "血瘀"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾"]}}]}
+{"i": 14, "answer": "{\"out\": [\"肾\"], \"prob\": [0.85]}", "calls": []}
+{"i": 15, "answer": "{\"out\":[\"肾\",\"气虚\"],\"prob\":[0.95,0.80]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["肾", "气虚"]}}]}
+{"i": 16, "answer": "{\"out\":[\"心\",\"气虚\"],\"prob\":[0.93,0.87]}", "calls": []}
+{"i": 17, "answer": "{\"out\": [\"心\", \"痰\", \"湿\", \"气虚\"], \"prob\": [0.85, 0.90, 0.90, 0.70]}", "calls": []}
+{"i": 18, "answer": "{\"out\": [\"心\", \"肝\", \"气滞\"], \"prob\": [0.85, 0.85, 0.85]}", "calls": []}
+{"i": 19, "answer": "{\"out\": [\"气虚\", \"血瘀\"], \"prob\": [0.85, 0.78]}", "calls": []}
+{"i": 20, "answer": "{\"out\": [\"肾\", \"血瘀\"], \"prob\": [0.88, 0.86]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["血瘀", "气虚"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 21, "answer": "{\"out\": [\"心\",\"脾\",\"肝\",\"气滞\",\"气虚\",\"热\"], \"prob\": [0.9, 0.8, 0.8, 0.78, 0.77, 0.75]}", "calls": []}
+{"i": 22, "answer": "{\"out\":[\"心\",\"脾\",\"肾\",\"痰\",\"气虚\",\"阳虚\"],\"prob\":[0.95,0.85,0.95,0.80,0.90,0.75]}", "calls": []}
+{"i": 23, "answer": "{\n  \"out\": [\"湿\",\"热\",\"血瘀\",\"气滞\",\"气虚\"],\n  \"prob\": [0.91, 0.90, 0.85, 0.90, 0.80]\n}", "calls": []}
+{"i": 24, "answer": "{\"out\": [\"心\", \"脾\"], \"prob\": [0.85, 0.80]}", "calls": []}
+{"i": 25, "answer": "{\"out\": [\"心\", \"肝\"], \"prob\": [0.85, 0.85]}", "calls": []}
+{"i": 26, "answer": "{\"out\": [\"热\", \"气滞\", \"血瘀\", \"气虚\"], \"prob\": [0.90, 0.90, 0.85, 0.80]}", "calls": []}
+{"i": 27, "answer": "{\n  \"out\": [\"湿\", \"气滞\", \"气虚\"],\n  \"prob\": [0.85, 0.85, 0.85]\n}", "calls": []}
+{"i": 28, "answer": "{\"out\": [\"心\", \"肾\", \"湿\", \"血瘀\"], \"prob\": [0.9, 0.85, 0.8, 0.75]}", "calls": []}
+{"i": 29, "answer": "{\"out\":[\"气虚\",\"肾\"],\"prob\":[0.96,0.95]}", "calls": []}
+{"i": 30, "answer": "{\"out\": [\"血瘀\", \"湿\"], \"prob\": [0.90, 0.80]}", "calls": []}
+{"i": 31, "answer": "{\"out\": [\"心\", \"脾\"], \"prob\": [0.90, 0.80]}", "calls": []}
+{"i": 32, "answer": "{\"out\": [\"阳虚\"], \"prob\": [0.95]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 33, "answer": "{\"out\": [\"脾\", \"气虚\"], \"prob\": [0.95, 0.90]}", "calls": []}
+{"i": 34, "answer": "{\"out\": [\"痰\", \"气虚\"], \"prob\": [0.95, 0.95]}", "calls": []}
+{"i": 35, "answer": "{\"out\": [\"脾\"], \"prob\": [0.85]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾", "气虚"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["湿"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 36, "answer": "{\"out\": [\"气虚\", \"阳虚\"], \"prob\": [0.90, 0.85]}", "calls": []}
+{"i": 37, "answer": "{\"out\": [\"热\", \"气滞\"], \"prob\": [0.95, 0.55]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["热", "气滞", "血瘀"]}}]}
+{"i": 38, "answer": "{\"out\": [\"气滞\", \"湿\"], \"prob\": [0.95, 0.6]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["湿", "热", "气滞"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["肾"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["气虚"]}}]}
+{"i": 39, "answer": "{\"out\": [\"气虚\", \"湿\"], \"prob\": [0.9, 0.85]}", "calls": []}
+{"i": 40, "answer": "{\"out\": [\"痰\", \"气虚\"], \"prob\": [0.94, 0.86]}", "calls": []}
+{"i": 41, "answer": "{\"out\": [\"痰\", \"气虚\"], \"prob\": [0.9, 0.85]}", "calls": []}
+{"i": 42, "answer": "{\"out\": [\"脾\", \"气虚\", \"湿\"], \"prob\": [0.95, 0.95, 0.85]}", "calls": []}
+{"i": 43, "answer": "{\"out\": [\"心\", \"肾\"], \"prob\": [0.85, 0.85]}", "calls": []}
+{"i": 44, "answer": "{\"out\": [\"心\", \"肾\"], \"prob\": [0.95, 0.85]}", "calls": []}
+{"i": 45, "answer": "{\"out\": [\"脾\", \"气虚\"], \"prob\": [0.85, 0.85]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 46, "answer": "{\"out\": [\"肾\", \"血瘀\", \"气虚\"], \"prob\": [0.95, 0.80, 0.95]}", "calls": []}
+{"i": 47, "answer": "{\"out\":[\"心\",\"脾\"],\"prob\":[0.90,0.80]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["湿"]}}]}
+{"i": 48, "answer": "{\n  \"out\": [\"心\",\"脾\",\"肝\",\"气滞\",\"湿\",\"气虚\"],\n  \"prob\": [0.55, 0.85, 0.70, 0.85, 0.75, 0.80]\n}", "calls": []}
+{"i": 49, "answer": "{\"out\": [\"肾\"], \"prob\": [0.95, 0.95]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["肾", "气虚"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "阳虚"]}}]}
+{"i": 50, "answer": "{\"out\": [\"气虚\"], \"prob\": [0.90]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾", "气滞"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 51, "answer": "{\"out\": [\"湿\", \"热\"], \"prob\": [0.95, 0.95]}", "calls": []}
+{"i": 52, "answer": "{\"out\": [\"热\", \"气滞\"], \"prob\": [0.95, 0.80]}", "calls": []}
+{"i": 53, "answer": "{\"out\": [\"心\", \"肾\"], \"prob\": [0.95, 0.95]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "肾"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 54, "answer": "{\"out\": [\"脾\"], \"prob\": [0.9]}", "calls": []}
+{"i": 55, "answer": "{\"out\": [\"心\", \"脾\"], \"prob\": [0.6, 0.8]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 56, "answer": "{\"out\": [\"心\", \"湿\"], \"prob\": [0.3, 0.8]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "湿"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾"]}}]}
+{"i": 57, "answer": "{\"out\": [\"脾\", \"气虚\"], \"prob\": [0.88, 0.75]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["气虚"]}}]}
+{"i": 58, "answer": "{\"out\": [\"心\", \"血瘀\"], \"prob\": [0.93, 0.87]}", "calls": []}
+{"i": 59, "answer": "{\"out\": [\"心\", \"脾\", \"肾\", \"热\", \"气虚\"], \"prob\": [0.95, 0.85, 0.80, 0.95, 0.88]}", "calls": []}
+{"i": 60, "answer": "{\"out\": [\"气虚\", \"湿\"], \"prob\": [0.88, 0.76]}", "calls": []}
+{"i": 61, "answer": "{\n  \"out\": [\"肾\", \"气滞\", \"气虚\", \"湿\"],\n  \"prob\": [0.85, 0.85, 0.85, 0.85]\n}", "calls": []}
+{"i": 62, "answer": "{\"out\": [\"心\", \"痰\"], \"prob\": [0.92, 0.89]}", "calls": []}
+{"i": 63, "answer": "{\"out\": [\"气滞\"], \"prob\": [0.85, 0.85]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["气滞", "气虚"]}}]}
+{"i": 64, "answer": "{\"out\": [\"痰\", \"湿\"], \"prob\": [0.96, 0.80]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["痰", "湿"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 65, "answer": "{\"out\": [\"肾\", \"气虚\"], \"prob\": [0.90, 0.80]}", "calls": []}
+{"i": 66, "answer": "{\"out\": [\"痰\", \"湿\"], \"prob\": [0.85, 0.85]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["痰", "湿"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 67, "answer": "{\"out\": [\"肝\", \"湿\", \"血瘀\", \"气虚\"], \"prob\": [0.9, 0.9, 0.9, 0.9]}", "calls": []}
+{"i": 68, "answer": "{\"out\": [\"湿\", \"脾\"], \"prob\": [0.85, 0.85]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["肾", "血瘀"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["湿"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾"]}}]}
+{"i": 69, "answer": "{\"out\": [\"脾\", \"气虚\"], \"prob\": [0.85, 0.85]}", "calls": []}
+{"i": 70, "answer": "{\"out\": [\"湿\", \"血瘀\"], \"prob\": [0.85, 0.80]}", "calls": []}
+{"i": 71, "answer": "{\"out\": [\"脾\", \"湿\"], \"prob\": [0.95, 0.85]}", "calls": []}
+{"i": 72, "answer": "{\n  \"out\": [\"气虚\"],\n  \"prob\": [0.95]\n}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["气虚"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 73, "answer": "{\"out\": [\"血瘀\", \"气滞\"], \"prob\": [0.95, 0.75]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["血瘀", "气虚"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾"]}}]}
+{"i": 74, "answer": "{\"out\": [\"痰\", \"气虚\"], \"prob\": [0.85, 0.90]}", "calls": []}
+{"i": 75, "answer": "{\"out\": [\"痰\", \"气虚\"], \"prob\": [0.80, 0.90]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["痰", "气虚"]}}]}
+{"i": 76, "answer": "{\"out\": [\"气滞\", \"血瘀\"], \"prob\": [0.85, 0.85]}", "calls": []}
+{"i": 77, "answer": "{\"out\": [\"气滞\", \"肾\"], \"prob\": [0.92, 0.85]}", "calls": []}
+{"i": 78, "answer": "{\n  \"out\": [\"血瘀\", \"气虚\"],\n  \"prob\": [0.85, 0.85]\n}", "calls": []}
+{"i": 79, "answer": "{\"out\":[\"心\",\"脾\",\"血瘀\",\"气虚\"],\"prob\":[0.85,0.85,0.85,0.85]}", "calls": []}
+{"i": 80, "answer": "{\"out\": [\"湿\",\"气虚\"], \"prob\": [0.90, 0.85]}", "calls": []}
+{"i": 81, "answer": "{\"out\": [\"心\", \"气滞\"], \"prob\": [0.95, 0.70]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["气滞"]}}]}
+{"i": 82, "answer": "{\"out\": [\"脾\", \"气虚\"], \"prob\": [0.85, 0.85]}", "calls": []}
+{"i": 83, "answer": "{\"out\": [\"心\", \"脾\"], \"prob\": [0.92, 0.86]}", "calls": []}
+{"i": 84, "answer": "{\"out\": [\"脾\",\"湿\"], \"prob\": [0.85, 0.90]}", "calls": []}
+{"i": 85, "answer": "{\"out\": [\"热\"], \"prob\": [0.95]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["热", "血瘀"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["湿"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心"]}}]}
+{"i": 86, "answer": "{\"out\": [\"脾\", \"气虚\"], \"prob\": [0.85, 0.78]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["肝", "气滞"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾"]}}]}
+{"i": 87, "answer": "{\"out\": [\"热\", \"心\"], \"prob\": [0.85, 0.80]}", "calls": []}
+{"i": 88, "answer": "{\"out\": [\"湿\"], \"prob\": [0.85, 0.85]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["湿", "气滞", "气虚"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 89, "answer": "{\"out\": [\"血瘀\",\"气虚\"], \"prob\": [0.93, 0.89]}", "calls": []}
+{"i": 90, "answer": "{\"out\": [\"湿\", \"气虚\"], \"prob\": [0.85, 0.85]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["气滞", "血瘀"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["湿"]}}]}
+{"i": 91, "answer": "{\"out\": [\"脾\"], \"prob\": [0.92, 0.92]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 92, "answer": "{\"out\": [\"心\", \"肾\"], \"prob\": [0.85, 0.92]}", "calls": []}
+{"i": 93, "answer": "{\"out\": [\"气虚\", \"血瘀\"], \"prob\": [0.95, 0.92]}", "calls": []}
+{"i": 94, "answer": "{\n  \"out\": [\"热\", \"气虚\"],\n  \"prob\": [0.85, 0.80]\n}", "calls": []}
+{"i": 95, "answer": "{\"out\": [\"血瘀\"], \"prob\": [0.85]}", "calls": []}
+{"i": 96, "answer": "{\"out\": [\"肾\", \"气虚\"], \"prob\": [0.95, 0.88]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["肾", "气虚"]}}]}
+{"i": 97, "answer": "{\"out\": [\"肝\", \"热\"], \"prob\": [0.85, 0.85]}", "calls": []}
+{"i": 98, "answer": "{\"out\": [\"脾\", \"气虚\"], \"prob\": [0.85, 0.80]}", "calls": []}
+{"i": 99, "answer": "{\"out\": [\"脾\"], \"prob\": [0.85]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 100, "answer": "{\"out\": [\"肝\", \"血瘀\"], \"prob\": [0.85, 0.85]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["肝", "肾", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 101, "answer": "{\"out\": [\"热\", \"湿\"], \"prob\": [0.90, 0.80]}", "calls": []}
+{"i": 102, "answer": "{\"out\": [\"湿\",\"热\"], \"prob\": [0.85, 0.85]}", "calls": []}
+{"i": 103, "answer": "{\"out\": [\"脾\", \"湿\"], \"prob\": [0.85, 0.85]}", "calls": []}
+{"i": 104, "answer": "{\"out\": [\"肝\", \"心\"], \"prob\": [0.96, 0.65]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["肝", "肾"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 105, "answer": "{\"out\": [\"肝\", \"血瘀\"], \"prob\": [0.85, 0.85]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾", "肝", "血瘀", "气虚"]}}]}
+{"i": 106, "answer": "{\"out\": [\"心\", \"气滞\", \"血瘀\", \"气虚\"], \"prob\": [0.85, 0.85, 0.85, 0.85]}", "calls": []}
+{"i": 107, "answer": "{\"out\": [\"心\", \"气虚\"], \"prob\": [0.95, 0.80]}", "calls": []}
+{"i": 108, "answer": "{\"out\": [\"肾\", \"气虚\"], \"prob\": [0.92, 0.78]}", "calls": []}
+{"i": 109, "answer": "{\"out\": [\"肝\", \"肾\", \"血瘀\", \"气虚\"], \"prob\": [0.95, 0.95, 0.85, 0.95]}", "calls": []}
+{"i": 110, "answer": "{\n  \"out\": [\"脾\", \"肾\", \"气虚\", \"阳虚\"],\n  \"prob\": [0.86, 0.93, 0.91, 0.79]\n}", "calls": []}
+{"i": 111, "answer": "{\"out\":[\"心\",\"肝\",\"肾\",\"气滞\",\"气虚\"],\"prob\":[0.85,0.85,0.85,0.85,0.85]}", "calls": []}
+{"i": 112, "answer": "{\n  \"out\": [\"脾\", \"气虚\"],\n  \"prob\": [0.92, 0.85]\n}", "calls": []}
+{"i": 113, "answer": "{\"out\": [\"心\", \"脾\", \"肾\", \"湿\", \"气滞\", \"气虚\", \"阳虚\"], \"prob\": [0.85, 0.7, 0.85, 0.7, 0.7, 0.85, 0.85]}", "calls": []}
+{"i": 114, "answer": "{\"out\": [\"热\", \"湿\"], \"prob\": [0.93, 0.88]}", "calls": []}
+{"i": 115, "answer": "{\"out\": [\"脾\"], \"prob\": [0.85]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾", "肾", "气虚"]}}]}
+{"i": 116, "answer": "{\"out\": [\"肾\", \"气虚\"], \"prob\": [0.95, 0.95]}", "calls": []}
+{"i": 117, "answer": "{\"out\": [\"肾\", \"脾\"], \"prob\": [0.9, 0.9]}", "calls": []}
+{"i": 118, "answer": "{\"out\": [\"气滞\", \"肝\"], \"prob\": [0.90, 0.80]}", "calls": []}
+{"i": 119, "answer": "{\"out\": [\"气虚\", \"气滞\"], \"prob\": [0.85, 0.70]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 120, "answer": "{\"out\": [\"痰\", \"气虚\"], \"prob\": [0.92, 0.85]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["肾", "气滞"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "痰", "湿", "热", "血瘀", "气虚", "阳虚"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["气虚"]}}]}
+{"i": 121, "answer": "{\"out\": [\"热\", \"痰\", \"气滞\", \"肝\"], \"prob\": [0.9, 0.85, 0.85, 0.8]}", "calls": []}
+{"i": 122, "answer": "{\"out\": [\"脾\", \"湿\", \"热\", \"气滞\"], \"prob\": [0.85, 0.85, 0.85, 0.85]}", "calls": []}
+{"i": 123, "answer": "{\"out\": [\"湿\", \"气虚\"], \"prob\": [0.90, 0.90]}", "calls": []}
+{"i": 124, "answer": "{\"out\": [\"肾\", \"阳虚\"], \"prob\": [0.85, 0.70]}", "calls": []}
+{"i": 125, "answer": "{\"out\": [\"脾\", \"湿\", \"血瘀\", \"气虚\"], \"prob\": [0.90, 0.85, 0.70, 0.75]}", "calls": []}
+{"i": 126, "answer": "{\"out\": [\"心\", \"肾\"], \"prob\": [0.95, 0.90]}", "calls": []}
+{"i": 127, "answer": "{\"out\": [\"热\", \"气滞\"], \"prob\": [0.92, 0.88]}", "calls": []}
+{"i": 128, "answer": "{\"out\": [\"心\", \"肾\"], \"prob\": [0.85, 0.92]}", "calls": []}
+{"i": 129, "answer": "{\"out\": [\"热\"], \"prob\": [0.85]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["湿", "热"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 130, "answer": "{\"out\": [\"热\"], \"prob\": [0.95]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["热", "血瘀"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["湿"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "气滞", "气虚", "阳虚"]}}]}
+{"i": 131, "answer": "{\"out\": [\"脾\", \"湿\"], \"prob\": [0.95, 0.92]}", "calls": []}
+{"i": 132, "answer": "{\"out\": [\"脾\", \"气虚\"], \"prob\": [0.85, 0.85]}", "calls": []}
+{"i": 133, "answer": "{\"out\": [\"脾\", \"气虚\", \"湿\"], \"prob\": [0.85, 0.85, 0.80]}", "calls": []}
+{"i": 134, "answer": "{\"out\": [\"脾\", \"湿\"], \"prob\": [0.85, 0.85]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾", "湿"]}}]}
+{"i": 135, "answer": "{\"out\": [\"湿\", \"气虚\"], \"prob\": [0.93, 0.92]}", "calls": []}
+{"i": 136, "answer": "{\"out\": [\"湿\"], \"prob\": [0.85]}", "calls": []}
+{"i": 137, "answer": "{\"out\": [\"气虚\", \"阳虚\"], \"prob\": [0.75, 0.9]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 138, "answer": "{\"out\": [\"气虚\"], \"prob\": [0.85]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾", "气虚"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 139, "answer": "{\"out\": [\"血瘀\", \"气虚\"], \"prob\": [0.90, 0.85]}", "calls": []}
+{"i": 140, "answer": "{\"out\": [\"血瘀\", \"湿\"], \"prob\": [0.85, 0.85]}", "calls": []}
+{"i": 141, "answer": "{\"out\": [\"脾\", \"肾\", \"气虚\"], \"prob\": [0.85, 0.85, 0.85]}", "calls": []}
+{"i": 142, "answer": "{\"out\": [\"脾\"], \"prob\": [0.99]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾", "气虚"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 143, "answer": "{\n  \"out\": [\"痰\", \"湿\", \"气滞\", \"脾\", \"肾\"],\n  \"prob\": [0.9, 0.9, 0.85, 0.8, 0.7]\n}", "calls": []}
+{"i": 144, "answer": "{\"out\": [\"脾\", \"肾\"], \"prob\": [0.90, 0.80]}", "calls": []}
+{"i": 145, "answer": "{\"out\": [\"血瘀\"], \"prob\": [0.85]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["肾", "气滞", "血瘀", "气虚"]}}]}
+{"i": 146, "answer": "{\"out\": [\"脾\", \"肝\", \"湿\", \"气虚\"], \"prob\": [0.95, 0.95, 0.78, 0.78]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "湿", "气虚"]}}]}
+{"i": 147, "answer": "{\"out\": [\"心\", \"血瘀\", \"湿\", \"痰\", \"气虚\"], \"prob\": [0.93, 0.91, 0.87, 0.85, 0.88]}", "calls": []}
+{"i": 148, "answer": "{\"out\": [\"热\"], \"prob\": [0.85]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["热", "血瘀"]}}]}
+{"i": 149, "answer": "{\"out\": [\"脾\", \"气虚\"], \"prob\": [0.9, 0.85]}", "calls": []}
+{"i": 150, "answer": "{\"out\": [\"脾\", \"湿\"], \"prob\": [0.92, 0.78]}", "calls": []}
+{"i": 151, "answer": "{\"out\": [\"肾\"], \"prob\": [0.97]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "肾", "湿", "气虚"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肾", "湿", "气虚"]}}]}
+{"i": 152, "answer": "{\"out\":[\"心\",\"脾\",\"气虚\"],\"prob\":[0.95,0.90,0.85]}", "calls": []}
+{"i": 153, "answer": "{\"out\": [\"脾\", \"湿\"], \"prob\": [0.95, 0.90]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾", "湿"]}}]}
+{"i": 154, "answer": "{\"out\": [\"肾\", \"气虚\"], \"prob\": [0.95, 0.85]}", "calls": []}
+{"i": 155, "answer": "{\"out\": [\"气虚\", \"阳虚\"], \"prob\": [0.92, 0.88]}", "calls": []}
+{"i": 156, "answer": "{\"out\": [\"湿\",\"气虚\"], \"prob\": [0.85, 0.80]}", "calls": []}
+{"i": 157, "answer": "{\"out\": [\"热\", \"血瘀\"], \"prob\": [0.85, 0.85]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["热", "血瘀"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 158, "answer": "{\"out\": [], \"prob\": [0.0, 0.0]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["血瘀", "气虚"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["气滞"]}}]}
+{"i": 159, "answer": "{\"out\": [\"血瘀\", \"气虚\"], \"prob\": [0.85, 0.85]}", "calls": []}
+{"i": 160, "answer": "{\"out\":[\"湿\",\"热\"],\"prob\":[0.85,0.85]}", "calls": []}
+{"i": 161, "answer": "{\"out\": [\"肾\", \"气虚\"], \"prob\": [0.85, 0.78]}", "calls": []}
+{"i": 162, "answer": "{\"out\": [\"心\", \"肝\"], \"prob\": [0.85, 0.75]}", "calls": []}
+{"i": 163, "answer": "{\"out\": [\"脾\", \"气虚\"], \"prob\": [0.95, 0.70]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾", "气虚"]}}]}
+{"i": 164, "answer": "{\"out\": [\"肾\", \"肝\"], \"prob\": [0.90, 0.80]}", "calls": []}
+{"i": 165, "answer": "{\"out\": [\"肾\", \"气虚\"], \"prob\": [0.95, 0.70]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "肾", "湿", "气滞"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["痰"]}}]}
+{"i": 166, "answer": "{\n  \"out\": [\"心\", \"肾\", \"湿\", \"血瘀\", \"气虚\"],\n  \"prob\": [0.75, 0.70, 0.90, 0.80, 0.95]\n}", "calls": []}
+{"i": 167, "answer": "{\"out\": [\"气滞\", \"气虚\"], \"prob\": [0.85, 0.85]}", "calls": []}
+{"i": 168, "answer": "{\"out\": [\"脾\",\"心\"], \"prob\": [0.95, 0.85]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾", "气滞"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 169, "answer": "", "calls": []}
+{"i": 170, "answer": "{\"out\": [\"脾\", \"气虚\"], \"prob\": [0.85, 0.85]}", "calls": []}
+{"i": 171, "answer": "{\"out\": [\"脾\", \"痰\"], \"prob\": [0.96, 0.83]}", "calls": []}
+{"i": 172, "answer": "{\"out\": [\"脾\", \"气虚\"], \"prob\": [0.95, 0.75]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾", "气虚"]}}]}
+{"i": 173, "answer": "{\n  \"out\": [\"痰\", \"湿\", \"气虚\"],\n  \"prob\": [0.9, 0.85, 0.88]\n}", "calls": []}
+{"i": 174, "answer": "{\"out\": [\"气虚\", \"脾\"], \"prob\": [0.85, 0.55]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾", "湿", "气虚"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 175, "answer": "{\"out\": [\"气虚\", \"湿\"], \"prob\": [0.85, 0.80]}", "calls": []}
+{"i": 176, "answer": "{\"out\": [\"心\", \"气虚\"], \"prob\": [0.95, 0.80]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "血瘀", "气虚"]}}]}
+{"i": 177, "answer": "{\"out\": [\"肝\", \"气滞\"], \"prob\": [0.9, 0.85]}", "calls": []}
+{"i": 178, "answer": "{\"out\": [\"心\", \"痰\", \"热\"], \"prob\": [0.95, 0.88, 0.90]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "痰", "热"]}}]}
+{"i": 179, "answer": "{\"out\": [\"脾\", \"气虚\", \"阳虚\"], \"prob\": [0.85, 0.85, 0.85]}", "calls": []}
+{"i": 180, "answer": "{\"out\": [\"脾\",\"湿\"], \"prob\": [0.85, 0.85]}", "calls": []}
+{"i": 181, "answer": "{\"out\": [\"气虚\"], \"prob\": [0.85]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["气虚"]}}]}
+{"i": 182, "answer": "{\"out\": [\"气滞\", \"脾\"], \"prob\": [0.90, 0.55]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾", "气滞"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["湿"]}}]}
+{"i": 183, "answer": "{\"out\": [\"心\", \"气虚\", \"阳虚\"], \"prob\": [0.96, 0.88, 0.85]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "气虚", "阳虚"]}}]}
+{"i": 184, "answer": "{\"out\": [\"湿\"], \"prob\": [0.85]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["湿", "气滞"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["肾"]}}]}
+{"i": 185, "answer": "{\"out\": [\"心\", \"脾\", \"痰\", \"气虚\"], \"prob\": [0.90, 0.85, 0.95, 0.88]}", "calls": []}
+{"i": 186, "answer": "{\n  \"out\": [\"湿\", \"热\"],\n  \"prob\": [0.75, 0.85]\n}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 187, "answer": "{\"out\": [\"脾\", \"肾\", \"湿\", \"热\"], \"prob\": [0.79, 0.92, 0.96, 0.81]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肾", "湿", "热"]}}]}
+{"i": 188, "answer": "{\"out\": [\"湿\", \"血瘀\", \"气虚\"], \"prob\": [0.92, 0.75, 0.78]}", "calls": []}
+{"i": 189, "answer": "{\"out\": [\"心\", \"脾\"], \"prob\": [0.92, 0.89]}", "calls": []}
+{"i": 190, "answer": "{\"out\": [\"脾\", \"气滞\", \"气虚\"], \"prob\": [0.85, 0.85, 0.85]}", "calls": []}
+{"i": 191, "answer": "{\"out\": [\"气虚\", \"阳虚\"], \"prob\": [0.85, 0.82]}", "calls": []}
+{"i": 192, "answer": "{\"out\": [\"脾\", \"气虚\"], \"prob\": [0.85, 0.85]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾", "气虚"]}}]}
+{"i": 193, "answer": "{\"out\": [\"脾\", \"气虚\", \"阳虚\"], \"prob\": [0.92, 0.85, 0.75]}", "calls": []}
+{"i": 194, "answer": "{\n  \"out\": [\"脾\", \"痰\", \"湿\", \"气虚\"],\n  \"prob\": [0.70, 0.95, 0.95, 0.70]\n}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾", "痰", "湿", "气虚"]}}]}
+{"i": 195, "answer": "{\"out\": [\"血瘀\", \"气虚\"], \"prob\": [0.85, 0.92]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["血瘀", "气虚"]}}]}
+{"i": 196, "answer": "{\"out\": [\"心\", \"脾\"], \"prob\": [0.93, 0.91]}", "calls": []}
+{"i": 197, "answer": "{\"out\": [\"脾\", \"气虚\"], \"prob\": [0.9, 0.9]}", "calls": []}
+{"i": 198, "answer": "{\"out\": [\"心\", \"脾\"], \"prob\": [0.95, 0.80]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肾", "气滞"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["气虚"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["气虚"]}}]}
+{"i": 199, "answer": "{\"out\": [\"心\", \"阳虚\"], \"prob\": [0.85, 0.80]}", "calls": []}
+{"i": 200, "answer": "{\"out\": [\"心\"], \"prob\": [0.88]}", "calls": []}
+{"i": 201, "answer": "{\n  \"out\": [\"血瘀\", \"气虚\"],\n  \"prob\": [0.85, 0.80]\n}", "calls": []}
+{"i": 202, "answer": "{\"out\": [\"脾\"], \"prob\": [0.85]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾", "气虚"]}}]}
+{"i": 203, "answer": "{\"out\": [\"气滞\", \"气虚\"], \"prob\": [0.7, 0.7]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["气滞", "气虚"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "血瘀", "阳虚"]}}]}
+{"i": 204, "answer": "{\"out\":[\"脾\",\"气滞\",\"气虚\",\"湿\"],\"prob\":[0.9,0.85,0.8,0.8]}", "calls": []}
+{"i": 205, "answer": "{\"out\": [\"热\", \"血瘀\"], \"prob\": [0.95, 0.95]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 206, "answer": "{\"out\": [\"湿\", \"气虚\"], \"prob\": [0.95, 0.70]}", "calls": []}
+{"i": 207, "answer": "{\"out\": [\"肾\", \"气虚\"], \"prob\": [0.95, 0.95]}", "calls": []}
+{"i": 208, "answer": "{\"out\": [\"痰\", \"湿\"], \"prob\": [0.85, 0.80]}", "calls": []}
+{"i": 209, "answer": "{\"out\":[\"心\",\"脾\"],\"prob\":[0.85,0.85]}", "calls": []}
+{"i": 210, "answer": "{\"out\": [\"心\", \"气虚\"], \"prob\": [0.9, 0.85]}", "calls": []}
+{"i": 211, "answer": "{\"out\": [\"痰\", \"气虚\"], \"prob\": [0.85, 0.78]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["痰", "气滞"]}}]}
+{"i": 212, "answer": "{\"out\": [\"心\", \"痰\"], \"prob\": [0.93, 0.87]}", "calls": []}
+{"i": 213, "answer": "{\"out\": [\"心\", \"气滞\"], \"prob\": [0.9, 0.6]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "气滞"]}}]}
+{"i": 214, "answer": "{\"out\": [\"脾\", \"气滞\"], \"prob\": [0.90, 0.85]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾", "肾"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["气虚"]}}]}
+{"i": 215, "answer": "{\"out\": [\"气虚\", \"湿\"], \"prob\": [0.85, 0.80]}", "calls": []}
+{"i": 216, "answer": "{\"out\": [\"痰\", \"肝\", \"心\", \"气虚\"], \"prob\": [0.9, 0.8, 0.8, 0.85]}", "calls": []}
+{"i": 217, "answer": "{\n  \"out\": [\"气虚\", \"血瘀\"],\n  \"prob\": [0.89, 0.82]\n}", "calls": []}
+{"i": 218, "answer": "{\"out\": [\"湿\"], \"prob\": [0.95]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "肾", "湿", "气滞"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 219, "answer": "{\n  \"out\": [\"脾\", \"湿\"],\n  \"prob\": [0.95, 0.95]\n}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾", "湿"]}}]}
+{"i": 220, "answer": "{\"out\": [\"心\",\"气滞\"], \"prob\": [0.85, 0.80]}", "calls": []}
+{"i": 221, "answer": "{\"out\": [\"脾\", \"湿\", \"气滞\", \"气虚\"], \"prob\": [0.92, 0.85, 0.88, 0.87]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾", "湿", "气滞", "气虚"]}}]}
+{"i": 222, "answer": "{\"out\":[\"血瘀\",\"阳虚\"],\"prob\":[0.85,0.9]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["血瘀", "阳虚"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 223, "answer": "{\"out\": [\"脾\", \"肝\"], \"prob\": [0.88, 0.85]}", "calls": []}
+{"i": 224, "answer": "{\n  \"out\": [\"脾\", \"气滞\", \"气虚\"],\n  \"prob\": [0.90, 0.85, 0.88]\n}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾", "气滞", "气虚"]}}]}
+{"i": 225, "answer": "{\"out\": [\"脾\", \"湿\"], \"prob\": [0.85, 0.80]}", "calls": []}
+{"i": 226, "answer": "{\"out\": [\"脾\"], \"prob\": [0.95]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾", "气虚"]}}]}
+{"i": 227, "answer": "{\"out\": [\"气滞\", \"血瘀\"], \"prob\": [0.85, 0.78]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["湿"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["气虚"]}}]}
+{"i": 228, "answer": "{\"out\": [\"气滞\",\"血瘀\",\"气虚\"], \"prob\": [0.95, 0.95, 0.95]}", "calls": []}
+{"i": 229, "answer": "{\"out\": [\"痰\", \"湿\"], \"prob\": [0.9, 0.8]}", "calls": []}
+{"i": 230, "answer": "{\"out\": [\"痰\", \"血瘀\"], \"prob\": [0.70, 0.85]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["痰", "血瘀", "气虚"]}}]}
+{"i": 231, "answer": "{\n  \"out\": [\"心\", \"脾\", \"肝\", \"痰\", \"气虚\"],\n  \"prob\": [0.90, 0.88, 0.85, 0.80, 0.85]\n}", "calls": []}
+{"i": 232, "answer": "{\"out\": [\"湿\"], \"prob\": [0.9]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["湿", "气虚"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 233, "answer": "{\"out\":[\"气虚\",\"湿\"],\"prob\":[0.87,0.78]}", "calls": []}
+{"i": 234, "answer": "{\"out\": [\"湿\"], \"prob\": [0.95]}", "calls": []}
+{"i": 235, "answer": "{\"out\": [\"心\", \"气虚\"], \"prob\": [0.92, 0.88]}", "calls": []}
+{"i": 236, "answer": "{\"out\": [\"湿\", \"气虚\"], \"prob\": [0.85, 0.85]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["湿", "气虚"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 237, "answer": "{\n  \"out\": [\"心\", \"气滞\", \"血瘀\", \"气虚\"],\n  \"prob\": [0.90, 0.75, 0.90, 0.90]\n}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "气滞", "血瘀", "气虚"]}}]}
+{"i": 238, "answer": "{\n  \"out\": [\"阳虚\"],\n  \"prob\": [0.95, 0.95]\n}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 239, "answer": "{\"out\": [\"肾\", \"血瘀\"], \"prob\": [0.85, 0.95]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["肾", "血瘀"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心"]}}]}
+{"i": 240, "answer": "{\"out\": [\"肾\", \"气虚\"], \"prob\": [0.85, 0.80]}", "calls": []}
+{"i": 241, "answer": "{\"out\": [\"脾\", \"气虚\"], \"prob\": [0.95, 0.92]}", "calls": []}
+{"i": 242, "answer": "{\"out\": [\"肾\", \"肝\"], \"prob\": [0.85, 0.60]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "肾"]}}]}
+{"i": 243, "answer": "{\"out\": [\"心\", \"脾\"], \"prob\": [0.90, 0.88]}", "calls": []}
+{"i": 244, "answer": "{\"out\": [\"湿\", \"气滞\"], \"prob\": [0.90, 0.95]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["湿", "气滞"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 245, "answer": "{\"out\": [\"痰\", \"湿\"], \"prob\": [0.85, 0.80]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["气滞", "血瘀"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["痰"]}}]}
+{"i": 246, "answer": "{\"out\": [\"脾\",\"气虚\"], \"prob\": [0.90, 0.88]}", "calls": []}
+{"i": 247, "answer": "{\"out\": [\"心\", \"痰\", \"阳虚\"], \"prob\": [0.85, 0.95, 0.95]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "肾", "痰", "气滞", "气虚", "阳虚"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 248, "answer": "{\"out\": [\"痰\", \"湿\"], \"prob\": [0.95, 0.95]}", "calls": []}
+{"i": 249, "answer": "{\"out\": [\"脾\", \"湿\", \"气虚\"], \"prob\": [0.95, 0.70, 0.95]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾", "痰", "湿", "气滞", "气虚"]}}]}
+{"i": 250, "answer": "{\n  \"out\": [\"脾\", \"肾\", \"气滞\", \"血瘀\", \"气虚\"],\n  \"prob\": [0.90, 0.85, 0.75, 0.75, 0.85]\n}", "calls": []}
+{"i": 251, "answer": "{\n  \"out\": [\"脾\", \"痰\", \"血瘀\", \"气虚\"],\n  \"prob\": [0.95, 0.75, 0.75, 0.75]\n}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾", "痰", "血瘀", "气虚"]}}]}
+{"i": 252, "answer": "{\"out\": [\"热\", \"气虚\"], \"prob\": [0.85, 0.85]}", "calls": []}
+{"i": 253, "answer": "{\"out\": [\"脾\", \"痰\"], \"prob\": [0.75, 0.95]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾", "痰"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 254, "answer": "{\"out\": [\"心\", \"气虚\"], \"prob\": [0.95, 0.95]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "气虚"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 255, "answer": "{\"out\": [\"热\", \"气滞\"], \"prob\": [0.95, 0.95]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["热", "气滞"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 256, "answer": "{\"out\": [\"血瘀\"], \"prob\": [0.95]}", "calls": []}
+{"i": 257, "answer": "{\"out\": [\"血瘀\", \"气虚\"], \"prob\": [0.95, 0.92]}", "calls": []}
+{"i": 258, "answer": "{\"out\": [\"脾\", \"肾\"], \"prob\": [0.85, 0.85]}", "calls": []}
+{"i": 259, "answer": "{\"out\":[\"心\",\"脾\",\"肾\",\"痰\",\"湿\",\"热\",\"气滞\",\"气虚\"],\"prob\":[0.85,0.85,0.85,0.85,0.85,0.85,0.85,0.85]}", "calls": []}
+{"i": 260, "answer": "{\"out\": [\"热\", \"气滞\"], \"prob\": [0.9, 0.9]}", "calls": []}
+{"i": 261, "answer": "{\"out\": [\"血瘀\"], \"prob\": [0.85]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["肾", "气虚"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾"]}}]}
+{"i": 262, "answer": "{\"out\": [\"心\", \"脾\", \"肝\", \"痰\", \"湿\", \"气滞\", \"气虚\"], \"prob\": [0.9, 0.85, 0.85, 0.8, 0.8, 0.9, 0.8]}", "calls": []}
+{"i": 263, "answer": "{\"out\": [\"脾\", \"肝\", \"气滞\"], \"prob\": [0.75, 0.95, 0.95]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "气滞", "气虚"]}}]}
+{"i": 264, "answer": "{\"out\": [\"心\", \"气虚\"], \"prob\": [0.85, 0.95]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "气虚"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["湿"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾", "肝", "肾", "痰", "热", "气滞", "血瘀", "阳虚"]}}]}
+{"i": 265, "answer": "{\"out\": [\"肝\"], \"prob\": [0.85]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 266, "answer": "{\"out\": [\"气虚\"], \"prob\": [0.85]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["气滞", "气虚"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["热", "湿", "阳虚"]}}]}
+{"i": 267, "answer": "{\"out\": [\"肝\", \"血瘀\"], \"prob\": [0.85, 0.80]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "气滞", "血瘀"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 268, "answer": "{\"out\": [\"气滞\", \"气虚\"], \"prob\": [0.92, 0.91]}", "calls": []}
+{"i": 269, "answer": "{\"out\": [\"脾\", \"血瘀\"], \"prob\": [0.85, 0.95]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾", "血瘀"]}}]}
+{"i": 270, "answer": "{\"out\":[\"气虚\",\"阳虚\"],\"prob\":[0.85,0.85]}", "calls": []}
+{"i": 271, "answer": "{\"out\": [\"气虚\", \"阳虚\"], \"prob\": [0.95, 0.95]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["气虚", "阳虚"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["肾"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心"]}}]}
+{"i": 272, "answer": "{\n  \"out\": [\"心\", \"痰\", \"湿\", \"气虚\"],\n  \"prob\": [0.85, 0.95, 0.80, 0.85]\n}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "肾", "痰", "湿", "气滞", "气虚"]}}]}
+{"i": 273, "answer": "{\"out\": [\"热\", \"气虚\", \"阳虚\"], \"prob\": [0.95, 0.85, 0.75]}", "calls": []}
+{"i": 274, "answer": "{\"out\": [\"脾\", \"热\"], \"prob\": [0.85, 0.95]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾", "热"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 275, "answer": "{\"out\": [\"心\",\"脾\",\"肾\",\"热\",\"气滞\",\"血瘀\",\"气虚\"], \"prob\": [0.95, 0.86, 0.91, 0.82, 0.93, 0.78, 0.88]}", "calls": []}
+{"i": 276, "answer": "{\"out\":[\"脾\",\"肝\"],\"prob\":[0.95,0.78]}", "calls": []}
+{"i": 277, "answer": "{\"out\": [\"气虚\"], \"prob\": [0.99]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["湿", "气虚"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 278, "answer": "{\"out\": [\"湿\", \"血瘀\"], \"prob\": [0.85, 0.85]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "肾", "湿", "血瘀", "气虚"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 279, "answer": "{\"out\": [\"心\", \"气虚\"], \"prob\": [0.85, 0.80]}", "calls": []}
+{"i": 280, "answer": "{\"out\": [\"脾\", \"气虚\"], \"prob\": [0.90, 0.80]}", "calls": []}
+{"i": 281, "answer": "{\"out\": [\"肾\", \"湿\", \"气虚\"], \"prob\": [0.85, 0.85, 0.85]}", "calls": []}
+{"i": 282, "answer": "{\"out\": [\"气虚\", \"心\"], \"prob\": [0.85, 0.7]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["湿", "血瘀"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["气虚"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 283, "answer": "{\"out\": [\"脾\", \"湿\"], \"prob\": [0.90, 0.90]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾", "湿"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 284, "answer": "{\"out\": [\"肾\", \"气虚\"], \"prob\": [0.95, 0.92]}", "calls": []}
+{"i": 285, "answer": "{\"out\": [\"心\", \"脾\"], \"prob\": [0.92, 0.88]}", "calls": []}
+{"i": 286, "answer": "{\"out\": [\"痰\", \"湿\"], \"prob\": [0.9, 0.95]}", "calls": []}
+{"i": 287, "answer": "{\"out\": [\"湿\", \"热\", \"气虚\"], \"prob\": [0.90, 0.80, 0.90]}", "calls": []}
+{"i": 288, "answer": "{\"out\": [\"热\"], \"prob\": [0.85]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["热", "血瘀"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心"]}}]}
+{"i": 289, "answer": "{\"out\": [\"脾\", \"热\"], \"prob\": [0.90, 0.85]}", "calls": []}
+{"i": 290, "answer": "{\"out\": [\"肝\", \"肾\", \"湿\", \"气虚\", \"阳虚\"], \"prob\": [0.85, 0.85, 0.85, 0.85, 0.85]}", "calls": []}
+{"i": 291, "answer": "{\"out\": [\"心\", \"脾\", \"气滞\", \"湿\"], \"prob\": [0.9, 0.85, 0.8, 0.75]}", "calls": []}
+{"i": 292, "answer": "{\"out\": [\"肾\", \"气虚\"], \"prob\": [0.85, 0.85]}", "calls": []}
+{"i": 293, "answer": "{\"out\": [\"肾\", \"血瘀\"], \"prob\": [0.95, 0.95]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["肾", "血瘀"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 294, "answer": "{\"out\": [\"脾\", \"气虚\"], \"prob\": [0.85, 0.85]}", "calls": []}
+{"i": 295, "answer": "{\"out\": [\"肾\", \"气虚\"], \"prob\": [0.95, 0.90]}", "calls": []}
+{"i": 296, "answer": "{\"out\": [\"脾\", \"气虚\"], \"prob\": [0.93, 0.92]}", "calls": []}
+{"i": 297, "answer": "{\"out\": [\"心\", \"脾\"], \"prob\": [0.95, 0.85]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 298, "answer": "{\"out\": [\"湿\",\"热\"], \"prob\": [0.85, 0.85]}", "calls": []}
+{"i": 299, "answer": "{\"out\":[\"心\",\"气虚\"],\"prob\":[0.94,0.88]}", "calls": []}
+{"i": 300, "answer": "{\"out\": [\"气虚\"], \"prob\": [0.85]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["肝", "气虚"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾"]}}]}
+{"i": 301, "answer": "{\"out\": [\"湿\"], \"prob\": [0.75]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["湿", "气虚"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 302, "answer": "{\n  \"out\": [\"肾\", \"血瘀\", \"气滞\", \"肝\"],\n  \"prob\": [0.90, 0.90, 0.85, 0.75]\n}", "calls": []}
+{"i": 303, "answer": "{\"out\": [\"热\"], \"prob\": [0.85]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 304, "answer": "{\"out\": [\"热\", \"血瘀\"], \"prob\": [0.85, 0.80]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["热", "气滞", "气虚"]}}]}
+{"i": 305, "answer": "{\"out\": [\"气虚\",\"血瘀\"], \"prob\": [0.85, 0.75]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["肾", "血瘀"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 306, "answer": "{\"out\": [\"脾\", \"气虚\"], \"prob\": [0.85, 0.80]}", "calls": []}
+{"i": 307, "answer": "{\"out\": [\"肾\", \"气滞\", \"血瘀\", \"气虚\"], \"prob\": [0.95, 0.95, 0.85, 0.85]}", "calls": []}
+{"i": 308, "answer": "{\"out\": [\"湿\",\"热\"], \"prob\": [0.85, 0.85]}", "calls": []}
+{"i": 309, "answer": "{\"out\": [\"湿\", \"气虚\"], \"prob\": [0.85, 0.85]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["湿", "气虚"]}}]}
+{"i": 310, "answer": "{\"out\": [\"血瘀\", \"气虚\"], \"prob\": [0.9, 0.85]}", "calls": []}
+{"i": 311, "answer": "{\n  \"out\": [\"气虚\", \"脾\"],\n  \"prob\": [0.9, 0.8]\n}", "calls": []}
+{"i": 312, "answer": "{\"out\": [\"血瘀\", \"气虚\", \"阳虚\"], \"prob\": [0.90, 0.85, 0.75]}", "calls": []}
+{"i": 313, "answer": "{\"out\": [\"血瘀\"], \"prob\": [0.85]}", "calls": []}
+{"i": 314, "answer": "{\"out\": [\"肾\", \"阳虚\"], \"prob\": [0.95, 0.95]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["肾", "阳虚"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["气虚"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 315, "answer": "{\"out\": [\"血瘀\", \"气滞\"], \"prob\": [0.92, 0.88]}", "calls": []}
+{"i": 316, "answer": "{\"out\": [\"血瘀\", \"气虚\"], \"prob\": [0.85, 0.85]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 317, "answer": "{\"out\": [\"热\", \"气虚\"], \"prob\": [0.85, 0.85]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["痰", "热", "气滞", "气虚"]}}]}
+{"i": 318, "answer": "{\"out\": [\"肝\", \"肾\", \"气滞\", \"湿\", \"气虚\"], \"prob\": [0.9, 0.9, 0.9, 0.8, 0.8]}", "calls": []}
+{"i": 319, "answer": "{\"out\": [\"肝\"], \"prob\": [0.95]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["肝"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 320, "answer": "{\"out\": [\"心\", \"热\", \"气滞\", \"血瘀\", \"气虚\"], \"prob\": [0.85, 0.85, 0.85, 0.85, 0.85]}", "calls": []}
+{"i": 321, "answer": "{\"out\": [\"湿\", \"血瘀\"], \"prob\": [0.90, 0.85]}", "calls": []}
+{"i": 322, "answer": "{\"out\": [\"心\", \"肾\"], \"prob\": [0.93, 0.88]}", "calls": []}
+{"i": 323, "answer": "{\"out\": [\"心\", \"气虚\"], \"prob\": [0.85, 0.30]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 324, "answer": "{\"out\":[\"心\",\"脾\",\"湿\",\"血瘀\"],\"prob\":[0.90,0.80,0.85,0.75]}", "calls": []}
+{"i": 325, "answer": "{\"out\": [\"气滞\", \"痰\"], \"prob\": [0.90, 0.70]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾", "气虚"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["气滞"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["肾"]}}]}
+{"i": 326, "answer": "{\"out\": [\"气虚\",\"阳虚\"], \"prob\": [0.9, 0.9]}", "calls": []}
+{"i": 327, "answer": "{\n  \"out\": [\"湿\", \"热\"],\n  \"prob\": [0.8, 0.9]\n}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["湿", "热", "气滞", "气虚"]}}]}
+{"i": 328, "answer": "{\"out\": [\"心\", \"气虚\"], \"prob\": [0.95, 0.95]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "气虚"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 329, "answer": "{\"out\": [\"气虚\", \"湿\"], \"prob\": [0.90, 0.80]}", "calls": []}
+{"i": 330, "answer": "{\"out\": [\"湿\", \"热\"], \"prob\": [0.94, 0.92]}", "calls": []}
+{"i": 331, "answer": "{\"out\": [\"湿\", \"气虚\"], \"prob\": [0.90, 0.80]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["湿", "血瘀", "气虚"]}}]}
+{"i": 332, "answer": "{\"out\": [\"脾\", \"阳虚\"], \"prob\": [0.85, 0.85]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾", "阳虚"]}}]}
+{"i": 333, "answer": "{\"out\": [\"心\",\"湿\"], \"prob\": [0.85, 0.85]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "肝", "湿", "气虚"]}}]}
+{"i": 334, "answer": "{\"out\": [\"脾\", \"气滞\", \"血瘀\"], \"prob\": [0.95, 0.88, 0.88]}", "calls": []}
+{"i": 335, "answer": "{\"out\": [\"脾\", \"湿\"], \"prob\": [0.92, 0.90]}", "calls": []}
+{"i": 336, "answer": "{\"out\": [\"气虚\"], \"prob\": [0.95]}", "calls": []}
+{"i": 337, "answer": "{\"out\": [\"心\",\"脾\",\"肾\",\"气虚\",\"阳虚\"], \"prob\": [0.85,0.75,0.90,0.80,0.70]}", "calls": []}
+{"i": 338, "answer": "{\"out\": [\"脾\", \"肾\"], \"prob\": [0.92, 0.88]}", "calls": []}
+{"i": 339, "answer": "{\"out\": [\"心\", \"热\", \"气滞\", \"血瘀\", \"湿\", \"脾\"], \"prob\": [0.95, 0.95, 0.85, 0.85, 0.80, 0.78]}", "calls": []}
+{"i": 340, "answer": "{\"out\": [\"心\", \"气虚\"], \"prob\": [0.85, 0.78]}", "calls": []}
+{"i": 341, "answer": "{\"out\": [\"心\",\"肝\",\"热\"], \"prob\": [0.95, 0.94, 0.93]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "肝", "热", "气滞"]}}]}
+{"i": 342, "answer": "{\"out\": [\"脾\", \"气滞\"], \"prob\": [0.95, 0.75]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾", "血瘀"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 343, "answer": "{\"out\": [\"肾\", \"血瘀\"], \"prob\": [0.95, 0.95]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["肾", "湿", "气滞", "血瘀"]}}]}
+{"i": 344, "answer": "{\n  \"out\": [\"心\", \"肝\", \"气滞\"],\n  \"prob\": [0.95, 0.95, 0.95]\n}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "气滞", "气虚"]}}]}
+{"i": 345, "answer": "{\"out\": [\"痰\", \"气滞\"], \"prob\": [0.90, 0.90]}", "calls": []}
+{"i": 346, "answer": "{\"out\": [\"心\",\"肾\",\"气虚\"], \"prob\": [0.95, 0.95, 0.95]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "肾", "气虚"]}}]}
+{"i": 347, "answer": "{\"out\": [\"湿\"], \"prob\": [0.9]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["湿"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 348, "answer": "{\"out\": [\"热\"], \"prob\": [0.85]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["热", "血瘀"]}}]}
+{"i": 349, "answer": "{\n  \"out\": [\"心\", \"气滞\"],\n  \"prob\": [0.85, 0.90]\n}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "气滞", "气虚"]}}]}
+{"i": 350, "answer": "{\"out\": [\"心\",\"脾\",\"肝\",\"痰\",\"湿\",\"热\",\"气滞\",\"气虚\"], \"prob\": [0.85, 0.85, 0.85, 0.85, 0.85, 0.85, 0.85, 0.85]}", "calls": []}
+{"i": 351, "answer": "{\"out\": [\"心\", \"脾\", \"肾\", \"气虚\"], \"prob\": [0.80, 0.90, 0.80, 0.90]}", "calls": []}
+{"i": 352, "answer": "{\"out\": [\"肾\", \"痰\"], \"prob\": [0.90, 0.80]}", "calls": []}
+{"i": 353, "answer": "{\n  \"out\": [\"气滞\", \"痰\"],\n  \"prob\": [0.94, 0.92]\n}", "calls": []}
+{"i": 354, "answer": "{\n  \"out\": [\"痰\", \"湿\"],\n  \"prob\": [0.85, 0.30]\n}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["痰", "湿"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾"]}}]}
+{"i": 355, "answer": "{\"out\": [\"痰\", \"热\"], \"prob\": [0.90, 0.90]}", "calls": []}
+{"i": 356, "answer": "{\n  \"out\": [\"脾\", \"湿\", \"气虚\"],\n  \"prob\": [0.92, 0.91, 0.89]\n}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾", "湿", "气虚"]}}]}
+{"i": 357, "answer": "{\"out\": [\"肾\"], \"prob\": [0.99]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 358, "answer": "{\"out\": [\"热\"], \"prob\": [0.95]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["热", "气滞"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 359, "answer": "{\n  \"out\": [\"脾\", \"肝\", \"热\", \"气滞\"],\n  \"prob\": [0.7, 0.85, 0.9, 0.9]\n}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "热", "气滞"]}}]}
+{"i": 360, "answer": "{\"out\": [\"气虚\", \"阳虚\"], \"prob\": [0.90, 0.90]}", "calls": []}
+{"i": 361, "answer": "{\"out\": [\"心\",\"气虚\"], \"prob\": [0.95, 0.70]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "血瘀"]}}]}
+{"i": 362, "answer": "{\"out\": [\"肾\", \"阳虚\"], \"prob\": [0.9, 0.9]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["肾", "气虚", "阳虚"]}}]}
+{"i": 363, "answer": "{\"out\": [\"脾\", \"气虚\"], \"prob\": [0.85, 0.85]}", "calls": []}
+{"i": 364, "answer": "{\"out\": [\"热\", \"气虚\"], \"prob\": [0.85, 0.85]}", "calls": []}
+{"i": 365, "answer": "{\"out\": [\"心\", \"气虚\"], \"prob\": [0.85, 0.85]}", "calls": []}
+{"i": 366, "answer": "{\"out\": [\"热\", \"湿\"], \"prob\": [0.94, 0.93]}", "calls": []}
+{"i": 367, "answer": "{\"out\": [\"心\", \"脾\", \"肾\", \"痰\", \"血瘀\", \"气虚\"], \"prob\": [0.93, 0.88, 0.85, 0.82, 0.84, 0.87]}", "calls": []}
+{"i": 368, "answer": "{\"out\": [\"心\",\"血瘀\",\"气虚\"], \"prob\": [0.85, 0.85, 0.85]}", "calls": []}
+{"i": 369, "answer": "{\"out\": [\"肾\", \"气虚\"], \"prob\": [0.95, 0.95]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "肾", "痰", "气滞", "血瘀", "气虚"]}}]}
+{"i": 370, "answer": "{\"out\": [\"痰\", \"气滞\", \"气虚\"], \"prob\": [0.9, 0.85, 0.8]}", "calls": []}
+{"i": 371, "answer": "{\"out\": [\"痰\", \"湿\", \"热\", \"气滞\", \"血瘀\", \"气虚\", \"阳虚\"], \"prob\": [0.85, 0.85, 0.85, 0.85, 0.85, 0.85, 0.85]}", "calls": []}
+{"i": 372, "answer": "{\"out\": [\"气虚\", \"湿\"], \"prob\": [0.85, 0.70]}", "calls": []}
+{"i": 373, "answer": "{\"out\": [\"气虚\", \"阳虚\"], \"prob\": [0.92, 0.88]}", "calls": []}
+{"i": 374, "answer": "{\"out\": [\"气滞\", \"血瘀\"], \"prob\": [0.92, 0.94]}", "calls": []}
+{"i": 375, "answer": "{\"out\":[\"脾\",\"气虚\"],\"prob\":[0.85,0.80]}", "calls": []}
+{"i": 376, "answer": "{\"out\": [\"心\", \"气虚\"], \"prob\": [0.85, 0.85]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 377, "answer": "{\"out\": [\"脾\", \"血瘀\", \"气虚\"], \"prob\": [0.94, 0.91, 0.89]}", "calls": []}
+{"i": 378, "answer": "{\"out\": [\"湿\", \"血瘀\", \"气虚\"], \"prob\": [0.85, 0.85, 0.85]}", "calls": []}
+{"i": 379, "answer": "{\n  \"out\": [\"脾\", \"痰\", \"气虚\", \"阳虚\"],\n  \"prob\": [0.92, 0.88, 0.86, 0.84]\n}", "calls": []}
+{"i": 380, "answer": "{\"out\": [\"脾\", \"肾\", \"湿\", \"血瘀\", \"气虚\"], \"prob\": [0.85, 0.85, 0.85, 0.85, 0.85]}", "calls": []}
+{"i": 381, "answer": "{\"out\": [\"肝\", \"气滞\"], \"prob\": [0.85, 0.88]}", "calls": []}
+{"i": 382, "answer": "{\"out\": [\"心\", \"气虚\"], \"prob\": [0.95, 0.85]}", "calls": []}
+{"i": 383, "answer": "{\"out\": [\"湿\",\"气虚\"], \"prob\": [0.85, 0.85]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["湿", "气虚"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "气滞", "血瘀", "气虚", "阳虚"]}}]}
+{"i": 384, "answer": "{\"out\":[\"气虚\",\"湿\"],\"prob\":[0.9,0.9]}", "calls": []}
+{"i": 385, "answer": "{\"out\": [\"热\", \"气虚\"], \"prob\": [0.90, 0.85]}", "calls": []}
+{"i": 386, "answer": "{\"out\": [\"脾\", \"痰\"], \"prob\": [0.9, 0.8]}", "calls": []}
+{"i": 387, "answer": "{\"out\":[\"气虚\",\"湿\"],\"prob\":[0.85,0.75]}", "calls": []}
+{"i": 388, "answer": "{\n  \"out\": [\"痰\", \"湿\", \"阳虚\"],\n  \"prob\": [0.93, 0.88, 0.82]\n}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "肾", "痰", "湿", "气虚", "阳虚"]}}]}
+{"i": 389, "answer": "{\"out\": [\"脾\",\"肾\"], \"prob\": [0.95, 0.90]}", "calls": []}
+{"i": 390, "answer": "{\"out\": [\"肾\", \"气虚\"], \"prob\": [0.95, 0.92]}", "calls": []}
+{"i": 391, "answer": "{\"out\": [\"气滞\"], \"prob\": [0.85]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["气滞", "气虚"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "脾", "肝", "肾", "痰", "湿", "热", "血瘀", "阳虚"]}}]}
+{"i": 392, "answer": "{\"out\": [\"气滞\", \"血瘀\"], \"prob\": [0.85, 0.80]}", "calls": []}
+{"i": 393, "answer": "{\"out\": [\"脾\", \"肾\", \"气虚\"], \"prob\": [0.90, 0.85, 0.80]}", "calls": []}
+{"i": 394, "answer": "{\"out\": [\"气滞\", \"湿\"], \"prob\": [0.92, 0.80]}", "calls": []}
+{"i": 395, "answer": "{\"out\": [\"气滞\", \"血瘀\"], \"prob\": [0.95, 0.92]}", "calls": []}
+{"i": 396, "answer": "{\"out\": [\"气滞\", \"湿\"], \"prob\": [0.85, 0.80]}", "calls": []}
+{"i": 397, "answer": "{\"out\": [\"肾\", \"气虚\"], \"prob\": [0.90, 0.85]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "肾"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["肝"]}}]}
+{"i": 398, "answer": "{\"out\": [\"肝\"], \"prob\": [0.95]}", "calls": [{"name": "tixing_panduan", "args": {"question_type": "定证素"}}, {"name": "zhengsu_hedui", "args": {"elements": ["心", "肝", "肾", "气虚"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["脾"]}}, {"name": "zhengsu_hedui", "args": {"elements": ["湿"]}}]}
+{"i": 399, "answer": "{\n  \"out\": [\"心\", \"气虚\"],\n  \"prob\": [0.92, 0.88]\n}", "calls": []}

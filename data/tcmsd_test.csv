@@ -1,0 +1,1501 @@
+i,official_file,line,syndrome,n_in_official_dev,department,disease_found,syndrome_under_disease,disease_group,similar_to_development
+0,test.json,3,气虚不摄证,9,internal medicine,1,0,101,0
+1,test.json,5,气虚不摄证,9,internal medicine,1,1,0,0
+2,test.json,9,气虚不摄证,9,internal medicine,1,0,101,0
+3,test.json,14,气虚血瘀证,923,internal medicine,1,1,2,0
+4,test.json,16,气虚血瘀证,923,internal medicine,1,0,6,0
+5,test.json,21,气虚血瘀证,923,internal medicine,1,0,6,0
+6,test.json,28,气虚血瘀证,923,internal medicine,1,1,10,0
+7,test.json,31,气虚血瘀证,923,internal medicine,1,0,6,0
+8,test.json,37,气虚血瘀证,923,internal medicine,1,1,2,0
+9,test.json,38,气虚血瘀证,923,internal medicine,1,0,13,0
+10,test.json,39,气虚血瘀证,923,internal medicine,1,1,5,0
+11,test.json,40,气虚血瘀证,923,internal medicine,1,1,1,0
+12,test.json,44,气虚血瘀证,923,internal medicine,1,1,2,0
+13,test.json,46,气虚血瘀证,923,internal medicine,1,1,2,0
+14,test.json,51,气虚血瘀证,923,internal medicine,1,1,1,0
+15,test.json,59,气虚血瘀证,923,internal medicine,1,1,7,0
+16,test.json,69,气虚血瘀证,923,internal medicine,1,1,2,0
+17,test.json,70,气虚血瘀证,923,internal medicine,1,1,1,0
+18,test.json,74,气虚血瘀证,923,internal medicine,1,1,1,0
+19,test.json,75,气虚血瘀证,923,internal medicine,1,0,106,0
+20,test.json,79,气虚血瘀证,923,internal medicine,1,1,3,0
+21,test.json,91,气虚血瘀证,923,internal medicine,1,1,1,0
+22,test.json,93,气虚血瘀证,923,internal medicine,0,0,9,0
+23,test.json,96,气虚血瘀证,923,internal medicine,1,0,6,0
+24,test.json,101,气虚血瘀证,923,internal medicine,1,1,10,0
+25,test.json,102,气虚血瘀证,923,internal medicine,1,1,2,0
+26,test.json,106,气虚血瘀证,923,internal medicine,1,1,5,0
+27,test.json,107,气虚血瘀证,923,internal medicine,1,1,2,0
+28,test.json,110,气虚血瘀证,923,internal medicine,1,1,2,0
+29,test.json,111,气虚血瘀证,923,internal medicine,1,1,10,0
+30,test.json,112,气虚血瘀证,923,internal medicine,1,0,4,0
+31,test.json,115,气虚血瘀证,923,internal medicine,1,1,7,0
+32,test.json,120,气虚血瘀证,923,internal medicine,1,1,1,0
+33,test.json,123,气虚血瘀证,923,internal medicine,1,0,4,0
+34,test.json,124,气虚血瘀证,923,internal medicine,1,1,1,0
+35,test.json,129,气虚血瘀证,923,internal medicine,1,1,2,1
+36,test.json,133,气虚血瘀证,923,internal medicine,0,0,9,0
+37,test.json,135,气虚血瘀证,923,internal medicine,1,1,1,0
+38,test.json,137,气虚血瘀证,923,internal medicine,1,1,5,0
+39,test.json,141,气虚血瘀证,923,internal medicine,1,1,1,0
+40,test.json,155,气虚血瘀证,923,internal medicine,1,0,6,0
+41,test.json,160,气虚血瘀证,923,internal medicine,1,0,72,1
+42,test.json,161,气虚血瘀证,923,internal medicine,1,1,3,0
+43,test.json,162,气虚血瘀证,923,internal medicine,1,0,6,0
+44,test.json,164,气虚血瘀证,923,internal medicine,1,1,1,0
+45,test.json,166,气虚血瘀证,923,internal medicine,1,1,1,0
+46,test.json,170,气虚血瘀证,923,internal medicine,1,0,6,0
+47,test.json,177,气虚血瘀证,923,internal medicine,1,1,1,0
+48,test.json,178,气虚血瘀证,923,internal medicine,1,1,10,0
+49,test.json,181,气虚血瘀证,923,orthopedics,0,0,201,0
+50,test.json,189,气虚血瘀证,923,internal medicine,1,1,2,0
+51,test.json,192,气虚血瘀证,923,internal medicine,1,1,1,0
+52,test.json,193,气虚血瘀证,923,internal medicine,1,0,13,0
+53,test.json,194,气虚血瘀证,923,internal medicine,1,1,1,0
+54,test.json,200,气虚血瘀证,923,internal medicine,1,1,1,0
+55,test.json,210,气虚血瘀证,923,internal medicine,1,1,7,0
+56,test.json,211,气虚血瘀证,923,internal medicine,1,1,1,0
+57,test.json,218,气虚血瘀证,923,internal medicine,1,1,5,0
+58,test.json,223,气虚血瘀证,923,internal medicine,1,1,7,0
+59,test.json,224,气虚血瘀证,923,orthopedics,1,0,133,0
+60,test.json,228,气虚血瘀证,923,internal medicine,1,1,3,0
+61,test.json,229,气虚血瘀证,923,internal medicine,1,1,1,0
+62,test.json,230,气虚血瘀证,923,internal medicine,1,0,13,0
+63,test.json,232,气虚血瘀证,923,internal medicine,1,1,2,0
+64,test.json,233,气虚血瘀证,923,internal medicine,1,1,2,0
+65,test.json,235,气虚血瘀证,923,internal medicine,1,1,5,0
+66,test.json,239,气虚血瘀证,923,internal medicine,1,1,10,0
+67,test.json,241,气虚血瘀证,923,internal medicine,1,1,10,0
+68,test.json,244,气虚血瘀证,923,internal medicine,1,1,5,0
+69,test.json,251,气虚血瘀证,923,gynecology,1,0,107,0
+70,test.json,256,气虚血瘀证,923,internal medicine,1,0,6,0
+71,test.json,257,气虚血瘀证,923,internal medicine,1,1,1,0
+72,test.json,263,气虚血瘀证,923,internal medicine,1,1,12,0
+73,test.json,268,气虚血瘀证,923,internal medicine,1,0,6,0
+74,test.json,270,气虚血瘀证,923,internal medicine,1,1,12,0
+75,test.json,271,气虚血瘀证,923,internal medicine,1,1,5,0
+76,test.json,279,气虚血瘀证,923,internal medicine,1,1,1,1
+77,test.json,286,气虚血瘀证,923,internal medicine,1,0,23,0
+78,test.json,290,气虚血瘀证,923,internal medicine,1,0,72,0
+79,test.json,291,气虚血瘀证,923,internal medicine,1,0,6,0
+80,test.json,292,气虚血瘀证,923,internal medicine,1,1,5,0
+81,test.json,294,气虚血瘀证,923,internal medicine,1,1,2,0
+82,test.json,297,气虚血瘀证,923,internal medicine,1,1,10,0
+83,test.json,300,气虚血瘀证,923,internal medicine,1,1,2,0
+84,test.json,305,气虚血瘀证,923,internal medicine,1,1,2,0
+85,test.json,319,气虚血瘀证,923,internal medicine,1,1,2,0
+86,test.json,320,气虚血瘀证,923,gynecology,1,0,107,0
+87,test.json,324,气虚血瘀证,923,internal medicine,1,1,1,0
+88,test.json,326,气虚血瘀证,923,internal medicine,1,1,2,0
+89,test.json,336,气虚血瘀证,923,internal medicine,1,1,10,0
+90,test.json,339,气虚血瘀证,923,gynecology,1,0,107,0
+91,test.json,348,气虚血瘀证,923,internal medicine,1,1,2,0
+92,test.json,355,气虚血瘀证,923,internal medicine,1,1,2,0
+93,test.json,359,气虚血瘀证,923,internal medicine,1,1,1,0
+94,test.json,365,气虚血瘀证,923,internal medicine,1,1,5,0
+95,test.json,366,气虚血瘀证,923,internal medicine,1,1,1,0
+96,test.json,368,气虚血瘀证,923,internal medicine,1,1,2,0
+97,test.json,373,气虚血瘀证,923,internal medicine,1,1,10,0
+98,test.json,374,气虚血瘀证,923,internal medicine,1,1,1,0
+99,test.json,377,气虚血瘀证,923,internal medicine,1,1,12,0
+100,test.json,382,气虚血瘀证,923,internal medicine,1,1,1,0
+101,test.json,383,气虚血瘀证,923,internal medicine,1,1,10,0
+102,test.json,385,气虚血瘀证,923,internal medicine,1,1,1,0
+103,test.json,386,气虚血瘀证,923,internal medicine,1,1,1,0
+104,test.json,387,气虚血瘀证,923,internal medicine,1,0,6,1
+105,test.json,397,气虚血瘀证,923,internal medicine,1,1,7,0
+106,test.json,399,气虚血瘀证,923,internal medicine,1,1,7,0
+107,test.json,405,气虚血瘀证,923,internal medicine,1,1,1,0
+108,test.json,406,气虚血瘀证,923,internal medicine,1,1,10,0
+109,test.json,412,气虚血瘀证,923,internal medicine,1,1,2,0
+110,test.json,413,气虚血瘀证,923,internal medicine,1,1,5,0
+111,test.json,418,气虚血瘀证,923,internal medicine,1,1,1,0
+112,test.json,420,气虚血瘀证,923,internal medicine,1,1,3,0
+113,test.json,425,气虚血瘀证,923,internal medicine,1,1,10,0
+114,test.json,426,气虚血瘀证,923,internal medicine,1,1,1,0
+115,test.json,430,气虚血瘀证,923,internal medicine,1,1,10,0
+116,test.json,432,气虚血瘀证,923,internal medicine,1,1,1,0
+117,test.json,435,气虚血瘀证,923,internal medicine,1,1,10,0
+118,test.json,437,气虚血瘀证,923,internal medicine,1,1,10,0
+119,test.json,438,气虚血瘀证,923,internal medicine,1,1,12,0
+120,test.json,443,气虚血瘀证,923,internal medicine,1,1,1,0
+121,test.json,444,气虚血瘀证,923,internal medicine,1,1,3,0
+122,test.json,445,气虚血瘀证,923,internal medicine,1,1,5,0
+123,test.json,447,气虚血瘀证,923,internal medicine,1,0,6,0
+124,test.json,462,气虚血瘀证,923,internal medicine,1,1,12,0
+125,test.json,464,气虚血瘀证,923,internal medicine,1,1,5,0
+126,test.json,466,气虚血瘀证,923,internal medicine,1,1,3,0
+127,test.json,472,气虚血瘀证,923,internal medicine,1,0,180,0
+128,test.json,475,气虚血瘀证,923,internal medicine,1,1,2,0
+129,test.json,480,气虚血瘀证,923,internal medicine,1,1,2,0
+130,test.json,481,气虚血瘀证,923,internal medicine,1,1,10,0
+131,test.json,491,气虚血瘀证,923,internal medicine,1,1,2,0
+132,test.json,495,气虚血瘀证,923,internal medicine,1,1,2,1
+133,test.json,496,气虚血瘀证,923,internal medicine,1,1,2,0
+134,test.json,502,气虚血瘀证,923,internal medicine,1,1,1,0
+135,test.json,504,气虚血瘀证,923,internal medicine,1,1,2,0
+136,test.json,505,气虚血瘀证,923,gynecology,1,1,87,0
+137,test.json,510,气虚血瘀证,923,internal medicine,1,1,1,0
+138,test.json,512,气虚血瘀证,923,internal medicine,1,1,2,1
+139,test.json,516,气虚血瘀证,923,internal medicine,1,0,6,0
+140,test.json,523,气虚血瘀证,923,internal medicine,1,1,2,0
+141,test.json,525,气虚血瘀证,923,internal medicine,1,0,155,0
+142,test.json,526,气虚血瘀证,923,internal medicine,1,1,5,0
+143,test.json,528,气虚血瘀证,923,internal medicine,1,1,3,0
+144,test.json,534,气虚血瘀证,923,internal medicine,1,1,1,0
+145,test.json,538,气虚血瘀证,923,internal medicine,1,1,1,1
+146,test.json,542,气虚血瘀证,923,internal medicine,1,0,6,0
+147,test.json,543,气虚血瘀证,923,internal medicine,1,1,2,0
+148,test.json,544,气虚血瘀证,923,internal medicine,1,1,1,0
+149,test.json,548,气虚血瘀证,923,internal medicine,1,1,7,0
+150,test.json,549,气虚血瘀证,923,internal medicine,1,1,12,0
+151,test.json,551,气虚血瘀证,923,internal medicine,1,1,2,0
+152,test.json,553,气虚血瘀证,923,internal medicine,1,1,10,0
+153,test.json,554,气虚血瘀证,923,internal medicine,1,1,10,0
+154,test.json,556,气虚血瘀证,923,internal medicine,1,1,1,0
+155,test.json,558,气虚血瘀证,923,internal medicine,1,1,1,0
+156,test.json,565,气虚血瘀证,923,internal medicine,1,1,7,0
+157,test.json,574,气虚血瘀证,923,internal medicine,1,1,104,0
+158,test.json,576,气虚血瘀证,923,internal medicine,1,1,110,0
+159,test.json,577,气虚血瘀证,923,internal medicine,1,1,1,0
+160,test.json,580,气虚血瘀证,923,internal medicine,1,1,2,0
+161,test.json,587,气虚血瘀证,923,internal medicine,1,1,5,0
+162,test.json,590,气虚血瘀证,923,internal medicine,1,1,2,0
+163,test.json,593,气虚血瘀证,923,internal medicine,1,1,2,0
+164,test.json,601,气虚血瘀证,923,internal medicine,1,1,5,0
+165,test.json,610,气虚血瘀证,923,internal medicine,1,1,2,0
+166,test.json,617,气虚血瘀证,923,internal medicine,1,0,106,0
+167,test.json,620,气虚血瘀证,923,internal medicine,1,1,3,0
+168,test.json,621,气虚血瘀证,923,internal medicine,1,1,1,0
+169,test.json,623,气虚血瘀证,923,internal medicine,1,1,1,0
+170,test.json,628,气虚血瘀证,923,internal medicine,1,1,7,0
+171,test.json,634,气虚血瘀证,923,internal medicine,1,1,1,0
+172,test.json,635,气虚血瘀证,923,internal medicine,1,1,5,0
+173,test.json,636,气虚血瘀证,923,internal medicine,1,1,12,0
+174,test.json,637,气虚血瘀证,923,internal medicine,1,1,10,0
+175,test.json,639,气虚血瘀证,923,internal medicine,1,1,2,0
+176,test.json,641,气虚血瘀证,923,internal medicine,0,0,9,0
+177,test.json,650,气虚血瘀证,923,internal medicine,1,1,1,0
+178,test.json,652,气虚血瘀证,923,internal medicine,1,1,2,0
+179,test.json,661,气虚血瘀证,923,internal medicine,1,1,1,0
+180,test.json,662,气虚血瘀证,923,internal medicine,1,1,1,0
+181,test.json,665,气虚血瘀证,923,internal medicine,1,1,12,0
+182,test.json,666,气虚血瘀证,923,internal medicine,1,1,10,0
+183,test.json,672,气虚血瘀证,923,internal medicine,1,1,1,0
+184,test.json,674,气虚血瘀证,923,internal medicine,1,1,1,0
+185,test.json,678,气虚血瘀证,923,internal medicine,1,0,155,0
+186,test.json,679,气虚血瘀证,923,internal medicine,1,0,8,0
+187,test.json,681,气虚血瘀证,923,internal medicine,1,0,6,0
+188,test.json,685,气虚血瘀证,923,internal medicine,1,1,2,0
+189,test.json,691,气虚血瘀证,923,internal medicine,1,1,161,0
+190,test.json,694,气虚血瘀证,923,internal medicine,1,1,10,0
+191,test.json,696,气虚血瘀证,923,orthopedics,1,0,41,0
+192,test.json,697,气虚血瘀证,923,internal medicine,1,1,10,0
+193,test.json,699,气虚血瘀证,923,internal medicine,1,1,1,0
+194,test.json,703,气虚血瘀证,923,internal medicine,1,1,1,0
+195,test.json,704,气虚血瘀证,923,internal medicine,1,1,2,0
+196,test.json,705,气虚血瘀证,923,internal medicine,1,1,5,0
+197,test.json,708,气虚血瘀证,923,internal medicine,1,1,1,0
+198,test.json,710,气虚血瘀证,923,internal medicine,1,0,4,0
+199,test.json,715,气虚血瘀证,923,internal medicine,1,1,2,0
+200,test.json,717,气虚血瘀证,923,internal medicine,1,1,1,0
+201,test.json,721,气虚血瘀证,923,internal medicine,1,1,1,0
+202,test.json,726,气虚血瘀证,923,internal medicine,1,1,7,0
+203,test.json,730,气虚血瘀证,923,internal medicine,1,0,83,0
+204,test.json,731,气虚血瘀证,923,internal medicine,1,1,1,0
+205,test.json,733,气虚血瘀证,923,internal medicine,1,1,2,0
+206,test.json,737,气虚血瘀证,923,internal medicine,1,0,96,0
+207,test.json,742,气虚血瘀证,923,internal medicine,1,1,2,0
+208,test.json,749,气虚血瘀证,923,internal medicine,1,1,2,0
+209,test.json,751,气虚血瘀证,923,internal medicine,1,0,83,0
+210,test.json,752,气虚血瘀证,923,internal medicine,1,1,2,0
+211,test.json,755,气虚血瘀证,923,internal medicine,1,1,1,0
+212,test.json,760,气虚血瘀证,923,internal medicine,1,1,3,0
+213,test.json,762,气虚血瘀证,923,internal medicine,1,1,2,0
+214,test.json,765,气虚血瘀证,923,internal medicine,1,1,104,0
+215,test.json,768,气虚血瘀证,923,internal medicine,1,1,2,0
+216,test.json,774,气虚血瘀证,923,internal medicine,1,1,1,0
+217,test.json,776,气虚血瘀证,923,internal medicine,1,1,10,0
+218,test.json,779,气虚血瘀证,923,internal medicine,1,0,83,0
+219,test.json,784,气虚血瘀证,923,internal medicine,1,1,3,0
+220,test.json,790,气虚血瘀证,923,internal medicine,1,1,1,0
+221,test.json,791,气虚血瘀证,923,internal medicine,1,1,1,0
+222,test.json,792,气虚血瘀证,923,internal medicine,1,1,2,0
+223,test.json,794,气虚血瘀证,923,internal medicine,1,1,1,0
+224,test.json,797,气虚血瘀证,923,internal medicine,1,1,1,0
+225,test.json,799,气虚血瘀证,923,internal medicine,1,1,10,0
+226,test.json,801,气虚血瘀证,923,internal medicine,1,0,83,0
+227,test.json,804,气虚血瘀证,923,internal medicine,1,1,1,0
+228,test.json,805,气虚血瘀证,923,internal medicine,1,1,2,0
+229,test.json,809,气虚血瘀证,923,internal medicine,1,1,1,0
+230,test.json,814,气虚血瘀证,923,internal medicine,1,0,106,0
+231,test.json,815,气虚血瘀证,923,internal medicine,1,1,2,0
+232,test.json,817,气虚血瘀证,923,internal medicine,1,1,161,0
+233,test.json,820,气虚血瘀证,923,internal medicine,1,1,5,0
+234,test.json,827,气虚血瘀证,923,internal medicine,1,1,1,0
+235,test.json,830,气虚血瘀证,923,internal medicine,1,1,1,0
+236,test.json,833,气虚血瘀证,923,internal medicine,1,0,6,0
+237,test.json,835,气虚血瘀证,923,internal medicine,1,1,3,0
+238,test.json,841,气虚血瘀证,923,internal medicine,1,0,13,0
+239,test.json,847,气虚血瘀证,923,internal medicine,1,1,7,0
+240,test.json,853,气虚血瘀证,923,internal medicine,1,1,2,0
+241,test.json,855,气虚血瘀证,923,internal medicine,1,1,1,0
+242,test.json,856,气虚血瘀证,923,internal medicine,1,1,1,0
+243,test.json,858,气虚血瘀证,923,internal medicine,1,1,104,0
+244,test.json,859,气虚血瘀证,923,internal medicine,1,1,10,0
+245,test.json,862,气虚血瘀证,923,internal medicine,1,1,7,0
+246,test.json,870,气虚血瘀证,923,internal medicine,1,1,2,0
+247,test.json,881,气虚血瘀证,923,internal medicine,1,1,1,0
+248,test.json,887,气虚血瘀证,923,internal medicine,1,1,1,0
+249,test.json,891,气虚血瘀证,923,internal medicine,1,0,6,0
+250,test.json,892,气虚血瘀证,923,internal medicine,1,1,5,0
+251,test.json,900,气虚血瘀证,923,internal medicine,1,1,1,0
+252,test.json,903,气虚血瘀证,923,internal medicine,1,1,2,0
+253,test.json,904,气虚血瘀证,923,internal medicine,1,1,2,0
+254,test.json,910,气虚血瘀证,923,internal medicine,1,1,7,0
+255,test.json,911,气虚血瘀证,923,internal medicine,1,0,56,0
+256,test.json,919,气虚血瘀证,923,internal medicine,1,1,1,0
+257,test.json,924,气虚血瘀证,923,internal medicine,1,1,1,0
+258,test.json,925,气虚血瘀证,923,internal medicine,1,1,1,0
+259,test.json,926,气虚血瘀证,923,internal medicine,1,1,1,0
+260,test.json,928,气虚血瘀证,923,internal medicine,1,1,1,0
+261,test.json,933,湿热下注证,872,surgery,1,1,20,1
+262,test.json,939,湿热下注证,872,surgery,1,1,20,1
+263,test.json,941,湿热下注证,872,surgery,1,1,20,1
+264,test.json,951,湿热下注证,872,surgery,1,1,20,1
+265,test.json,959,湿热下注证,872,surgery,1,0,22,0
+266,test.json,960,湿热下注证,872,surgery,1,0,22,0
+267,test.json,961,湿热下注证,872,surgery,1,1,20,1
+268,test.json,966,湿热下注证,872,surgery,1,1,25,1
+269,test.json,969,湿热下注证,872,surgery,1,1,24,1
+270,test.json,971,湿热下注证,872,surgery,1,1,20,1
+271,test.json,972,湿热下注证,872,surgery,1,1,25,0
+272,test.json,980,湿热下注证,872,surgery,1,1,20,1
+273,test.json,1003,湿热下注证,872,surgery,1,1,24,1
+274,test.json,1005,湿热下注证,872,surgery,1,1,18,0
+275,test.json,1007,湿热下注证,872,surgery,1,1,20,1
+276,test.json,1008,湿热下注证,872,surgery,1,1,111,1
+277,test.json,1009,湿热下注证,872,surgery,1,1,25,0
+278,test.json,1012,湿热下注证,872,surgery,1,1,20,1
+279,test.json,1036,湿热下注证,872,surgery,1,1,25,1
+280,test.json,1047,湿热下注证,872,surgery,1,1,25,1
+281,test.json,1057,湿热下注证,872,surgery,1,1,20,1
+282,test.json,1058,湿热下注证,872,surgery,1,1,117,1
+283,test.json,1063,湿热下注证,872,surgery,1,1,18,1
+284,test.json,1064,湿热下注证,872,surgery,1,1,25,1
+285,test.json,1071,湿热下注证,872,surgery,1,1,20,0
+286,test.json,1073,湿热下注证,872,surgery,1,1,25,1
+287,test.json,1074,湿热下注证,872,surgery,1,1,25,0
+288,test.json,1078,湿热下注证,872,surgery,1,1,25,0
+289,test.json,1083,湿热下注证,872,surgery,1,1,20,1
+290,test.json,1084,湿热下注证,872,surgery,1,1,20,1
+291,test.json,1089,湿热下注证,872,surgery,1,1,25,0
+292,test.json,1090,湿热下注证,872,surgery,1,1,25,1
+293,test.json,1091,湿热下注证,872,surgery,1,1,111,1
+294,test.json,1096,湿热下注证,872,surgery,1,1,25,0
+295,test.json,1100,湿热下注证,872,surgery,1,1,25,1
+296,test.json,1101,湿热下注证,872,surgery,1,1,20,1
+297,test.json,1102,湿热下注证,872,surgery,1,1,18,1
+298,test.json,1109,湿热下注证,872,surgery,1,1,25,1
+299,test.json,1110,湿热下注证,872,surgery,1,1,25,1
+300,test.json,1112,湿热下注证,872,surgery,1,1,25,1
+301,test.json,1123,湿热下注证,872,surgery,1,1,18,1
+302,test.json,1134,湿热下注证,872,surgery,1,1,18,1
+303,test.json,1135,湿热下注证,872,surgery,1,1,25,1
+304,test.json,1136,湿热下注证,872,surgery,1,1,24,0
+305,test.json,1138,湿热下注证,872,surgery,1,0,22,0
+306,test.json,1141,湿热下注证,872,surgery,1,1,20,0
+307,test.json,1146,湿热下注证,872,surgery,1,1,20,1
+308,test.json,1150,湿热下注证,872,surgery,1,1,25,0
+309,test.json,1155,湿热下注证,872,surgery,1,1,20,1
+310,test.json,1157,湿热下注证,872,surgery,1,0,202,0
+311,test.json,1164,湿热下注证,872,surgery,1,0,118,0
+312,test.json,1165,湿热下注证,872,surgery,1,1,20,1
+313,test.json,1166,湿热下注证,872,surgery,1,1,18,1
+314,test.json,1167,湿热下注证,872,surgery,1,1,20,0
+315,test.json,1172,湿热下注证,872,surgery,1,1,25,0
+316,test.json,1176,湿热下注证,872,surgery,1,1,20,1
+317,test.json,1178,湿热下注证,872,surgery,1,1,20,1
+318,test.json,1183,湿热下注证,872,surgery,1,1,25,1
+319,test.json,1192,湿热下注证,872,surgery,1,1,25,1
+320,test.json,1198,湿热下注证,872,surgery,1,1,117,1
+321,test.json,1201,湿热下注证,872,surgery,1,1,20,0
+322,test.json,1204,湿热下注证,872,surgery,1,1,20,0
+323,test.json,1231,湿热下注证,872,surgery,1,1,20,1
+324,test.json,1234,湿热下注证,872,surgery,1,1,25,1
+325,test.json,1251,湿热下注证,872,surgery,1,1,18,1
+326,test.json,1256,湿热下注证,872,surgery,1,1,25,0
+327,test.json,1264,湿热下注证,872,surgery,1,1,20,1
+328,test.json,1266,湿热下注证,872,surgery,1,1,20,1
+329,test.json,1271,湿热下注证,872,surgery,1,0,22,1
+330,test.json,1273,湿热下注证,872,surgery,1,0,22,1
+331,test.json,1277,湿热下注证,872,internal medicine,1,0,203,0
+332,test.json,1280,湿热下注证,872,surgery,1,1,25,1
+333,test.json,1288,湿热下注证,872,surgery,1,1,25,0
+334,test.json,1292,湿热下注证,872,surgery,1,1,20,1
+335,test.json,1298,湿热下注证,872,surgery,1,1,20,1
+336,test.json,1302,湿热下注证,872,surgery,1,1,20,0
+337,test.json,1305,湿热下注证,872,surgery,1,0,22,0
+338,test.json,1317,湿热下注证,872,surgery,1,1,20,1
+339,test.json,1322,湿热下注证,872,surgery,1,1,18,1
+340,test.json,1323,湿热下注证,872,surgery,1,1,20,0
+341,test.json,1334,湿热下注证,872,surgery,1,1,20,0
+342,test.json,1339,湿热下注证,872,surgery,1,0,22,1
+343,test.json,1341,湿热下注证,872,surgery,1,0,95,1
+344,test.json,1345,湿热下注证,872,surgery,1,1,20,1
+345,test.json,1355,湿热下注证,872,surgery,1,1,18,1
+346,test.json,1356,湿热下注证,872,surgery,1,1,20,0
+347,test.json,1362,湿热下注证,872,surgery,1,0,22,1
+348,test.json,1369,湿热下注证,872,surgery,1,1,25,0
+349,test.json,1370,湿热下注证,872,surgery,1,1,20,1
+350,test.json,1371,湿热下注证,872,surgery,1,1,20,1
+351,test.json,1372,湿热下注证,872,surgery,1,0,22,1
+352,test.json,1373,湿热下注证,872,surgery,1,1,20,1
+353,test.json,1379,湿热下注证,872,surgery,1,1,18,1
+354,test.json,1382,湿热下注证,872,surgery,1,1,20,1
+355,test.json,1385,湿热下注证,872,surgery,1,1,20,1
+356,test.json,1399,湿热下注证,872,surgery,1,1,18,1
+357,test.json,1404,湿热下注证,872,surgery,1,1,25,1
+358,test.json,1405,湿热下注证,872,surgery,1,1,18,1
+359,test.json,1408,湿热下注证,872,surgery,1,1,25,0
+360,test.json,1413,湿热下注证,872,surgery,1,1,25,0
+361,test.json,1420,湿热下注证,872,surgery,1,1,20,1
+362,test.json,1426,湿热下注证,872,surgery,1,1,18,1
+363,test.json,1437,湿热下注证,872,surgery,1,1,25,1
+364,test.json,1438,湿热下注证,872,surgery,1,1,20,1
+365,test.json,1443,湿热下注证,872,surgery,1,1,20,1
+366,test.json,1448,湿热下注证,872,surgery,1,1,111,0
+367,test.json,1449,湿热下注证,872,surgery,1,1,18,1
+368,test.json,1452,湿热下注证,872,surgery,1,1,25,0
+369,test.json,1453,湿热下注证,872,surgery,1,0,22,1
+370,test.json,1454,湿热下注证,872,surgery,1,1,17,1
+371,test.json,1473,湿热下注证,872,surgery,1,0,22,0
+372,test.json,1485,湿热下注证,872,surgery,1,1,20,0
+373,test.json,1493,湿热下注证,872,gynecology,1,1,16,0
+374,test.json,1496,湿热下注证,872,surgery,1,1,20,0
+375,test.json,1498,湿热下注证,872,surgery,1,0,138,1
+376,test.json,1509,湿热下注证,872,surgery,1,0,202,0
+377,test.json,1511,湿热下注证,872,surgery,1,1,20,1
+378,test.json,1514,湿热下注证,872,surgery,1,1,18,0
+379,test.json,1515,湿热下注证,872,surgery,1,1,111,1
+380,test.json,1517,湿热下注证,872,surgery,1,1,18,0
+381,test.json,1520,湿热下注证,872,surgery,1,1,20,1
+382,test.json,1521,湿热下注证,872,surgery,1,1,20,1
+383,test.json,1529,湿热下注证,872,surgery,1,1,20,1
+384,test.json,1533,湿热下注证,872,surgery,1,1,20,1
+385,test.json,1540,湿热下注证,872,surgery,1,0,22,1
+386,test.json,1546,湿热下注证,872,surgery,1,1,20,1
+387,test.json,1548,湿热下注证,872,"pediatrics, ophthalmology and otorhinolaryngology",1,0,204,0
+388,test.json,1560,湿热下注证,872,surgery,1,1,25,1
+389,test.json,1564,湿热下注证,872,surgery,1,0,22,0
+390,test.json,1566,湿热下注证,872,gynecology,1,1,115,0
+391,test.json,1567,湿热下注证,872,surgery,1,1,24,1
+392,test.json,1570,湿热下注证,872,surgery,1,1,25,1
+393,test.json,1573,湿热下注证,872,surgery,1,1,20,1
+394,test.json,1574,湿热下注证,872,surgery,1,1,18,1
+395,test.json,1576,湿热下注证,872,surgery,1,1,20,1
+396,test.json,1577,湿热下注证,872,surgery,1,1,20,1
+397,test.json,1584,湿热下注证,872,surgery,1,1,20,1
+398,test.json,1592,湿热下注证,872,surgery,1,1,25,1
+399,test.json,1594,湿热下注证,872,surgery,1,1,20,1
+400,test.json,1595,湿热下注证,872,internal medicine,1,1,197,0
+401,test.json,1597,湿热下注证,872,surgery,1,1,25,0
+402,test.json,1598,湿热下注证,872,surgery,1,1,20,1
+403,test.json,1601,湿热下注证,872,surgery,1,1,20,1
+404,test.json,1606,湿热下注证,872,surgery,1,1,20,1
+405,test.json,1609,湿热下注证,872,internal medicine,1,0,26,1
+406,test.json,1619,湿热下注证,872,surgery,1,1,20,1
+407,test.json,1628,湿热下注证,872,surgery,1,1,25,0
+408,test.json,1630,湿热下注证,872,surgery,1,1,20,0
+409,test.json,1638,湿热下注证,872,surgery,1,1,24,1
+410,test.json,1639,湿热下注证,872,surgery,1,0,22,0
+411,test.json,1650,湿热下注证,872,surgery,1,1,117,1
+412,test.json,1656,湿热下注证,872,surgery,1,1,20,1
+413,test.json,1666,湿热下注证,872,surgery,1,1,20,1
+414,test.json,1670,湿热下注证,872,surgery,1,1,20,0
+415,test.json,1679,湿热下注证,872,surgery,1,1,20,1
+416,test.json,1681,湿热下注证,872,surgery,1,1,25,1
+417,test.json,1683,湿热下注证,872,surgery,1,0,202,1
+418,test.json,1685,湿热下注证,872,surgery,1,1,25,1
+419,test.json,1691,湿热下注证,872,surgery,1,1,25,1
+420,test.json,1700,湿热下注证,872,surgery,1,1,25,0
+421,test.json,1701,湿热下注证,872,surgery,1,1,20,1
+422,test.json,1702,湿热下注证,872,surgery,1,1,18,0
+423,test.json,1708,湿热下注证,872,surgery,1,1,20,0
+424,test.json,1712,湿热下注证,872,surgery,1,1,25,0
+425,test.json,1715,湿热下注证,872,surgery,1,1,18,1
+426,test.json,1724,湿热下注证,872,surgery,1,1,20,1
+427,test.json,1726,湿热下注证,872,surgery,1,1,25,0
+428,test.json,1729,湿热下注证,872,surgery,1,1,25,1
+429,test.json,1730,湿热下注证,872,surgery,1,1,20,1
+430,test.json,1734,湿热下注证,872,surgery,1,1,20,1
+431,test.json,1736,湿热下注证,872,surgery,1,1,20,0
+432,test.json,1746,湿热下注证,872,surgery,1,1,20,1
+433,test.json,1748,湿热下注证,872,surgery,1,1,25,1
+434,test.json,1751,湿热下注证,872,surgery,1,1,25,1
+435,test.json,1756,湿热下注证,872,surgery,1,1,18,0
+436,test.json,1757,湿热下注证,872,surgery,1,1,20,0
+437,test.json,1759,湿热下注证,872,surgery,1,1,19,1
+438,test.json,1760,湿热下注证,872,surgery,1,1,25,1
+439,test.json,1778,湿热下注证,872,surgery,1,1,20,1
+440,test.json,1780,湿热下注证,872,surgery,1,1,20,1
+441,test.json,1786,湿热下注证,872,surgery,1,1,20,0
+442,test.json,1787,湿热下注证,872,surgery,1,1,25,0
+443,test.json,1789,湿热下注证,872,surgery,1,0,22,1
+444,test.json,1796,湿热下注证,872,surgery,1,0,54,0
+445,test.json,1801,湿热下注证,872,surgery,1,1,20,0
+446,test.json,1802,湿热下注证,872,surgery,1,1,25,1
+447,test.json,1805,脾肾两虚证,114,internal medicine,1,0,56,0
+448,test.json,1806,脾肾两虚证,114,internal medicine,1,0,120,0
+449,test.json,1808,脾肾两虚证,114,internal medicine,1,0,28,0
+450,test.json,1809,脾肾两虚证,114,internal medicine,1,0,28,0
+451,test.json,1815,脾肾两虚证,114,internal medicine,1,0,30,0
+452,test.json,1817,脾肾两虚证,114,internal medicine,1,0,28,0
+453,test.json,1818,脾肾两虚证,114,internal medicine,1,0,30,0
+454,test.json,1819,脾肾两虚证,114,internal medicine,1,0,27,0
+455,test.json,1826,脾肾两虚证,114,internal medicine,1,0,205,0
+456,test.json,1827,脾肾两虚证,114,internal medicine,1,0,28,0
+457,test.json,1829,脾肾两虚证,114,internal medicine,1,0,28,0
+458,test.json,1836,脾肾两虚证,114,internal medicine,1,0,28,0
+459,test.json,1837,脾肾两虚证,114,internal medicine,1,0,29,0
+460,test.json,1838,脾肾两虚证,114,internal medicine,1,0,28,0
+461,test.json,1840,脾肾两虚证,114,internal medicine,1,0,30,0
+462,test.json,1844,脾肾两虚证,114,internal medicine,1,0,30,0
+463,test.json,1846,脾肾两虚证,114,internal medicine,1,0,28,0
+464,test.json,1848,脾肾两虚证,114,internal medicine,1,0,30,0
+465,test.json,1850,脾肾两虚证,114,internal medicine,1,0,30,0
+466,test.json,1861,脾肾两虚证,114,internal medicine,1,0,28,0
+467,test.json,1867,脾肾两虚证,114,internal medicine,1,0,28,0
+468,test.json,1869,脾肾两虚证,114,internal medicine,1,0,79,0
+469,test.json,1873,脾肾两虚证,114,internal medicine,1,0,28,0
+470,test.json,1883,脾肾两虚证,114,internal medicine,1,0,30,0
+471,test.json,1885,脾肾两虚证,114,internal medicine,1,0,28,0
+472,test.json,1890,脾肾两虚证,114,internal medicine,1,0,28,0
+473,test.json,1893,脾肾两虚证,114,internal medicine,1,0,30,0
+474,test.json,1901,脾肾两虚证,114,internal medicine,1,0,30,0
+475,test.json,1910,脾肾两虚证,114,internal medicine,1,0,30,1
+476,test.json,1914,脾肾两虚证,114,internal medicine,1,0,29,0
+477,test.json,1928,正虚瘀结证,222,oncology,1,1,33,0
+478,test.json,1934,正虚瘀结证,222,oncology,1,1,33,0
+479,test.json,1939,正虚瘀结证,222,oncology,1,0,34,0
+480,test.json,1946,正虚瘀结证,222,gynecology,1,0,45,0
+481,test.json,1949,正虚瘀结证,222,oncology,1,0,206,0
+482,test.json,1950,正虚瘀结证,222,oncology,1,1,35,0
+483,test.json,1952,正虚瘀结证,222,oncology,1,1,122,0
+484,test.json,1956,正虚瘀结证,222,oncology,1,1,33,0
+485,test.json,1961,正虚瘀结证,222,oncology,1,1,122,0
+486,test.json,1965,正虚瘀结证,222,internal medicine,1,0,207,0
+487,test.json,1966,正虚瘀结证,222,oncology,1,1,35,0
+488,test.json,1969,正虚瘀结证,222,oncology,1,1,33,0
+489,test.json,1970,正虚瘀结证,222,oncology,1,1,35,0
+490,test.json,1971,正虚瘀结证,222,internal medicine,0,0,123,0
+491,test.json,1974,正虚瘀结证,222,oncology,1,1,33,1
+492,test.json,1996,正虚瘀结证,222,oncology,1,1,33,0
+493,test.json,1999,正虚瘀结证,222,oncology,1,1,33,0
+494,test.json,2001,正虚瘀结证,222,oncology,1,1,35,1
+495,test.json,2011,正虚瘀结证,222,oncology,1,1,33,0
+496,test.json,2013,正虚瘀结证,222,oncology,1,1,33,0
+497,test.json,2016,正虚瘀结证,222,oncology,1,1,33,0
+498,test.json,2018,正虚瘀结证,222,oncology,1,1,33,0
+499,test.json,2022,正虚瘀结证,222,oncology,1,1,33,0
+500,test.json,2023,正虚瘀结证,222,oncology,1,1,33,0
+501,test.json,2024,正虚瘀结证,222,oncology,1,1,33,0
+502,test.json,2027,正虚瘀结证,222,oncology,1,1,33,0
+503,test.json,2029,正虚瘀结证,222,oncology,1,1,33,0
+504,test.json,2031,正虚瘀结证,222,oncology,1,1,33,0
+505,test.json,2037,正虚瘀结证,222,oncology,1,1,33,0
+506,test.json,2039,正虚瘀结证,222,oncology,1,1,122,0
+507,test.json,2043,正虚瘀结证,222,oncology,1,1,33,1
+508,test.json,2044,正虚瘀结证,222,oncology,1,1,33,1
+509,test.json,2045,正虚瘀结证,222,oncology,1,1,33,0
+510,test.json,2047,正虚瘀结证,222,oncology,1,1,33,1
+511,test.json,2054,正虚瘀结证,222,oncology,1,1,33,0
+512,test.json,2059,正虚瘀结证,222,oncology,1,1,33,0
+513,test.json,2060,正虚瘀结证,222,oncology,1,1,33,0
+514,test.json,2061,正虚瘀结证,222,oncology,1,1,124,0
+515,test.json,2067,正虚瘀结证,222,oncology,1,1,33,0
+516,test.json,2072,正虚瘀结证,222,oncology,1,1,33,0
+517,test.json,2077,正虚瘀结证,222,oncology,1,1,35,1
+518,test.json,2079,正虚瘀结证,222,oncology,1,1,33,0
+519,test.json,2080,正虚瘀结证,222,oncology,1,1,33,0
+520,test.json,2090,正虚瘀结证,222,oncology,1,0,208,0
+521,test.json,2091,正虚瘀结证,222,oncology,1,1,33,0
+522,test.json,2094,正虚瘀结证,222,oncology,1,1,33,0
+523,test.json,2095,正虚瘀结证,222,oncology,1,1,33,0
+524,test.json,2098,正虚瘀结证,222,oncology,1,1,33,0
+525,test.json,2109,正虚瘀结证,222,oncology,1,1,33,0
+526,test.json,2111,正虚瘀结证,222,oncology,1,1,33,0
+527,test.json,2123,正虚瘀结证,222,oncology,1,1,209,0
+528,test.json,2128,正虚瘀结证,222,oncology,1,1,33,0
+529,test.json,2132,正虚瘀结证,222,oncology,1,1,33,0
+530,test.json,2133,正虚瘀结证,222,oncology,0,0,36,0
+531,test.json,2134,正虚瘀结证,222,oncology,1,1,33,0
+532,test.json,2139,正虚瘀结证,222,oncology,1,1,33,0
+533,test.json,2142,气滞血瘀证,533,internal medicine,1,1,50,0
+534,test.json,2146,气滞血瘀证,533,orthopedics,0,0,210,0
+535,test.json,2147,气滞血瘀证,533,gynecology,1,1,45,0
+536,test.json,2152,气滞血瘀证,533,internal medicine,1,0,65,0
+537,test.json,2153,气滞血瘀证,533,orthopedics,1,1,41,0
+538,test.json,2155,气滞血瘀证,533,gynecology,1,1,45,0
+539,test.json,2157,气滞血瘀证,533,orthopedics,1,1,47,0
+540,test.json,2158,气滞血瘀证,533,internal medicine,1,1,3,0
+541,test.json,2159,气滞血瘀证,533,orthopedics,1,1,41,0
+542,test.json,2161,气滞血瘀证,533,orthopedics,1,1,41,0
+543,test.json,2162,气滞血瘀证,533,orthopedics,1,1,41,0
+544,test.json,2163,气滞血瘀证,533,gynecology,1,1,45,0
+545,test.json,2171,气滞血瘀证,533,internal medicine,1,1,50,0
+546,test.json,2175,气滞血瘀证,533,internal medicine,1,0,77,0
+547,test.json,2178,气滞血瘀证,533,orthopedics,1,1,47,0
+548,test.json,2186,气滞血瘀证,533,internal medicine,1,0,96,0
+549,test.json,2187,气滞血瘀证,533,surgery,1,1,46,0
+550,test.json,2192,气滞血瘀证,533,orthopedics,1,1,41,0
+551,test.json,2205,气滞血瘀证,533,orthopedics,1,1,47,0
+552,test.json,2207,气滞血瘀证,533,gynecology,1,1,45,0
+553,test.json,2211,气滞血瘀证,533,gynecology,1,1,45,0
+554,test.json,2212,气滞血瘀证,533,internal medicine,1,1,23,0
+555,test.json,2214,气滞血瘀证,533,internal medicine,1,0,56,0
+556,test.json,2215,气滞血瘀证,533,internal medicine,1,0,65,0
+557,test.json,2218,气滞血瘀证,533,orthopedics,1,1,41,0
+558,test.json,2220,气滞血瘀证,533,internal medicine,1,0,65,0
+559,test.json,2223,气滞血瘀证,533,internal medicine,1,0,96,0
+560,test.json,2227,气滞血瘀证,533,internal medicine,1,1,50,0
+561,test.json,2232,气滞血瘀证,533,internal medicine,1,1,23,0
+562,test.json,2233,气滞血瘀证,533,orthopedics,1,1,41,0
+563,test.json,2234,气滞血瘀证,533,internal medicine,1,0,96,0
+564,test.json,2237,气滞血瘀证,533,surgery,0,0,43,0
+565,test.json,2238,气滞血瘀证,533,internal medicine,1,1,23,0
+566,test.json,2239,气滞血瘀证,533,internal medicine,1,1,50,0
+567,test.json,2241,气滞血瘀证,533,internal medicine,1,1,23,0
+568,test.json,2243,气滞血瘀证,533,orthopedics,1,1,41,0
+569,test.json,2258,气滞血瘀证,533,orthopedics,1,1,47,0
+570,test.json,2259,气滞血瘀证,533,gynecology,1,1,45,0
+571,test.json,2261,气滞血瘀证,533,orthopedics,1,1,133,0
+572,test.json,2262,气滞血瘀证,533,internal medicine,1,1,50,0
+573,test.json,2264,气滞血瘀证,533,internal medicine,1,0,56,0
+574,test.json,2265,气滞血瘀证,533,orthopedics,1,1,41,0
+575,test.json,2266,气滞血瘀证,533,internal medicine,1,1,23,0
+576,test.json,2274,气滞血瘀证,533,internal medicine,1,0,96,0
+577,test.json,2276,气滞血瘀证,533,orthopedics,1,1,41,0
+578,test.json,2283,气滞血瘀证,533,orthopedics,1,1,47,0
+579,test.json,2286,气滞血瘀证,533,orthopedics,1,1,41,0
+580,test.json,2292,气滞血瘀证,533,internal medicine,1,1,50,0
+581,test.json,2294,气滞血瘀证,533,orthopedics,1,1,133,0
+582,test.json,2296,气滞血瘀证,533,orthopedics,1,1,41,0
+583,test.json,2302,气滞血瘀证,533,internal medicine,1,1,42,0
+584,test.json,2304,气滞血瘀证,533,orthopedics,1,1,41,0
+585,test.json,2305,气滞血瘀证,533,internal medicine,1,1,23,0
+586,test.json,2315,气滞血瘀证,533,orthopedics,1,1,41,0
+587,test.json,2318,气滞血瘀证,533,orthopedics,1,1,41,0
+588,test.json,2319,气滞血瘀证,533,surgery,0,0,130,0
+589,test.json,2320,气滞血瘀证,533,orthopedics,1,1,41,0
+590,test.json,2326,气滞血瘀证,533,oncology,1,0,49,0
+591,test.json,2330,气滞血瘀证,533,orthopedics,1,1,47,0
+592,test.json,2334,气滞血瘀证,533,orthopedics,0,0,211,0
+593,test.json,2348,气滞血瘀证,533,internal medicine,1,0,96,0
+594,test.json,2350,气滞血瘀证,533,gynecology,1,1,45,0
+595,test.json,2354,气滞血瘀证,533,surgery,0,0,141,0
+596,test.json,2356,气滞血瘀证,533,internal medicine,1,0,65,0
+597,test.json,2359,气滞血瘀证,533,gynecology,1,1,45,0
+598,test.json,2362,气滞血瘀证,533,orthopedics,1,1,41,0
+599,test.json,2363,气滞血瘀证,533,orthopedics,1,1,47,0
+600,test.json,2366,气滞血瘀证,533,internal medicine,1,1,50,0
+601,test.json,2367,气滞血瘀证,533,internal medicine,1,1,55,0
+602,test.json,2368,气滞血瘀证,533,orthopedics,1,1,41,0
+603,test.json,2373,气滞血瘀证,533,orthopedics,1,1,38,0
+604,test.json,2374,气滞血瘀证,533,gynecology,1,1,146,0
+605,test.json,2375,气滞血瘀证,533,internal medicine,1,1,23,0
+606,test.json,2376,气滞血瘀证,533,orthopedics,0,0,52,0
+607,test.json,2377,气滞血瘀证,533,internal medicine,1,1,38,0
+608,test.json,2378,气滞血瘀证,533,orthopedics,1,1,47,0
+609,test.json,2384,气滞血瘀证,533,internal medicine,1,0,6,0
+610,test.json,2387,气滞血瘀证,533,orthopedics,1,1,129,0
+611,test.json,2391,气滞血瘀证,533,orthopedics,1,1,144,0
+612,test.json,2392,气滞血瘀证,533,internal medicine,1,0,12,0
+613,test.json,2399,气滞血瘀证,533,internal medicine,1,0,65,0
+614,test.json,2413,气滞血瘀证,533,oncology,0,0,136,0
+615,test.json,2417,气滞血瘀证,533,orthopedics,1,1,41,0
+616,test.json,2421,气滞血瘀证,533,gynecology,1,1,45,0
+617,test.json,2426,气滞血瘀证,533,internal medicine,1,1,137,0
+618,test.json,2429,气滞血瘀证,533,gynecology,1,1,212,0
+619,test.json,2434,气滞血瘀证,533,orthopedics,1,1,41,0
+620,test.json,2436,气滞血瘀证,533,orthopedics,1,1,41,0
+621,test.json,2437,气滞血瘀证,533,orthopedics,1,1,41,0
+622,test.json,2439,气滞血瘀证,533,gynecology,1,1,45,0
+623,test.json,2445,气滞血瘀证,533,surgery,0,0,141,0
+624,test.json,2446,气滞血瘀证,533,internal medicine,1,1,23,0
+625,test.json,2451,气滞血瘀证,533,internal medicine,1,1,2,0
+626,test.json,2452,气滞血瘀证,533,internal medicine,1,1,23,0
+627,test.json,2454,气滞血瘀证,533,internal medicine,1,1,50,0
+628,test.json,2455,气滞血瘀证,533,orthopedics,1,1,41,0
+629,test.json,2457,气滞血瘀证,533,orthopedics,1,1,41,0
+630,test.json,2461,气滞血瘀证,533,surgery,0,0,130,0
+631,test.json,2463,气滞血瘀证,533,gynecology,1,1,45,0
+632,test.json,2466,气滞血瘀证,533,oncology,0,0,39,0
+633,test.json,2468,气滞血瘀证,533,internal medicine,1,1,2,0
+634,test.json,2469,气滞血瘀证,533,orthopedics,0,0,52,0
+635,test.json,2470,气滞血瘀证,533,internal medicine,1,1,23,0
+636,test.json,2472,气滞血瘀证,533,internal medicine,1,1,50,0
+637,test.json,2473,气滞血瘀证,533,orthopedics,1,1,41,0
+638,test.json,2474,气滞血瘀证,533,internal medicine,1,1,50,0
+639,test.json,2475,气滞血瘀证,533,surgery,0,0,43,0
+640,test.json,2476,气滞血瘀证,533,internal medicine,1,1,42,0
+641,test.json,2477,气滞血瘀证,533,surgery,1,1,95,0
+642,test.json,2478,气滞血瘀证,533,orthopedics,0,0,163,0
+643,test.json,2479,气滞血瘀证,533,gynecology,1,1,45,0
+644,test.json,2483,气滞血瘀证,533,internal medicine,1,0,56,0
+645,test.json,2485,气滞血瘀证,533,internal medicine,1,0,96,0
+646,test.json,2492,气滞血瘀证,533,internal medicine,1,1,50,0
+647,test.json,2502,气滞血瘀证,533,orthopedics,1,0,213,0
+648,test.json,2505,气滞血瘀证,533,orthopedics,1,1,41,0
+649,test.json,2507,气滞血瘀证,533,orthopedics,1,1,47,0
+650,test.json,2511,气滞血瘀证,533,orthopedics,0,0,40,0
+651,test.json,2515,气滞血瘀证,533,gynecology,1,0,214,0
+652,test.json,2516,气滞血瘀证,533,internal medicine,1,0,158,0
+653,test.json,2537,气滞血瘀证,533,internal medicine,1,1,23,0
+654,test.json,2542,气滞血瘀证,533,gynecology,1,1,45,0
+655,test.json,2546,气滞血瘀证,533,orthopedics,1,1,41,0
+656,test.json,2549,气滞血瘀证,533,gynecology,1,1,45,0
+657,test.json,2554,气滞血瘀证,533,orthopedics,1,1,41,0
+658,test.json,2558,气滞血瘀证,533,surgery,0,0,43,0
+659,test.json,2562,气滞血瘀证,533,gynecology,1,1,45,0
+660,test.json,2564,气滞血瘀证,533,orthopedics,1,1,41,0
+661,test.json,2566,气滞血瘀证,533,internal medicine,0,0,123,0
+662,test.json,2567,气滞血瘀证,533,surgery,1,1,95,0
+663,test.json,2568,气滞血瘀证,533,orthopedics,1,1,41,0
+664,test.json,2569,气滞血瘀证,533,internal medicine,1,1,50,0
+665,test.json,2575,气滞血瘀证,533,orthopedics,1,1,41,0
+666,test.json,2578,气滞血瘀证,533,internal medicine,0,0,123,0
+667,test.json,2580,气滞血瘀证,533,internal medicine,1,1,23,0
+668,test.json,2585,气滞血瘀证,533,internal medicine,1,1,50,0
+669,test.json,2587,气滞血瘀证,533,orthopedics,1,1,41,0
+670,test.json,2588,气滞血瘀证,533,internal medicine,1,0,56,0
+671,test.json,2589,气滞血瘀证,533,internal medicine,1,0,65,0
+672,test.json,2590,气滞血瘀证,533,gynecology,1,1,45,0
+673,test.json,2592,气滞血瘀证,533,internal medicine,1,1,23,0
+674,test.json,2594,气滞血瘀证,533,internal medicine,1,0,65,0
+675,test.json,2602,气滞血瘀证,533,internal medicine,1,1,23,0
+676,test.json,2615,气滞血瘀证,533,orthopedics,1,1,144,0
+677,test.json,2619,气滞血瘀证,533,surgery,1,1,111,0
+678,test.json,2623,气滞血瘀证,533,internal medicine,1,1,42,0
+679,test.json,2625,气滞血瘀证,533,gynecology,1,1,45,0
+680,test.json,2628,气滞血瘀证,533,gynecology,1,1,45,0
+681,test.json,2630,气滞血瘀证,533,surgery,1,1,215,0
+682,test.json,2634,气滞血瘀证,533,orthopedics,1,1,41,0
+683,test.json,2636,气滞血瘀证,533,gynecology,1,1,45,0
+684,test.json,2643,气滞血瘀证,533,oncology,1,1,113,0
+685,test.json,2651,气滞血瘀证,533,internal medicine,1,1,23,0
+686,test.json,2652,气滞血瘀证,533,gynecology,1,1,45,0
+687,test.json,2653,气滞血瘀证,533,internal medicine,1,1,23,0
+688,test.json,2654,气滞血瘀证,533,orthopedics,1,1,47,0
+689,test.json,2655,气滞血瘀证,533,gynecology,1,1,45,0
+690,test.json,2657,气滞血瘀证,533,internal medicine,1,1,23,0
+691,test.json,2659,气滞血瘀证,533,gynecology,1,1,45,0
+692,test.json,2660,气滞血瘀证,533,internal medicine,1,0,148,0
+693,test.json,2668,气滞血瘀证,533,internal medicine,0,0,123,0
+694,test.json,2669,气滞血瘀证,533,internal medicine,1,1,23,0
+695,test.json,2673,气滞血瘀证,533,orthopedics,1,1,41,0
+696,test.json,2677,湿热蕴结证,58,internal medicine,1,1,26,0
+697,test.json,2678,湿热蕴结证,58,surgery,1,0,151,0
+698,test.json,2681,湿热蕴结证,58,internal medicine,1,1,26,0
+699,test.json,2688,湿热蕴结证,58,internal medicine,1,1,26,0
+700,test.json,2690,湿热蕴结证,58,internal medicine,1,1,26,0
+701,test.json,2702,湿热蕴结证,58,internal medicine,1,1,50,0
+702,test.json,2703,湿热蕴结证,58,surgery,1,1,54,0
+703,test.json,2705,湿热蕴结证,58,internal medicine,1,0,56,0
+704,test.json,2707,湿热蕴结证,58,surgery,0,0,190,0
+705,test.json,2714,湿热蕴结证,58,surgery,0,0,216,0
+706,test.json,2715,湿热蕴结证,58,internal medicine,1,1,26,0
+707,test.json,2719,湿热蕴结证,58,surgery,1,1,54,0
+708,test.json,2720,湿热蕴结证,58,internal medicine,1,1,26,0
+709,test.json,2722,湿热蕴结证,58,internal medicine,1,1,26,0
+710,test.json,2723,湿热蕴结证,58,surgery,1,1,54,0
+711,test.json,2724,湿热蕴结证,58,surgery,0,0,216,0
+712,test.json,2726,湿热蕴结证,58,surgery,1,1,54,0
+713,test.json,2731,湿热蕴结证,58,internal medicine,1,1,26,0
+714,test.json,2733,湿热蕴毒证,3,oncology,1,0,150,0
+715,test.json,2734,湿热蕴毒证,3,oncology,0,0,217,0
+716,test.json,2737,风痰瘀阻证,374,internal medicine,1,1,12,0
+717,test.json,2740,风痰瘀阻证,374,internal medicine,1,1,12,0
+718,test.json,2741,风痰瘀阻证,374,internal medicine,1,1,10,0
+719,test.json,2742,风痰瘀阻证,374,internal medicine,1,1,1,0
+720,test.json,2745,风痰瘀阻证,374,internal medicine,1,1,10,0
+721,test.json,2750,风痰瘀阻证,374,internal medicine,1,1,10,0
+722,test.json,2753,风痰瘀阻证,374,internal medicine,1,1,10,1
+723,test.json,2758,风痰瘀阻证,374,internal medicine,1,1,12,0
+724,test.json,2762,风痰瘀阻证,374,internal medicine,1,1,1,0
+725,test.json,2764,风痰瘀阻证,374,internal medicine,1,1,10,0
+726,test.json,2765,风痰瘀阻证,374,internal medicine,1,1,1,0
+727,test.json,2767,风痰瘀阻证,374,internal medicine,1,1,1,0
+728,test.json,2769,风痰瘀阻证,374,internal medicine,1,1,1,0
+729,test.json,2770,风痰瘀阻证,374,internal medicine,1,1,1,0
+730,test.json,2771,风痰瘀阻证,374,internal medicine,1,1,10,0
+731,test.json,2785,风痰瘀阻证,374,internal medicine,1,1,1,0
+732,test.json,2789,风痰瘀阻证,374,internal medicine,1,1,1,0
+733,test.json,2790,风痰瘀阻证,374,internal medicine,1,1,1,0
+734,test.json,2793,风痰瘀阻证,374,internal medicine,1,1,1,0
+735,test.json,2794,风痰瘀阻证,374,internal medicine,1,1,12,0
+736,test.json,2797,风痰瘀阻证,374,internal medicine,1,1,1,0
+737,test.json,2799,风痰瘀阻证,374,internal medicine,1,1,1,0
+738,test.json,2801,风痰瘀阻证,374,internal medicine,1,1,1,0
+739,test.json,2806,风痰瘀阻证,374,internal medicine,1,1,1,0
+740,test.json,2810,风痰瘀阻证,374,internal medicine,1,1,1,0
+741,test.json,2812,风痰瘀阻证,374,internal medicine,1,1,1,0
+742,test.json,2814,风痰瘀阻证,374,internal medicine,1,1,10,0
+743,test.json,2816,风痰瘀阻证,374,internal medicine,1,1,1,0
+744,test.json,2821,风痰瘀阻证,374,internal medicine,1,1,1,0
+745,test.json,2822,风痰瘀阻证,374,internal medicine,1,1,1,0
+746,test.json,2824,风痰瘀阻证,374,internal medicine,1,1,1,0
+747,test.json,2827,风痰瘀阻证,374,internal medicine,1,0,6,0
+748,test.json,2830,风痰瘀阻证,374,internal medicine,1,1,1,0
+749,test.json,2837,风痰瘀阻证,374,internal medicine,1,1,1,0
+750,test.json,2838,风痰瘀阻证,374,internal medicine,1,1,1,0
+751,test.json,2842,风痰瘀阻证,374,internal medicine,1,0,4,0
+752,test.json,2843,风痰瘀阻证,374,internal medicine,1,1,1,0
+753,test.json,2846,风痰瘀阻证,374,internal medicine,1,1,1,0
+754,test.json,2847,风痰瘀阻证,374,internal medicine,1,1,1,0
+755,test.json,2855,风痰瘀阻证,374,internal medicine,1,1,1,0
+756,test.json,2858,风痰瘀阻证,374,internal medicine,1,1,1,0
+757,test.json,2859,风痰瘀阻证,374,internal medicine,1,1,12,0
+758,test.json,2864,风痰瘀阻证,374,internal medicine,1,0,6,0
+759,test.json,2866,风痰瘀阻证,374,internal medicine,1,1,1,0
+760,test.json,2869,风痰瘀阻证,374,internal medicine,1,1,10,0
+761,test.json,2882,风痰瘀阻证,374,internal medicine,1,1,10,0
+762,test.json,2891,风痰瘀阻证,374,internal medicine,1,1,1,0
+763,test.json,2892,风痰瘀阻证,374,internal medicine,1,0,6,0
+764,test.json,2895,风痰瘀阻证,374,internal medicine,1,1,1,0
+765,test.json,2896,风痰瘀阻证,374,internal medicine,1,1,1,0
+766,test.json,2898,风痰瘀阻证,374,internal medicine,1,1,1,0
+767,test.json,2902,风痰瘀阻证,374,internal medicine,1,1,1,0
+768,test.json,2907,风痰瘀阻证,374,internal medicine,1,1,10,0
+769,test.json,2908,风痰瘀阻证,374,internal medicine,1,0,110,0
+770,test.json,2910,风痰瘀阻证,374,internal medicine,1,1,1,0
+771,test.json,2911,风痰瘀阻证,374,internal medicine,1,1,1,0
+772,test.json,2912,风痰瘀阻证,374,internal medicine,1,1,1,0
+773,test.json,2913,风痰瘀阻证,374,internal medicine,1,1,1,0
+774,test.json,2916,风痰瘀阻证,374,internal medicine,1,1,1,0
+775,test.json,2918,风痰瘀阻证,374,internal medicine,1,1,1,0
+776,test.json,2924,风痰瘀阻证,374,internal medicine,1,1,1,0
+777,test.json,2926,风痰瘀阻证,374,internal medicine,1,1,10,0
+778,test.json,2928,风痰瘀阻证,374,internal medicine,1,1,10,0
+779,test.json,2933,风痰瘀阻证,374,internal medicine,1,1,1,0
+780,test.json,2934,风痰瘀阻证,374,internal medicine,1,1,1,0
+781,test.json,2936,风痰瘀阻证,374,internal medicine,1,1,12,0
+782,test.json,2941,风痰瘀阻证,374,internal medicine,1,1,12,0
+783,test.json,2942,风痰瘀阻证,374,internal medicine,1,1,1,0
+784,test.json,2945,风痰瘀阻证,374,internal medicine,1,0,6,0
+785,test.json,2947,风痰瘀阻证,374,internal medicine,1,1,1,0
+786,test.json,2949,风痰瘀阻证,374,internal medicine,1,1,1,0
+787,test.json,2950,风痰瘀阻证,374,internal medicine,1,1,1,0
+788,test.json,2955,风痰瘀阻证,374,internal medicine,1,1,1,0
+789,test.json,2958,风痰瘀阻证,374,internal medicine,1,1,10,0
+790,test.json,2959,风痰瘀阻证,374,internal medicine,1,1,10,0
+791,test.json,2961,风痰瘀阻证,374,internal medicine,1,1,1,0
+792,test.json,2962,风痰瘀阻证,374,internal medicine,1,1,1,0
+793,test.json,2963,风痰瘀阻证,374,internal medicine,1,1,1,0
+794,test.json,2965,风痰瘀阻证,374,internal medicine,1,1,1,1
+795,test.json,2966,风痰瘀阻证,374,internal medicine,1,1,12,0
+796,test.json,2970,风痰瘀阻证,374,internal medicine,1,1,1,0
+797,test.json,2975,风痰瘀阻证,374,internal medicine,1,1,10,0
+798,test.json,2980,风痰瘀阻证,374,internal medicine,1,1,1,0
+799,test.json,2991,风痰瘀阻证,374,internal medicine,1,1,1,1
+800,test.json,2992,风痰瘀阻证,374,internal medicine,1,1,1,0
+801,test.json,2998,风痰瘀阻证,374,internal medicine,1,1,1,0
+802,test.json,3000,风痰瘀阻证,374,internal medicine,1,1,1,0
+803,test.json,3003,风痰瘀阻证,374,internal medicine,1,1,10,0
+804,test.json,3004,风痰瘀阻证,374,internal medicine,1,1,1,0
+805,test.json,3008,风痰瘀阻证,374,internal medicine,1,1,10,0
+806,test.json,3010,风痰瘀阻证,374,internal medicine,1,1,1,0
+807,test.json,3012,风痰瘀阻证,374,internal medicine,1,1,1,0
+808,test.json,3015,风痰瘀阻证,374,internal medicine,1,1,1,0
+809,test.json,3019,风痰瘀阻证,374,internal medicine,1,1,1,0
+810,test.json,3020,风痰瘀阻证,374,internal medicine,1,1,1,0
+811,test.json,3021,风痰瘀阻证,374,internal medicine,1,1,1,0
+812,test.json,3024,风痰瘀阻证,374,internal medicine,1,1,1,0
+813,test.json,3025,风痰瘀阻证,374,internal medicine,1,1,1,0
+814,test.json,3027,风痰瘀阻证,374,internal medicine,1,1,1,0
+815,test.json,3031,风痰瘀阻证,374,internal medicine,1,1,1,0
+816,test.json,3034,风痰瘀阻证,374,internal medicine,1,1,1,0
+817,test.json,3035,风痰瘀阻证,374,internal medicine,1,1,12,0
+818,test.json,3038,风痰瘀阻证,374,internal medicine,1,1,1,0
+819,test.json,3041,风痰瘀阻证,374,internal medicine,1,1,12,0
+820,test.json,3044,风痰瘀阻证,374,internal medicine,1,1,1,0
+821,test.json,3046,风痰瘀阻证,374,internal medicine,1,1,1,0
+822,test.json,3051,风痰瘀阻证,374,internal medicine,1,1,12,1
+823,test.json,3053,风痰瘀阻证,374,internal medicine,1,1,1,0
+824,test.json,3056,风痰瘀阻证,374,internal medicine,1,1,12,0
+825,test.json,3066,风痰瘀阻证,374,internal medicine,1,1,1,0
+826,test.json,3070,风痰瘀阻证,374,internal medicine,1,1,10,0
+827,test.json,3075,风痰瘀阻证,374,internal medicine,1,1,10,0
+828,test.json,3081,风痰瘀阻证,374,internal medicine,1,1,90,0
+829,test.json,3083,风痰瘀阻证,374,internal medicine,1,1,1,0
+830,test.json,3088,风痰瘀阻证,374,internal medicine,1,1,1,1
+831,test.json,3089,风痰瘀阻证,374,internal medicine,1,1,1,0
+832,test.json,3091,风痰瘀阻证,374,internal medicine,1,1,1,0
+833,test.json,3098,风痰瘀阻证,374,internal medicine,1,1,10,0
+834,test.json,3100,风痰瘀阻证,374,internal medicine,1,1,1,0
+835,test.json,3103,风痰瘀阻证,374,internal medicine,1,1,10,0
+836,test.json,3116,湿热瘀阻证,70,internal medicine,1,0,50,0
+837,test.json,3117,湿热瘀阻证,70,internal medicine,1,0,50,0
+838,test.json,3120,湿热瘀阻证,70,internal medicine,1,0,50,0
+839,test.json,3121,湿热瘀阻证,70,internal medicine,1,0,50,0
+840,test.json,3129,湿热瘀阻证,70,internal medicine,1,0,50,0
+841,test.json,3133,湿热瘀阻证,70,internal medicine,1,0,50,0
+842,test.json,3134,湿热瘀阻证,70,internal medicine,1,0,50,0
+843,test.json,3136,湿热瘀阻证,70,gynecology,0,0,218,0
+844,test.json,3139,湿热瘀阻证,70,internal medicine,1,0,50,0
+845,test.json,3144,湿热瘀阻证,70,internal medicine,1,0,50,0
+846,test.json,3149,湿热瘀阻证,70,internal medicine,1,0,50,0
+847,test.json,3151,湿热瘀阻证,70,internal medicine,1,0,50,0
+848,test.json,3157,湿热瘀阻证,70,internal medicine,1,0,50,0
+849,test.json,3158,湿热瘀阻证,70,internal medicine,1,0,55,0
+850,test.json,3162,湿热瘀阻证,70,internal medicine,1,0,55,0
+851,test.json,3163,湿热瘀阻证,70,internal medicine,1,0,50,0
+852,test.json,3170,湿热瘀阻证,70,internal medicine,1,0,50,0
+853,test.json,3171,湿热瘀阻证,70,internal medicine,1,0,50,0
+854,test.json,3172,湿热瘀阻证,70,internal medicine,1,0,148,0
+855,test.json,3173,湿热瘀阻证,70,internal medicine,1,0,50,0
+856,test.json,3179,阳虚水泛证,56,internal medicine,1,1,5,0
+857,test.json,3183,阳虚水泛证,56,internal medicine,1,1,5,0
+858,test.json,3188,阳虚水泛证,56,internal medicine,1,1,5,0
+859,test.json,3194,阳虚水泛证,56,internal medicine,1,1,5,0
+860,test.json,3196,阳虚水泛证,56,internal medicine,1,1,5,0
+861,test.json,3202,阳虚水泛证,56,internal medicine,1,1,5,0
+862,test.json,3210,阳虚水泛证,56,internal medicine,1,0,7,0
+863,test.json,3213,阳虚水泛证,56,internal medicine,1,1,5,0
+864,test.json,3214,阳虚水泛证,56,internal medicine,1,1,5,0
+865,test.json,3216,阳虚水泛证,56,internal medicine,1,1,5,0
+866,test.json,3221,阳虚水泛证,56,internal medicine,1,1,5,0
+867,test.json,3227,阳虚水泛证,56,internal medicine,1,1,5,0
+868,test.json,3231,阳虚水泛证,56,internal medicine,1,1,5,0
+869,test.json,3232,阳虚水泛证,56,internal medicine,1,1,5,0
+870,test.json,3237,心脉痹阻证,50,internal medicine,1,0,2,0
+871,test.json,3238,心脉痹阻证,50,internal medicine,1,0,2,0
+872,test.json,3240,心脉痹阻证,50,internal medicine,1,0,2,0
+873,test.json,3247,心脉痹阻证,50,internal medicine,1,0,2,0
+874,test.json,3249,心脉痹阻证,50,internal medicine,1,0,2,0
+875,test.json,3252,心脉痹阻证,50,internal medicine,1,0,2,0
+876,test.json,3253,心脉痹阻证,50,internal medicine,1,0,2,0
+877,test.json,3257,心脉痹阻证,50,internal medicine,1,0,2,0
+878,test.json,3262,心脉痹阻证,50,internal medicine,1,0,2,0
+879,test.json,3269,心脉痹阻证,50,internal medicine,1,0,2,0
+880,test.json,3271,心脉痹阻证,50,internal medicine,1,0,5,0
+881,test.json,3273,心脉痹阻证,50,internal medicine,1,0,2,0
+882,test.json,3287,肺肾气虚证,8,internal medicine,1,0,15,0
+883,test.json,3291,肺肾气虚证,8,internal medicine,1,0,15,0
+884,test.json,3294,痰瘀痹阻证,54,internal medicine,1,0,10,0
+885,test.json,3303,痰瘀痹阻证,54,internal medicine,1,1,2,0
+886,test.json,3306,痰瘀痹阻证,54,internal medicine,1,1,2,0
+887,test.json,3308,痰瘀痹阻证,54,internal medicine,1,1,3,0
+888,test.json,3309,痰瘀痹阻证,54,internal medicine,1,1,2,0
+889,test.json,3310,痰瘀痹阻证,54,internal medicine,1,1,2,0
+890,test.json,3313,痰瘀痹阻证,54,internal medicine,1,1,2,0
+891,test.json,3318,痰瘀痹阻证,54,internal medicine,1,1,3,0
+892,test.json,3319,痰瘀痹阻证,54,internal medicine,1,1,2,0
+893,test.json,3320,痰瘀痹阻证,54,internal medicine,1,0,6,0
+894,test.json,3333,痰瘀痹阻证,54,internal medicine,1,1,2,0
+895,test.json,3339,痰瘀痹阻证,54,internal medicine,1,0,6,0
+896,test.json,3341,痰瘀痹阻证,54,internal medicine,1,1,3,0
+897,test.json,3342,痰瘀痹阻证,54,internal medicine,1,1,2,0
+898,test.json,3348,湿热阻络证,14,internal medicine,1,0,56,0
+899,test.json,3350,湿热阻络证,14,surgery,1,0,219,0
+900,test.json,3354,湿热阻络证,14,internal medicine,1,1,162,0
+901,test.json,3356,湿热阻络证,14,internal medicine,1,0,56,0
+902,test.json,3360,湿热阻络证,14,internal medicine,1,0,65,0
+903,test.json,3362,脾胃气虚证,3,internal medicine,1,0,57,0
+904,test.json,3368,肝胃郁热证,224,internal medicine,1,1,57,1
+905,test.json,3369,肝胃郁热证,224,internal medicine,1,1,59,1
+906,test.json,3374,肝胃郁热证,224,internal medicine,1,0,55,0
+907,test.json,3382,肝胃郁热证,224,internal medicine,1,1,57,1
+908,test.json,3385,肝胃郁热证,224,internal medicine,1,1,59,0
+909,test.json,3389,肝胃郁热证,224,internal medicine,1,0,50,0
+910,test.json,3390,肝胃郁热证,224,internal medicine,1,1,7,0
+911,test.json,3397,肝胃郁热证,224,internal medicine,1,1,59,0
+912,test.json,3398,肝胃郁热证,224,internal medicine,1,0,55,0
+913,test.json,3401,肝胃郁热证,224,internal medicine,1,0,63,0
+914,test.json,3407,肝胃郁热证,224,internal medicine,1,1,59,1
+915,test.json,3412,肝胃郁热证,224,internal medicine,1,1,7,0
+916,test.json,3415,肝胃郁热证,224,internal medicine,1,0,50,0
+917,test.json,3417,肝胃郁热证,224,internal medicine,1,1,59,0
+918,test.json,3418,肝胃郁热证,224,internal medicine,1,0,197,0
+919,test.json,3422,肝胃郁热证,224,internal medicine,1,1,59,0
+920,test.json,3423,肝胃郁热证,224,internal medicine,1,1,59,0
+921,test.json,3427,肝胃郁热证,224,internal medicine,1,1,7,0
+922,test.json,3428,肝胃郁热证,224,internal medicine,1,1,7,0
+923,test.json,3429,肝胃郁热证,224,internal medicine,1,1,57,1
+924,test.json,3431,肝胃郁热证,224,internal medicine,1,1,59,0
+925,test.json,3434,肝胃郁热证,224,internal medicine,1,1,7,0
+926,test.json,3438,肝胃郁热证,224,internal medicine,1,0,13,0
+927,test.json,3448,肝胃郁热证,224,internal medicine,1,0,50,0
+928,test.json,3455,肝胃郁热证,224,internal medicine,1,1,59,0
+929,test.json,3458,肝胃郁热证,224,internal medicine,1,0,98,0
+930,test.json,3459,肝胃郁热证,224,internal medicine,1,1,57,0
+931,test.json,3460,肝胃郁热证,224,internal medicine,1,0,98,0
+932,test.json,3467,肝胃郁热证,224,internal medicine,1,0,50,0
+933,test.json,3476,肝胃郁热证,224,internal medicine,1,1,7,0
+934,test.json,3477,肝胃郁热证,224,internal medicine,1,1,7,0
+935,test.json,3478,肝胃郁热证,224,internal medicine,1,1,59,0
+936,test.json,3480,肝胃郁热证,224,internal medicine,1,1,7,0
+937,test.json,3490,肝胃郁热证,224,internal medicine,1,1,59,0
+938,test.json,3491,肝胃郁热证,224,internal medicine,1,0,26,0
+939,test.json,3507,肝胃郁热证,224,internal medicine,1,0,98,0
+940,test.json,3515,肝胃郁热证,224,internal medicine,1,0,0,0
+941,test.json,3521,肝胃郁热证,224,internal medicine,1,0,0,0
+942,test.json,3528,肝胃郁热证,224,internal medicine,1,1,57,1
+943,test.json,3530,肝胃郁热证,224,internal medicine,1,1,7,0
+944,test.json,3540,肝胃郁热证,224,internal medicine,1,0,50,0
+945,test.json,3541,肝胃郁热证,224,internal medicine,1,1,57,1
+946,test.json,3545,肝胃郁热证,224,internal medicine,1,0,63,0
+947,test.json,3547,肝胃郁热证,224,internal medicine,1,1,59,1
+948,test.json,3550,肝胃郁热证,224,internal medicine,1,1,7,0
+949,test.json,3556,肝胃郁热证,224,internal medicine,1,1,57,1
+950,test.json,3565,肝胃郁热证,224,internal medicine,1,1,57,0
+951,test.json,3566,肝胃郁热证,224,internal medicine,1,1,7,0
+952,test.json,3571,肝胃郁热证,224,internal medicine,1,0,50,0
+953,test.json,3573,肝胃郁热证,224,internal medicine,1,1,57,0
+954,test.json,3575,肝胃郁热证,224,internal medicine,1,1,7,0
+955,test.json,3578,肝胃郁热证,224,internal medicine,1,0,50,0
+956,test.json,3579,肝胃郁热证,224,internal medicine,1,0,98,0
+957,test.json,3580,肝胃郁热证,224,internal medicine,1,1,7,0
+958,test.json,3582,肝胃郁热证,224,internal medicine,1,0,55,0
+959,test.json,3585,肝胃郁热证,224,internal medicine,1,1,57,0
+960,test.json,3589,肝胆湿热证,5,internal medicine,1,0,55,0
+961,test.json,3596,肝阳上亢证,24,internal medicine,1,0,1,0
+962,test.json,3597,肝阳上亢证,24,internal medicine,1,0,1,0
+963,test.json,3600,肝阳上亢证,24,internal medicine,1,0,1,0
+964,test.json,3605,肝阳上亢证,24,internal medicine,1,1,6,0
+965,test.json,3607,肝阳上亢证,24,internal medicine,1,0,1,0
+966,test.json,3608,肝阳上亢证,24,internal medicine,1,0,1,0
+967,test.json,3610,肝阳上亢证,24,internal medicine,1,0,1,0
+968,test.json,3614,肝阳上亢证,24,internal medicine,1,1,6,0
+969,test.json,3615,肝阳上亢证,24,internal medicine,1,1,6,0
+970,test.json,3620,风痰入络证,39,internal medicine,1,1,1,0
+971,test.json,3621,风痰入络证,39,internal medicine,0,0,85,0
+972,test.json,3622,风痰入络证,39,internal medicine,1,1,10,0
+973,test.json,3633,风痰入络证,39,internal medicine,1,1,10,0
+974,test.json,3644,风痰入络证,39,internal medicine,1,1,1,0
+975,test.json,3650,风痰入络证,39,internal medicine,1,0,23,0
+976,test.json,3654,风痰入络证,39,internal medicine,1,1,1,0
+977,test.json,3662,肝肾亏虚证,162,internal medicine,1,1,23,0
+978,test.json,3663,肝肾亏虚证,162,internal medicine,1,1,23,0
+979,test.json,3671,肝肾亏虚证,162,internal medicine,1,1,96,0
+980,test.json,3684,肝肾亏虚证,162,internal medicine,1,0,220,0
+981,test.json,3685,肝肾亏虚证,162,internal medicine,1,1,23,0
+982,test.json,3688,肝肾亏虚证,162,internal medicine,1,0,162,0
+983,test.json,3691,肝肾亏虚证,162,internal medicine,1,0,56,0
+984,test.json,3697,肝肾亏虚证,162,internal medicine,1,1,96,0
+985,test.json,3700,肝肾亏虚证,162,internal medicine,1,0,66,0
+986,test.json,3703,肝肾亏虚证,162,internal medicine,1,0,162,0
+987,test.json,3706,肝肾亏虚证,162,internal medicine,1,0,56,0
+988,test.json,3711,肝肾亏虚证,162,internal medicine,1,0,66,0
+989,test.json,3713,肝肾亏虚证,162,internal medicine,1,0,66,0
+990,test.json,3715,肝肾亏虚证,162,internal medicine,1,1,23,0
+991,test.json,3721,肝肾亏虚证,162,internal medicine,1,0,66,0
+992,test.json,3725,肝肾亏虚证,162,internal medicine,1,0,66,1
+993,test.json,3731,肝肾亏虚证,162,internal medicine,1,0,66,0
+994,test.json,3732,肝肾亏虚证,162,internal medicine,1,0,66,0
+995,test.json,3734,肝肾亏虚证,162,internal medicine,1,1,148,0
+996,test.json,3737,肝肾亏虚证,162,internal medicine,1,1,96,0
+997,test.json,3738,肝肾亏虚证,162,internal medicine,1,0,66,0
+998,test.json,3750,肝肾亏虚证,162,internal medicine,1,1,23,0
+999,test.json,3754,肝肾亏虚证,162,"pediatrics, ophthalmology and otorhinolaryngology",0,0,67,1
+1000,test.json,3759,肝肾亏虚证,162,internal medicine,1,0,65,0
+1001,test.json,3761,肝肾亏虚证,162,internal medicine,1,1,137,0
+1002,test.json,3765,肝肾亏虚证,162,internal medicine,1,0,56,0
+1003,test.json,3773,肝肾亏虚证,162,internal medicine,1,1,23,0
+1004,test.json,3774,肝肾亏虚证,162,internal medicine,1,1,23,0
+1005,test.json,3776,肝肾亏虚证,162,internal medicine,1,0,66,0
+1006,test.json,3777,肝肾亏虚证,162,internal medicine,1,0,66,0
+1007,test.json,3781,肝肾亏虚证,162,internal medicine,1,0,56,0
+1008,test.json,3785,肝肾亏虚证,162,"pediatrics, ophthalmology and otorhinolaryngology",0,0,67,0
+1009,test.json,3796,肝肾亏虚证,162,"pediatrics, ophthalmology and otorhinolaryngology",0,0,67,0
+1010,test.json,3798,肝肾亏虚证,162,internal medicine,1,0,162,0
+1011,test.json,3800,肝肾亏虚证,162,orthopedics,1,1,41,0
+1012,test.json,3801,肝肾亏虚证,162,internal medicine,1,0,66,0
+1013,test.json,3804,肝肾亏虚证,162,internal medicine,1,0,65,0
+1014,test.json,3805,肝肾亏虚证,162,internal medicine,1,1,96,1
+1015,test.json,3807,肝肾亏虚证,162,internal medicine,1,0,93,0
+1016,test.json,3809,肝肾亏虚证,162,internal medicine,1,0,65,0
+1017,test.json,3810,肝肾亏虚证,162,internal medicine,1,1,96,0
+1018,test.json,3812,肝肾亏虚证,162,internal medicine,1,0,66,0
+1019,test.json,3813,肝肾亏虚证,162,internal medicine,1,1,96,0
+1020,test.json,3821,瘀血阻络证,35,internal medicine,1,0,96,0
+1021,test.json,3823,瘀血阻络证,35,internal medicine,1,0,42,0
+1022,test.json,3829,瘀血阻络证,35,internal medicine,1,0,6,0
+1023,test.json,3836,瘀血阻络证,35,internal medicine,1,1,161,0
+1024,test.json,3839,瘀血阻络证,35,internal medicine,1,0,96,0
+1025,test.json,3841,瘀血阻络证,35,internal medicine,1,0,56,0
+1026,test.json,3842,瘀血阻络证,35,internal medicine,1,0,6,0
+1027,test.json,3847,瘀血阻络证,35,internal medicine,1,0,1,0
+1028,test.json,3849,瘀血阻络证,35,internal medicine,1,0,56,0
+1029,test.json,3853,气血两虚证,7,internal medicine,1,0,205,0
+1030,test.json,3859,气血两虚证,7,internal medicine,1,0,28,0
+1031,test.json,3863,热毒蕴结证,144,surgery,1,1,69,1
+1032,test.json,3870,热毒蕴结证,144,surgery,1,1,68,1
+1033,test.json,3883,热毒蕴结证,144,surgery,1,1,68,1
+1034,test.json,3890,热毒蕴结证,144,surgery,1,1,69,1
+1035,test.json,3895,热毒蕴结证,144,surgery,1,1,68,1
+1036,test.json,3898,热毒蕴结证,144,surgery,1,1,68,1
+1037,test.json,3901,热毒蕴结证,144,surgery,1,1,68,1
+1038,test.json,3905,热毒蕴结证,144,surgery,1,1,68,1
+1039,test.json,3906,热毒蕴结证,144,surgery,1,1,68,1
+1040,test.json,3907,热毒蕴结证,144,surgery,1,1,68,1
+1041,test.json,3908,热毒蕴结证,144,surgery,1,1,68,1
+1042,test.json,3910,热毒蕴结证,144,surgery,1,1,68,1
+1043,test.json,3913,热毒蕴结证,144,surgery,1,1,68,0
+1044,test.json,3918,热毒蕴结证,144,surgery,1,1,68,1
+1045,test.json,3923,热毒蕴结证,144,surgery,1,1,68,0
+1046,test.json,3927,热毒蕴结证,144,surgery,1,1,68,1
+1047,test.json,3929,热毒蕴结证,144,surgery,1,1,68,0
+1048,test.json,3943,热毒蕴结证,144,surgery,1,1,68,1
+1049,test.json,3953,热毒蕴结证,144,surgery,1,1,68,1
+1050,test.json,3957,热毒蕴结证,144,surgery,1,1,68,1
+1051,test.json,3958,热毒蕴结证,144,surgery,1,1,68,1
+1052,test.json,3959,热毒蕴结证,144,surgery,1,1,68,0
+1053,test.json,3962,热毒蕴结证,144,surgery,1,1,68,1
+1054,test.json,3983,热毒蕴结证,144,surgery,1,1,69,0
+1055,test.json,3984,热毒蕴结证,144,surgery,1,1,68,1
+1056,test.json,3987,热毒蕴结证,144,surgery,1,1,68,1
+1057,test.json,3988,热毒蕴结证,144,surgery,1,1,68,1
+1058,test.json,3991,热毒蕴结证,144,surgery,1,1,69,1
+1059,test.json,4004,痰湿蕴肺证,209,internal medicine,1,1,72,0
+1060,test.json,4005,痰湿蕴肺证,209,internal medicine,1,1,72,0
+1061,test.json,4006,痰湿蕴肺证,209,internal medicine,1,0,70,1
+1062,test.json,4008,痰湿蕴肺证,209,oncology,1,0,34,0
+1063,test.json,4010,痰湿蕴肺证,209,internal medicine,1,0,15,0
+1064,test.json,4013,痰湿蕴肺证,209,internal medicine,1,0,15,1
+1065,test.json,4023,痰湿蕴肺证,209,internal medicine,1,0,70,0
+1066,test.json,4030,痰湿蕴肺证,209,internal medicine,1,0,15,0
+1067,test.json,4031,痰湿蕴肺证,209,internal medicine,1,0,70,1
+1068,test.json,4034,痰湿蕴肺证,209,internal medicine,1,0,15,0
+1069,test.json,4035,痰湿蕴肺证,209,internal medicine,1,1,72,0
+1070,test.json,4038,痰湿蕴肺证,209,internal medicine,1,0,15,0
+1071,test.json,4040,痰湿蕴肺证,209,internal medicine,1,0,15,0
+1072,test.json,4045,痰湿蕴肺证,209,internal medicine,1,0,70,0
+1073,test.json,4046,痰湿蕴肺证,209,internal medicine,1,0,168,0
+1074,test.json,4047,痰湿蕴肺证,209,internal medicine,1,0,15,0
+1075,test.json,4049,痰湿蕴肺证,209,internal medicine,1,0,15,0
+1076,test.json,4050,痰湿蕴肺证,209,internal medicine,1,1,72,0
+1077,test.json,4051,痰湿蕴肺证,209,internal medicine,1,1,72,0
+1078,test.json,4053,痰湿蕴肺证,209,internal medicine,1,1,72,0
+1079,test.json,4054,痰湿蕴肺证,209,internal medicine,1,0,15,0
+1080,test.json,4065,痰湿蕴肺证,209,internal medicine,1,0,15,0
+1081,test.json,4069,痰湿蕴肺证,209,internal medicine,1,0,169,0
+1082,test.json,4070,痰湿蕴肺证,209,internal medicine,1,0,15,0
+1083,test.json,4071,痰湿蕴肺证,209,internal medicine,1,1,72,0
+1084,test.json,4074,痰湿蕴肺证,209,internal medicine,1,1,72,0
+1085,test.json,4076,痰湿蕴肺证,209,internal medicine,1,1,72,0
+1086,test.json,4091,痰湿蕴肺证,209,internal medicine,1,1,72,0
+1087,test.json,4092,痰湿蕴肺证,209,internal medicine,1,1,72,0
+1088,test.json,4094,痰湿蕴肺证,209,internal medicine,1,0,15,0
+1089,test.json,4106,痰湿蕴肺证,209,internal medicine,1,0,15,0
+1090,test.json,4113,痰湿蕴肺证,209,internal medicine,1,1,72,0
+1091,test.json,4114,痰湿蕴肺证,209,internal medicine,1,0,15,0
+1092,test.json,4117,痰湿蕴肺证,209,internal medicine,1,0,15,0
+1093,test.json,4120,痰湿蕴肺证,209,internal medicine,1,0,168,0
+1094,test.json,4124,痰湿蕴肺证,209,internal medicine,1,0,168,0
+1095,test.json,4126,痰湿蕴肺证,209,internal medicine,1,1,72,0
+1096,test.json,4131,痰湿蕴肺证,209,internal medicine,1,0,168,1
+1097,test.json,4133,痰湿蕴肺证,209,internal medicine,1,1,72,0
+1098,test.json,4138,痰湿蕴肺证,209,internal medicine,1,0,15,0
+1099,test.json,4139,痰湿蕴肺证,209,internal medicine,1,0,15,0
+1100,test.json,4148,痰湿蕴肺证,209,internal medicine,1,0,15,0
+1101,test.json,4149,痰湿蕴肺证,209,internal medicine,1,1,71,0
+1102,test.json,4151,痰湿蕴肺证,209,internal medicine,1,0,15,0
+1103,test.json,4153,痰湿蕴肺证,209,internal medicine,1,1,72,0
+1104,test.json,4154,痰湿蕴肺证,209,internal medicine,1,0,70,0
+1105,test.json,4156,痰湿蕴肺证,209,internal medicine,1,0,70,0
+1106,test.json,4158,痰湿蕴肺证,209,internal medicine,1,0,15,0
+1107,test.json,4162,痰湿蕴肺证,209,internal medicine,1,0,15,0
+1108,test.json,4163,痰湿蕴肺证,209,internal medicine,1,0,15,0
+1109,test.json,4164,痰湿蕴肺证,209,internal medicine,1,1,72,0
+1110,test.json,4167,痰湿蕴肺证,209,internal medicine,1,0,15,1
+1111,test.json,4169,痰湿蕴肺证,209,internal medicine,1,0,15,0
+1112,test.json,4179,痰湿蕴肺证,209,internal medicine,1,0,70,0
+1113,test.json,4180,痰湿蕴肺证,209,internal medicine,1,0,15,0
+1114,test.json,4183,痰湿蕴肺证,209,internal medicine,1,0,168,0
+1115,test.json,4194,痰湿蕴肺证,209,internal medicine,1,0,70,0
+1116,test.json,4196,痰湿蕴肺证,209,internal medicine,1,0,70,0
+1117,test.json,4197,痰湿蕴肺证,209,internal medicine,1,1,72,0
+1118,test.json,4201,痰湿蕴肺证,209,internal medicine,1,0,15,1
+1119,test.json,4204,痰湿蕴肺证,209,internal medicine,1,1,72,0
+1120,test.json,4210,痰湿蕴肺证,209,internal medicine,1,0,15,0
+1121,test.json,4212,痰湿蕴肺证,209,internal medicine,1,0,15,0
+1122,test.json,4217,脾肾阳虚证,11,internal medicine,1,1,28,0
+1123,test.json,4218,脾肾阳虚证,11,internal medicine,1,1,30,0
+1124,test.json,4219,脾肾阳虚证,11,internal medicine,1,0,63,0
+1125,test.json,4223,脾肾阳虚证,11,internal medicine,1,1,30,0
+1126,test.json,4224,脾肾阳虚证,11,internal medicine,1,0,63,0
+1127,test.json,4234,阴虚火旺证,21,internal medicine,1,1,7,0
+1128,test.json,4235,阴虚火旺证,21,internal medicine,1,1,83,0
+1129,test.json,4236,阴虚火旺证,21,"pediatrics, ophthalmology and otorhinolaryngology",0,0,221,0
+1130,test.json,4240,阴虚火旺证,21,internal medicine,1,1,7,0
+1131,test.json,4242,阴虚火旺证,21,internal medicine,1,0,79,0
+1132,test.json,4246,阴虚火旺证,21,internal medicine,1,0,13,0
+1133,test.json,4250,肾虚证,66,gynecology,1,0,172,0
+1134,test.json,4258,肾虚证,66,gynecology,1,1,75,0
+1135,test.json,4268,肾虚证,66,gynecology,1,1,75,0
+1136,test.json,4271,肾虚证,66,gynecology,1,1,75,0
+1137,test.json,4273,肾虚证,66,gynecology,1,0,172,0
+1138,test.json,4274,肾虚证,66,gynecology,1,1,222,0
+1139,test.json,4276,肾虚证,66,gynecology,1,1,75,0
+1140,test.json,4280,肾虚证,66,gynecology,1,1,75,0
+1141,test.json,4282,肾虚证,66,gynecology,1,1,75,0
+1142,test.json,4283,肾虚证,66,gynecology,1,0,172,0
+1143,test.json,4285,肾虚证,66,gynecology,1,1,75,0
+1144,test.json,4287,肾虚证,66,gynecology,1,0,172,0
+1145,test.json,4288,肾虚证,66,gynecology,1,0,171,0
+1146,test.json,4290,肾虚证,66,gynecology,1,1,75,0
+1147,test.json,4291,肾虚证,66,gynecology,1,1,75,0
+1148,test.json,4292,肾虚证,66,gynecology,1,1,73,0
+1149,test.json,4295,肾虚证,66,gynecology,1,0,172,0
+1150,test.json,4298,肾虚证,66,gynecology,1,1,75,0
+1151,test.json,4299,肾虚证,66,orthopedics,1,0,223,0
+1152,test.json,4300,肾虚证,66,gynecology,1,0,173,0
+1153,test.json,4304,肾虚证,66,gynecology,1,1,74,0
+1154,test.json,4309,肾虚证,66,gynecology,1,1,75,0
+1155,test.json,4312,肾虚证,66,gynecology,1,0,172,0
+1156,test.json,4315,肝郁气滞证,14,internal medicine,1,1,93,0
+1157,test.json,4318,肝郁气滞证,14,internal medicine,1,0,1,0
+1158,test.json,4324,肝郁气滞证,14,internal medicine,1,1,50,0
+1159,test.json,4326,肝郁气滞证,14,internal medicine,1,1,50,0
+1160,test.json,4327,肝郁气滞证,14,internal medicine,1,1,93,0
+1161,test.json,4333,肾气虚证,5,gynecology,1,0,78,0
+1162,test.json,4335,肾气虚证,5,gynecology,1,0,224,0
+1163,test.json,4337,阴虚血热证,4,gynecology,1,1,225,0
+1164,test.json,4341,风痰上扰证,47,internal medicine,1,1,6,0
+1165,test.json,4345,风痰上扰证,47,internal medicine,1,1,6,0
+1166,test.json,4351,风痰上扰证,47,internal medicine,1,1,6,0
+1167,test.json,4357,风痰上扰证,47,internal medicine,1,1,6,0
+1168,test.json,4360,风痰上扰证,47,internal medicine,1,1,1,0
+1169,test.json,4362,风痰上扰证,47,internal medicine,1,1,1,0
+1170,test.json,4369,风痰上扰证,47,internal medicine,1,1,6,0
+1171,test.json,4372,风痰上扰证,47,internal medicine,1,1,6,0
+1172,test.json,4376,风痰上扰证,47,internal medicine,1,1,6,0
+1173,test.json,4379,风痰上扰证,47,internal medicine,1,1,6,0
+1174,test.json,4381,风痰上扰证,47,internal medicine,1,1,6,0
+1175,test.json,4383,风痰上扰证,47,internal medicine,1,1,6,0
+1176,test.json,4387,风痰上扰证,47,internal medicine,1,1,6,0
+1177,test.json,4392,脾胃虚寒证,58,internal medicine,1,0,26,0
+1178,test.json,4398,脾胃虚寒证,58,internal medicine,1,1,57,0
+1179,test.json,4408,脾胃虚寒证,58,internal medicine,1,0,26,0
+1180,test.json,4409,脾胃虚寒证,58,internal medicine,1,0,26,0
+1181,test.json,4410,脾胃虚寒证,58,internal medicine,1,1,59,0
+1182,test.json,4411,脾胃虚寒证,58,"pediatrics, ophthalmology and otorhinolaryngology",1,0,60,0
+1183,test.json,4412,脾胃虚寒证,58,internal medicine,1,1,0,0
+1184,test.json,4415,脾胃虚寒证,58,internal medicine,1,1,50,0
+1185,test.json,4416,脾胃虚寒证,58,internal medicine,1,0,26,1
+1186,test.json,4417,脾胃虚寒证,58,internal medicine,1,0,26,0
+1187,test.json,4418,脾胃虚寒证,58,internal medicine,1,0,26,0
+1188,test.json,4421,脾胃虚寒证,58,internal medicine,1,0,26,0
+1189,test.json,4425,脾胃虚寒证,58,internal medicine,1,0,26,0
+1190,test.json,4431,脾胃虚寒证,58,internal medicine,1,0,26,0
+1191,test.json,4434,脾胃虚寒证,58,internal medicine,1,0,26,0
+1192,test.json,4439,脾胃虚寒证,58,internal medicine,1,0,26,0
+1193,test.json,4442,脾胃虚寒证,58,internal medicine,1,1,50,0
+1194,test.json,4450,痰热壅肺证,16,internal medicine,1,1,72,0
+1195,test.json,4456,痰热壅肺证,16,internal medicine,1,1,71,0
+1196,test.json,4458,痰热壅肺证,16,internal medicine,1,1,15,0
+1197,test.json,4459,痰热壅肺证,16,internal medicine,1,1,71,0
+1198,test.json,4461,痰热壅肺证,16,internal medicine,1,1,72,0
+1199,test.json,4462,痰热壅肺证,16,internal medicine,1,1,72,0
+1200,test.json,4470,风寒袭肺证,59,internal medicine,1,1,72,0
+1201,test.json,4472,风寒袭肺证,59,internal medicine,1,1,72,0
+1202,test.json,4477,风寒袭肺证,59,internal medicine,1,1,72,0
+1203,test.json,4480,风寒袭肺证,59,internal medicine,1,1,72,0
+1204,test.json,4493,风寒袭肺证,59,internal medicine,1,0,175,0
+1205,test.json,4494,风寒袭肺证,59,internal medicine,1,1,72,0
+1206,test.json,4495,风寒袭肺证,59,internal medicine,1,1,72,0
+1207,test.json,4496,风寒袭肺证,59,internal medicine,1,1,72,0
+1208,test.json,4497,风寒袭肺证,59,internal medicine,1,1,15,0
+1209,test.json,4498,风寒袭肺证,59,internal medicine,1,1,72,0
+1210,test.json,4499,风寒袭肺证,59,internal medicine,1,1,72,0
+1211,test.json,4501,风寒袭肺证,59,internal medicine,1,1,70,0
+1212,test.json,4502,风寒袭肺证,59,internal medicine,1,1,72,0
+1213,test.json,4504,风寒袭肺证,59,internal medicine,1,1,72,0
+1214,test.json,4505,风寒袭肺证,59,internal medicine,1,1,15,0
+1215,test.json,4506,风寒袭肺证,59,internal medicine,1,1,72,0
+1216,test.json,4508,风寒袭肺证,59,internal medicine,1,1,72,0
+1217,test.json,4515,风寒袭肺证,59,internal medicine,1,1,72,0
+1218,test.json,4522,风寒袭肺证,59,internal medicine,1,1,72,0
+1219,test.json,4525,气血亏虚证,25,internal medicine,1,0,79,0
+1220,test.json,4533,气血亏虚证,25,"pediatrics, ophthalmology and otorhinolaryngology",1,0,226,0
+1221,test.json,4538,气血亏虚证,25,surgery,1,0,196,0
+1222,test.json,4541,气血亏虚证,25,internal medicine,1,0,79,0
+1223,test.json,4543,气血亏虚证,25,internal medicine,1,0,5,0
+1224,test.json,4545,气血亏虚证,25,internal medicine,1,1,6,0
+1225,test.json,4548,气血亏虚证,25,internal medicine,0,0,103,0
+1226,test.json,4550,气阴两虚证,96,internal medicine,1,1,7,0
+1227,test.json,4551,气阴两虚证,96,internal medicine,1,1,7,0
+1228,test.json,4552,气阴两虚证,96,internal medicine,1,0,56,0
+1229,test.json,4554,气阴两虚证,96,internal medicine,1,1,7,0
+1230,test.json,4555,气阴两虚证,96,internal medicine,1,1,7,0
+1231,test.json,4560,气阴两虚证,96,internal medicine,1,1,7,0
+1232,test.json,4566,气阴两虚证,96,internal medicine,1,1,7,0
+1233,test.json,4568,气阴两虚证,96,internal medicine,1,1,7,0
+1234,test.json,4570,气阴两虚证,96,internal medicine,1,1,7,0
+1235,test.json,4571,气阴两虚证,96,internal medicine,1,0,56,0
+1236,test.json,4577,气阴两虚证,96,internal medicine,1,1,7,0
+1237,test.json,4580,气阴两虚证,96,internal medicine,1,1,7,0
+1238,test.json,4586,气阴两虚证,96,internal medicine,1,1,7,0
+1239,test.json,4588,气阴两虚证,96,internal medicine,1,1,7,0
+1240,test.json,4590,气阴两虚证,96,internal medicine,1,1,7,0
+1241,test.json,4598,气阴两虚证,96,internal medicine,1,1,7,0
+1242,test.json,4599,气阴两虚证,96,internal medicine,1,1,7,0
+1243,test.json,4602,气阴两虚证,96,internal medicine,1,1,7,0
+1244,test.json,4604,气阴两虚证,96,internal medicine,1,1,7,0
+1245,test.json,4605,气阴两虚证,96,internal medicine,1,1,7,0
+1246,test.json,4606,气阴两虚证,96,internal medicine,1,1,7,0
+1247,test.json,4612,气阴两虚证,96,internal medicine,1,1,2,0
+1248,test.json,4613,气阴两虚证,96,internal medicine,1,0,15,0
+1249,test.json,4617,气阴两虚证,96,internal medicine,1,1,7,0
+1250,test.json,4618,气阴两虚证,96,internal medicine,1,0,79,0
+1251,test.json,4619,气阴两虚证,96,oncology,1,1,33,0
+1252,test.json,4624,气阴两虚证,96,internal medicine,1,1,7,0
+1253,test.json,4628,气阴两虚证,96,internal medicine,1,1,7,0
+1254,test.json,4632,气阴两虚证,96,internal medicine,1,1,7,0
+1255,test.json,4640,气阴两虚证,96,internal medicine,1,1,7,0
+1256,test.json,4648,心虚胆怯证,3,internal medicine,1,1,83,0
+1257,test.json,4652,心肾不交证,8,internal medicine,1,1,81,0
+1258,test.json,4654,心肾不交证,8,internal medicine,1,1,81,0
+1259,test.json,4657,阴虚血瘀证,15,internal medicine,1,0,7,0
+1260,test.json,4659,阴虚血瘀证,15,internal medicine,1,0,7,0
+1261,test.json,4664,阴虚血瘀证,15,internal medicine,1,0,7,0
+1262,test.json,4666,阴虚血瘀证,15,internal medicine,1,0,7,0
+1263,test.json,4673,阴虚阳亢证,34,internal medicine,1,1,6,0
+1264,test.json,4675,阴虚阳亢证,34,internal medicine,1,1,6,0
+1265,test.json,4678,阴虚阳亢证,34,internal medicine,1,1,6,0
+1266,test.json,4681,阴虚阳亢证,34,internal medicine,1,1,6,0
+1267,test.json,4684,阴虚阳亢证,34,internal medicine,1,1,4,0
+1268,test.json,4686,阴虚阳亢证,34,internal medicine,1,1,6,0
+1269,test.json,4689,阴虚阳亢证,34,internal medicine,1,1,6,0
+1270,test.json,4691,阴虚阳亢证,34,internal medicine,1,1,6,0
+1271,test.json,4694,阴虚阳亢证,34,internal medicine,1,1,6,0
+1272,test.json,4697,阴虚阳亢证,34,internal medicine,1,0,1,0
+1273,test.json,4699,阴虚阳亢证,34,internal medicine,1,1,4,0
+1274,test.json,4701,阴虚阳亢证,34,internal medicine,1,1,6,0
+1275,test.json,4705,阴虚阳亢证,34,internal medicine,1,1,6,0
+1276,test.json,4708,痰浊蒙窍证,32,internal medicine,1,0,1,0
+1277,test.json,4709,痰浊蒙窍证,32,internal medicine,1,0,12,1
+1278,test.json,4712,痰浊蒙窍证,32,internal medicine,1,0,12,0
+1279,test.json,4717,痰浊蒙窍证,32,internal medicine,1,0,1,0
+1280,test.json,4719,痰浊蒙窍证,32,internal medicine,1,0,1,0
+1281,test.json,4720,痰浊蒙窍证,32,internal medicine,1,0,1,0
+1282,test.json,4723,痰浊蒙窍证,32,internal medicine,1,0,1,0
+1283,test.json,4727,痰浊蒙窍证,32,internal medicine,1,0,64,0
+1284,test.json,4735,痰浊蒙窍证,32,internal medicine,1,0,64,0
+1285,test.json,4739,肝气犯胃证,9,internal medicine,1,1,59,1
+1286,test.json,4740,肝气犯胃证,9,internal medicine,1,1,59,1
+1287,test.json,4750,肾虚水泛证,8,internal medicine,1,0,30,0
+1288,test.json,4752,肾虚水泛证,8,internal medicine,1,0,30,0
+1289,test.json,4753,肾虚水泛证,8,internal medicine,1,0,30,0
+1290,test.json,4755,肾虚水泛证,8,internal medicine,1,0,30,1
+1291,test.json,4756,肾虚水泛证,8,internal medicine,1,0,30,1
+1292,test.json,4761,肝阴不足证,10,internal medicine,1,0,158,0
+1293,test.json,4764,肝阴不足证,10,internal medicine,1,0,93,0
+1294,test.json,4768,瘀阻心脉证,11,internal medicine,1,1,83,0
+1295,test.json,4773,瘀阻心脉证,11,internal medicine,1,1,83,0
+1296,test.json,4776,瘀阻心脉证,11,internal medicine,1,1,83,0
+1297,test.json,4786,脾胃积热证,8,internal medicine,1,0,57,0
+1298,test.json,4793,脾胃虚弱证,20,internal medicine,1,0,59,0
+1299,test.json,4794,脾胃虚弱证,20,internal medicine,1,0,0,0
+1300,test.json,4798,脾胃虚弱证,20,internal medicine,1,0,59,0
+1301,test.json,4803,脾胃虚弱证,20,internal medicine,1,1,26,0
+1302,test.json,4804,脾胃虚弱证,20,internal medicine,1,0,0,0
+1303,test.json,4810,肝肾阴虚证,22,internal medicine,1,0,96,0
+1304,test.json,4815,肝肾阴虚证,22,internal medicine,1,1,120,0
+1305,test.json,4818,肝肾阴虚证,22,internal medicine,1,0,4,0
+1306,test.json,4819,肝肾阴虚证,22,internal medicine,1,0,4,0
+1307,test.json,4820,肝肾阴虚证,22,internal medicine,1,0,6,0
+1308,test.json,4823,肝肾阴虚证,22,internal medicine,1,0,6,0
+1309,test.json,4827,肝肾阴虚证,22,internal medicine,1,0,6,0
+1310,test.json,4828,肝肾阴虚证,22,internal medicine,1,0,6,0
+1311,test.json,4830,肝胃气滞证,3,internal medicine,1,0,63,0
+1312,test.json,4835,痰瘀滞络证,10,surgery,1,1,182,0
+1313,test.json,4840,痰瘀滞络证,10,internal medicine,1,0,7,0
+1314,test.json,4846,风寒外袭证,44,internal medicine,1,1,110,0
+1315,test.json,4850,风寒外袭证,44,internal medicine,1,1,110,0
+1316,test.json,4851,风寒外袭证,44,internal medicine,1,1,110,0
+1317,test.json,4852,风寒外袭证,44,internal medicine,1,1,110,0
+1318,test.json,4854,风寒外袭证,44,internal medicine,1,1,110,0
+1319,test.json,4858,风寒外袭证,44,internal medicine,1,1,110,0
+1320,test.json,4859,风寒外袭证,44,internal medicine,1,1,110,0
+1321,test.json,4860,风寒外袭证,44,internal medicine,1,1,110,0
+1322,test.json,4861,风寒外袭证,44,internal medicine,1,1,110,0
+1323,test.json,4868,风寒外袭证,44,internal medicine,1,1,110,0
+1324,test.json,4874,风寒外袭证,44,internal medicine,1,1,110,0
+1325,test.json,4875,风寒外袭证,44,internal medicine,0,0,85,0
+1326,test.json,4880,风寒外袭证,44,internal medicine,1,1,110,0
+1327,test.json,4881,风寒外袭证,44,internal medicine,1,1,110,0
+1328,test.json,4884,风寒外袭证,44,internal medicine,1,1,110,0
+1329,test.json,4885,风寒外袭证,44,internal medicine,1,1,110,0
+1330,test.json,4894,痰湿内阻证,7,internal medicine,1,1,72,0
+1331,test.json,4895,痰湿内阻证,7,internal medicine,1,0,6,0
+1332,test.json,4896,痰浊内蕴证,7,internal medicine,1,0,15,0
+1333,test.json,4898,痰浊内蕴证,7,internal medicine,1,0,10,0
+1334,test.json,4907,脾胃不和证,16,internal medicine,1,0,59,0
+1335,test.json,4910,脾胃不和证,16,internal medicine,1,0,63,0
+1336,test.json,4911,脾胃不和证,16,internal medicine,1,0,63,0
+1337,test.json,4913,脾胃不和证,16,internal medicine,1,0,63,0
+1338,test.json,4916,脾胃不和证,16,internal medicine,1,0,59,0
+1339,test.json,4928,痰瘀互结证,35,internal medicine,1,0,6,0
+1340,test.json,4939,痰瘀互结证,35,internal medicine,1,0,6,0
+1341,test.json,4945,痰瘀互结证,35,internal medicine,1,0,70,0
+1342,test.json,4946,痰瘀互结证,35,internal medicine,1,0,56,0
+1343,test.json,4948,痰瘀互结证,35,internal medicine,1,0,6,0
+1344,test.json,4950,痰瘀互结证,35,internal medicine,1,0,1,0
+1345,test.json,4951,痰瘀互结证,35,internal medicine,1,0,6,0
+1346,test.json,4952,痰瘀互结证,35,internal medicine,1,0,1,0
+1347,test.json,4963,血热证,18,surgery,0,0,86,0
+1348,test.json,4967,血热证,18,internal medicine,1,1,102,0
+1349,test.json,4972,肾虚肝亢证,4,gynecology,1,0,76,0
+1350,test.json,4974,肾虚肝亢证,4,gynecology,1,0,76,0
+1351,test.json,4976,痰浊中阻证,4,internal medicine,1,0,6,0
+1352,test.json,4977,痰浊中阻证,4,internal medicine,1,0,6,0
+1353,test.json,4980,热毒炽盛证,5,surgery,0,0,86,0
+1354,test.json,4983,热毒炽盛证,5,surgery,0,0,86,0
+1355,test.json,4984,热毒炽盛证,5,surgery,0,0,86,0
+1356,test.json,4986,瘀血阻滞证,8,gynecology,1,1,172,0
+1357,test.json,4992,瘀血阻滞证,8,internal medicine,1,0,6,0
+1358,test.json,4994,阴虚风动证,4,internal medicine,1,1,1,0
+1359,test.json,4998,血虚证,3,internal medicine,1,0,79,0
+1360,test.json,5002,正虚毒瘀证,18,oncology,1,0,33,1
+1361,test.json,5004,正虚毒瘀证,18,oncology,1,0,33,0
+1362,test.json,5005,正虚毒瘀证,18,oncology,1,0,34,0
+1363,test.json,5019,风寒袭表证,6,internal medicine,1,0,110,0
+1364,test.json,5021,风寒袭表证,6,internal medicine,1,0,110,1
+1365,test.json,5030,肝胃不和证,61,internal medicine,1,1,63,0
+1366,test.json,5033,肝胃不和证,61,internal medicine,1,1,88,0
+1367,test.json,5035,肝胃不和证,61,internal medicine,1,1,63,0
+1368,test.json,5037,肝胃不和证,61,internal medicine,1,0,59,0
+1369,test.json,5038,肝胃不和证,61,internal medicine,1,0,59,0
+1370,test.json,5048,肝胃不和证,61,internal medicine,1,1,63,0
+1371,test.json,5065,肝胃不和证,61,internal medicine,1,0,59,0
+1372,test.json,5067,肝胃不和证,61,internal medicine,1,1,63,0
+1373,test.json,5069,肝胃不和证,61,internal medicine,1,1,88,0
+1374,test.json,5072,肝胃不和证,61,internal medicine,1,1,63,0
+1375,test.json,5077,肝胃不和证,61,internal medicine,1,1,88,0
+1376,test.json,5078,肝胃不和证,61,internal medicine,1,1,63,0
+1377,test.json,5079,肝胃不和证,61,internal medicine,1,1,63,0
+1378,test.json,5080,肝胃不和证,61,internal medicine,1,1,63,0
+1379,test.json,5083,肝胃不和证,61,internal medicine,1,1,63,0
+1380,test.json,5088,湿热内蕴证,13,internal medicine,1,0,65,0
+1381,test.json,5090,湿热内蕴证,13,internal medicine,1,0,7,0
+1382,test.json,5102,痰火扰心证,6,internal medicine,1,1,83,0
+1383,test.json,5104,痰火扰心证,6,internal medicine,1,1,81,0
+1384,test.json,5108,血瘀痰凝证,20,internal medicine,0,0,123,0
+1385,test.json,5110,血瘀痰凝证,20,surgery,0,0,187,0
+1386,test.json,5111,血瘀痰凝证,20,surgery,0,0,187,0
+1387,test.json,5113,血瘀痰凝证,20,surgery,0,0,187,0
+1388,test.json,5114,血瘀痰凝证,20,surgery,0,0,187,0
+1389,test.json,5120,血瘀痰凝证,20,surgery,0,0,187,0
+1390,test.json,5121,血瘀痰凝证,20,internal medicine,0,0,123,0
+1391,test.json,5128,痰湿蒙窍证,24,internal medicine,1,0,6,0
+1392,test.json,5130,痰湿蒙窍证,24,internal medicine,1,0,6,0
+1393,test.json,5140,痰湿蒙窍证,24,internal medicine,1,0,64,1
+1394,test.json,5141,痰湿蒙窍证,24,internal medicine,1,0,1,0
+1395,test.json,5153,肝郁血瘀证,11,internal medicine,1,0,6,0
+1396,test.json,5154,肝郁血瘀证,11,internal medicine,1,0,6,0
+1397,test.json,5162,肝郁血瘀证,11,internal medicine,1,0,6,0
+1398,test.json,5164,寒凝血瘀证,11,internal medicine,1,0,148,0
+1399,test.json,5167,寒凝血瘀证,11,gynecology,1,1,146,0
+1400,test.json,5170,寒凝血瘀证,11,internal medicine,1,0,23,0
+1401,test.json,5172,寒凝血瘀证,11,internal medicine,1,0,38,0
+1402,test.json,5176,心肺气虚证,8,internal medicine,1,0,5,0
+1403,test.json,5179,心肺气虚证,8,internal medicine,1,0,5,0
+1404,test.json,5181,心肺气虚证,8,internal medicine,1,0,5,0
+1405,test.json,5187,风寒阻络证,7,internal medicine,1,1,110,0
+1406,test.json,5198,脾虚湿蕴证,5,surgery,0,0,190,0
+1407,test.json,5199,痰湿阻滞证,3,internal medicine,1,0,155,0
+1408,test.json,5202,阳虚血瘀证,11,internal medicine,1,0,5,0
+1409,test.json,5204,阳虚血瘀证,11,internal medicine,1,0,5,0
+1410,test.json,5212,阳虚血瘀证,11,internal medicine,1,0,5,0
+1411,test.json,5213,气不摄血证,3,internal medicine,1,0,0,0
+1412,test.json,5220,气血不足证,8,internal medicine,1,0,104,0
+1413,test.json,5224,肝郁脾虚证,6,internal medicine,0,0,227,0
+1414,test.json,5228,肝郁脾虚证,6,internal medicine,1,0,77,0
+1415,test.json,5229,肝郁脾虚证,6,internal medicine,1,0,59,0
+1416,test.json,5231,肺卫不固证,6,internal medicine,1,0,72,0
+1417,test.json,5237,心血虚证,13,internal medicine,1,0,83,0
+1418,test.json,5238,心血虚证,13,internal medicine,1,0,180,0
+1419,test.json,5240,心血虚证,13,internal medicine,1,0,83,0
+1420,test.json,5243,心血虚证,13,internal medicine,1,0,83,0
+1421,test.json,5249,痰湿中阻证,21,internal medicine,1,1,6,0
+1422,test.json,5251,痰湿中阻证,21,internal medicine,1,1,4,0
+1423,test.json,5253,痰湿中阻证,21,internal medicine,1,0,228,0
+1424,test.json,5257,痰湿中阻证,21,internal medicine,1,1,6,0
+1425,test.json,5258,痰湿中阻证,21,internal medicine,1,1,4,0
+1426,test.json,5260,痰湿中阻证,21,internal medicine,1,0,10,0
+1427,test.json,5262,痰湿中阻证,21,internal medicine,1,1,6,0
+1428,test.json,5265,痰湿中阻证,21,internal medicine,1,1,6,0
+1429,test.json,5270,风湿热证,3,surgery,1,0,229,0
+1430,test.json,5271,风湿热证,3,internal medicine,1,1,56,0
+1431,test.json,5275,风热犯肺证,8,internal medicine,1,1,72,0
+1432,test.json,5278,风热犯肺证,8,internal medicine,1,1,72,0
+1433,test.json,5279,风热犯肺证,8,internal medicine,1,1,167,0
+1434,test.json,5283,痰蒙清窍证,3,internal medicine,1,1,64,0
+1435,test.json,5289,风寒痹阻证,4,internal medicine,1,0,148,0
+1436,test.json,5290,心阳不振证,2,internal medicine,1,1,83,0
+1437,test.json,5294,气滞痰凝证,3,oncology,1,0,34,0
+1438,test.json,5295,气滞痰凝证,3,oncology,1,0,126,0
+1439,test.json,5298,外伤损络证,2,orthopedics,1,0,47,0
+1440,test.json,5299,正虚毒结证,9,oncology,1,0,150,0
+1441,test.json,5300,正虚毒结证,9,oncology,1,0,33,0
+1442,test.json,5308,肝经湿热证,19,surgery,1,1,46,0
+1443,test.json,5316,肝经湿热证,19,surgery,1,1,46,0
+1444,test.json,5320,肝经湿热证,19,surgery,1,1,46,0
+1445,test.json,5324,肝经湿热证,19,surgery,1,1,46,0
+1446,test.json,5327,痰气交阻证,2,internal medicine,1,1,128,0
+1447,test.json,5328,痰气交阻证,2,internal medicine,1,1,128,0
+1448,test.json,5329,髓海不足证,3,internal medicine,1,1,29,0
+1449,test.json,5339,肝肾亏损证,2,internal medicine,1,0,96,0
+1450,test.json,5341,津亏热结证,6,surgery,1,0,20,1
+1451,test.json,5353,风湿蕴肤证,3,surgery,1,0,54,0
+1452,test.json,5356,风寒湿痹证,11,internal medicine,1,0,96,0
+1453,test.json,5358,风寒湿痹证,11,internal medicine,1,0,96,0
+1454,test.json,5365,阳虚寒凝证,3,orthopedics,0,0,230,0
+1455,test.json,5367,阳虚寒凝证,3,internal medicine,1,0,23,0
+1456,test.json,5368,气阴亏虚证,2,oncology,1,0,34,0
+1457,test.json,5372,热毒蕴肤证,3,surgery,1,0,231,0
+1458,test.json,5375,中气下陷证,4,internal medicine,1,0,232,0
+1459,test.json,5377,风热伤络证,3,internal medicine,1,0,102,0
+1460,test.json,5379,风热伤络证,3,internal medicine,1,0,102,0
+1461,test.json,5382,气滞证,9,internal medicine,0,0,62,0
+1462,test.json,5385,气滞证,9,internal medicine,1,1,98,0
+1463,test.json,5389,风寒湿阻证,4,internal medicine,1,0,56,0
+1464,test.json,5390,风寒湿阻证,4,internal medicine,1,0,56,0
+1465,test.json,5392,风寒湿阻证,4,internal medicine,1,1,155,0
+1466,test.json,5393,瘀滞胞宫证,2,gynecology,1,1,195,0
+1467,test.json,5397,风热外袭证,2,internal medicine,1,1,71,0
+1468,test.json,5403,热毒壅结证,2,surgery,1,0,68,1
+1469,test.json,5404,气虚痰结证,7,internal medicine,1,0,61,0
+1470,test.json,5406,气虚痰结证,7,internal medicine,1,0,61,0
+1471,test.json,5407,气虚痰结证,7,internal medicine,1,0,61,0
+1472,test.json,5410,气虚痰结证,7,internal medicine,1,0,61,0
+1473,test.json,5413,风热袭表证,4,internal medicine,1,0,72,0
+1474,test.json,5414,风热袭表证,4,surgery,1,1,196,0
+1475,test.json,5418,肾虚寒凝证,4,internal medicine,1,0,56,0
+1476,test.json,5425,中气不足证,3,surgery,1,0,233,0
+1477,test.json,5426,脾气虚证,4,gynecology,1,0,87,0
+1478,test.json,5431,风热血热证,3,surgery,1,0,196,0
+1479,test.json,5433,饮食积滞证,8,internal medicine,1,1,50,0
+1480,test.json,5435,饮食积滞证,8,internal medicine,1,0,57,0
+1481,test.json,5436,饮食积滞证,8,internal medicine,1,1,50,0
+1482,test.json,5437,饮食积滞证,8,internal medicine,1,1,50,0
+1483,test.json,5440,饮食积滞证,8,internal medicine,1,1,50,0
+1484,test.json,5442,脾虚湿盛证,8,gynecology,1,1,16,0
+1485,test.json,5453,风痰闭窍证,2,internal medicine,1,0,1,0
+1486,test.json,5454,风痰闭窍证,2,internal medicine,1,0,198,0
+1487,test.json,5455,脾胃湿热证,2,internal medicine,1,0,57,0
+1488,test.json,5456,脾胃湿热证,2,internal medicine,1,1,59,0
+1489,test.json,5457,阴虚津亏证,5,internal medicine,1,1,197,0
+1490,test.json,5465,心脾两虚证,2,internal medicine,1,0,234,0
+1491,test.json,5466,气血失调证,2,surgery,1,0,199,0
+1492,test.json,5467,气血失调证,2,surgery,1,0,199,0
+1493,test.json,5476,湿毒蕴结证,2,surgery,1,1,235,0
+1494,test.json,5477,肠燥津伤证,2,internal medicine,1,0,50,0
+1495,test.json,5479,寒痰阻肺证,2,internal medicine,1,0,175,0
+1496,test.json,5480,寒痰阻肺证,2,internal medicine,1,0,175,0
+1497,test.json,5482,毒邪流窜证,2,surgery,1,0,200,0
+1498,test.json,5483,阳虚痰凝证,2,internal medicine,1,0,2,0
+1499,test.json,5485,气虚血溢证,2,internal medicine,1,0,0,0

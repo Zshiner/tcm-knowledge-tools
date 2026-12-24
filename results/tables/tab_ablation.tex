@@ -1,0 +1,23 @@
+\begin{tabular}{@{}p{34mm}cccccc@{}}
+\toprule
+ & \multicolumn{2}{c}{Qwen3.5-4B} & \multicolumn{2}{c}{Gemma-4-12B} & \multicolumn{2}{c}{Qwen3.5-27B} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Condition & Score & Difference & Score & Difference & Score & Difference \\
+\midrule
+\multicolumn{7}{@{}l}{\textit{TCM-SD (accuracy, \%; differences in percentage points)}} \\
+Zero-shot & 36.2 & -- & 24.8 & -- & 44.6 & -- \\
+Tools (this study) & 44.6 & -- & 35.1 & -- & 47.3 & -- \\
+\raggedright Fixed question type (routing removed) & 44.3 & \begin{tabular}[t]{@{}c@{}}+0.3\\($-$1.2, +2.0)\end{tabular} & 35.5 & \begin{tabular}[t]{@{}c@{}}$-$0.3\\($-$3.0, +2.6)\end{tabular} & -- & -- \\
+\raggedright Placebo knowledge (procedure kept) & 29.7 & \begin{tabular}[t]{@{}c@{}}+14.9\\(+8.7, +20.4)\end{tabular} & 16.5 & \begin{tabular}[t]{@{}c@{}}+18.7\\(+14.0, +22.6)\end{tabular} & 37.3 & \begin{tabular}[t]{@{}c@{}}+9.9\\(+5.6, +14.6)\end{tabular} \\
+\raggedright Self-listed patterns, no lookup & 37.0 & \begin{tabular}[t]{@{}c@{}}+7.6\\(+3.8, +11.9)\end{tabular} & 28.1 & \begin{tabular}[t]{@{}c@{}}+7.0\\(+2.9, +11.5)\end{tabular} & -- & -- \\
+\raggedright Self-review, no tools & 36.3 & \begin{tabular}[t]{@{}c@{}}+8.3\\(+4.0, +13.2)\end{tabular} & 25.1 & \begin{tabular}[t]{@{}c@{}}+10.0\\(+5.7, +14.5)\end{tabular} & -- & -- \\
+\midrule
+\multicolumn{7}{@{}l}{\textit{Obesity (Macro-F1)}} \\
+Zero-shot & 0.635 & -- & 0.620 & -- & 0.660 & -- \\
+Tools (this study) & 0.716 & -- & 0.697 & -- & 0.728 & -- \\
+\raggedright Fixed question type (routing removed) & 0.717 & \begin{tabular}[t]{@{}c@{}}$-$0.001\\($-$0.005, +0.004)\end{tabular} & 0.674 & \begin{tabular}[t]{@{}c@{}}+0.023\\(+0.016, +0.030)\end{tabular} & -- & -- \\
+\raggedright Placebo knowledge (procedure kept) & 0.620 & \begin{tabular}[t]{@{}c@{}}+0.096\\(+0.079, +0.114)\end{tabular} & 0.605 & \begin{tabular}[t]{@{}c@{}}+0.093\\(+0.077, +0.108)\end{tabular} & 0.702 & \begin{tabular}[t]{@{}c@{}}+0.026\\(+0.014, +0.039)\end{tabular} \\
+\raggedright Self-review, no tools & 0.630 & \begin{tabular}[t]{@{}c@{}}+0.086\\(+0.075, +0.097)\end{tabular} & 0.616 & \begin{tabular}[t]{@{}c@{}}+0.082\\(+0.071, +0.093)\end{tabular} & -- & -- \\
+\raggedright One-sentence instruction, no tools$^{\ddagger}$ & 0.734 & \begin{tabular}[t]{@{}c@{}}$-$0.018\\($-$0.033, $-$0.003)\end{tabular} & 0.672 & \begin{tabular}[t]{@{}c@{}}+0.025\\(+0.012, +0.039)\end{tabular} & 0.756 & \begin{tabular}[t]{@{}c@{}}$-$0.028\\($-$0.040, $-$0.016)\end{tabular} \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,348 @@
+i,official_file,line,syndrome,n_in_official_dev,department,disease_found,syndrome_under_disease,disease_group
+0,dev.json,5,气虚不摄证,9,internal medicine,1,1,0
+1,dev.json,30,气虚血瘀证,923,internal medicine,1,1,1
+2,dev.json,34,气虚血瘀证,923,internal medicine,1,1,2
+3,dev.json,45,气虚血瘀证,923,internal medicine,1,1,3
+4,dev.json,73,气虚血瘀证,923,internal medicine,1,0,4
+5,dev.json,125,气虚血瘀证,923,internal medicine,1,1,5
+6,dev.json,135,气虚血瘀证,923,internal medicine,1,1,5
+7,dev.json,141,气虚血瘀证,923,internal medicine,1,0,6
+8,dev.json,144,气虚血瘀证,923,internal medicine,1,1,2
+9,dev.json,149,气虚血瘀证,923,internal medicine,1,1,7
+10,dev.json,155,气虚血瘀证,923,internal medicine,1,0,8
+11,dev.json,160,气虚血瘀证,923,internal medicine,1,0,4
+12,dev.json,196,气虚血瘀证,923,internal medicine,1,1,1
+13,dev.json,215,气虚血瘀证,923,internal medicine,0,0,9
+14,dev.json,219,气虚血瘀证,923,internal medicine,1,1,10
+15,dev.json,242,气虚血瘀证,923,internal medicine,1,1,2
+16,dev.json,245,气虚血瘀证,923,internal medicine,1,1,1
+17,dev.json,283,气虚血瘀证,923,internal medicine,1,1,2
+18,dev.json,303,气虚血瘀证,923,internal medicine,1,1,10
+19,dev.json,309,气虚血瘀证,923,internal medicine,1,1,3
+20,dev.json,334,气虚血瘀证,923,internal medicine,1,1,3
+21,dev.json,377,气虚血瘀证,923,internal medicine,1,1,2
+22,dev.json,380,气虚血瘀证,923,internal medicine,1,1,3
+23,dev.json,389,气虚血瘀证,923,internal medicine,1,1,10
+24,dev.json,399,气虚血瘀证,923,internal medicine,1,1,3
+25,dev.json,406,气虚血瘀证,923,internal medicine,1,1,2
+26,dev.json,445,气虚血瘀证,923,internal medicine,1,1,1
+27,dev.json,453,气虚血瘀证,923,internal medicine,1,1,1
+28,dev.json,464,气虚血瘀证,923,internal medicine,1,1,7
+29,dev.json,484,气虚血瘀证,923,internal medicine,1,1,1
+30,dev.json,490,气虚血瘀证,923,internal medicine,1,1,1
+31,dev.json,497,气虚血瘀证,923,internal medicine,1,1,10
+32,dev.json,503,气虚血瘀证,923,internal medicine,1,0,6
+33,dev.json,522,气虚血瘀证,923,internal medicine,1,1,1
+34,dev.json,532,气虚血瘀证,923,internal medicine,1,1,2
+35,dev.json,540,气虚血瘀证,923,internal medicine,1,1,1
+36,dev.json,549,气虚血瘀证,923,internal medicine,1,1,2
+37,dev.json,583,气虚血瘀证,923,internal medicine,1,1,1
+38,dev.json,599,气虚血瘀证,923,orthopedics,1,1,11
+39,dev.json,609,气虚血瘀证,923,internal medicine,1,1,12
+40,dev.json,661,气虚血瘀证,923,internal medicine,1,0,6
+41,dev.json,667,气虚血瘀证,923,internal medicine,1,1,2
+42,dev.json,684,气虚血瘀证,923,internal medicine,1,0,13
+43,dev.json,691,气虚血瘀证,923,internal medicine,1,1,2
+44,dev.json,726,气虚血瘀证,923,internal medicine,1,0,14
+45,dev.json,732,气虚血瘀证,923,internal medicine,1,0,15
+46,dev.json,752,气虚血瘀证,923,internal medicine,1,1,5
+47,dev.json,769,气虚血瘀证,923,internal medicine,1,1,1
+48,dev.json,777,气虚血瘀证,923,internal medicine,1,1,7
+49,dev.json,800,气虚血瘀证,923,internal medicine,1,1,12
+50,dev.json,813,气虚血瘀证,923,internal medicine,1,1,5
+51,dev.json,841,气虚血瘀证,923,internal medicine,1,1,1
+52,dev.json,843,气虚血瘀证,923,internal medicine,1,1,2
+53,dev.json,853,气虚血瘀证,923,internal medicine,1,0,6
+54,dev.json,864,气虚血瘀证,923,internal medicine,1,1,12
+55,dev.json,872,气虚血瘀证,923,internal medicine,1,1,10
+56,dev.json,883,气虚血瘀证,923,internal medicine,0,0,9
+57,dev.json,896,气虚血瘀证,923,internal medicine,1,1,2
+58,dev.json,899,气虚血瘀证,923,internal medicine,1,0,6
+59,dev.json,911,气虚血瘀证,923,internal medicine,1,1,10
+60,dev.json,919,气虚血瘀证,923,internal medicine,1,0,6
+61,dev.json,940,湿热下注证,872,gynecology,1,1,16
+62,dev.json,966,湿热下注证,872,surgery,1,1,17
+63,dev.json,980,湿热下注证,872,surgery,1,1,18
+64,dev.json,1002,湿热下注证,872,surgery,1,1,19
+65,dev.json,1023,湿热下注证,872,surgery,1,1,20
+66,dev.json,1051,湿热下注证,872,surgery,1,1,21
+67,dev.json,1092,湿热下注证,872,surgery,1,0,22
+68,dev.json,1099,湿热下注证,872,surgery,1,1,18
+69,dev.json,1140,湿热下注证,872,surgery,1,1,18
+70,dev.json,1162,湿热下注证,872,surgery,1,1,20
+71,dev.json,1177,湿热下注证,872,surgery,1,1,20
+72,dev.json,1181,湿热下注证,872,surgery,1,1,20
+73,dev.json,1193,湿热下注证,872,surgery,1,1,20
+74,dev.json,1204,湿热下注证,872,surgery,1,1,20
+75,dev.json,1225,湿热下注证,872,surgery,1,1,20
+76,dev.json,1249,湿热下注证,872,surgery,1,1,18
+77,dev.json,1268,湿热下注证,872,surgery,1,1,20
+78,dev.json,1282,湿热下注证,872,internal medicine,1,0,23
+79,dev.json,1295,湿热下注证,872,surgery,1,1,20
+80,dev.json,1328,湿热下注证,872,surgery,1,1,18
+81,dev.json,1344,湿热下注证,872,surgery,1,1,20
+82,dev.json,1394,湿热下注证,872,surgery,1,1,18
+83,dev.json,1422,湿热下注证,872,surgery,1,1,20
+84,dev.json,1443,湿热下注证,872,surgery,1,1,18
+85,dev.json,1462,湿热下注证,872,surgery,1,1,20
+86,dev.json,1476,湿热下注证,872,surgery,1,1,18
+87,dev.json,1494,湿热下注证,872,surgery,1,1,18
+88,dev.json,1515,湿热下注证,872,surgery,1,1,24
+89,dev.json,1530,湿热下注证,872,surgery,1,1,20
+90,dev.json,1548,湿热下注证,872,surgery,1,1,20
+91,dev.json,1557,湿热下注证,872,surgery,1,1,20
+92,dev.json,1565,湿热下注证,872,surgery,1,1,20
+93,dev.json,1570,湿热下注证,872,surgery,1,1,20
+94,dev.json,1582,湿热下注证,872,surgery,1,1,20
+95,dev.json,1594,湿热下注证,872,internal medicine,1,0,7
+96,dev.json,1597,湿热下注证,872,surgery,1,1,18
+97,dev.json,1602,湿热下注证,872,surgery,1,1,25
+98,dev.json,1621,湿热下注证,872,surgery,1,1,20
+99,dev.json,1626,湿热下注证,872,internal medicine,1,0,26
+100,dev.json,1643,湿热下注证,872,surgery,1,1,20
+101,dev.json,1652,湿热下注证,872,surgery,1,1,18
+102,dev.json,1663,湿热下注证,872,surgery,1,1,20
+103,dev.json,1671,湿热下注证,872,surgery,1,1,18
+104,dev.json,1684,湿热下注证,872,surgery,1,1,19
+105,dev.json,1697,湿热下注证,872,surgery,1,1,25
+106,dev.json,1713,湿热下注证,872,surgery,1,1,25
+107,dev.json,1739,湿热下注证,872,surgery,1,1,20
+108,dev.json,1750,湿热下注证,872,surgery,1,1,18
+109,dev.json,1764,湿热下注证,872,surgery,1,1,20
+110,dev.json,1779,湿热下注证,872,surgery,1,1,20
+111,dev.json,1791,湿热下注证,872,surgery,1,0,22
+112,dev.json,1805,脾肾两虚证,114,internal medicine,1,0,27
+113,dev.json,1820,脾肾两虚证,114,internal medicine,1,0,28
+114,dev.json,1844,脾肾两虚证,114,internal medicine,1,0,29
+115,dev.json,1856,脾肾两虚证,114,internal medicine,1,0,30
+116,dev.json,1868,脾肾两虚证,114,internal medicine,1,0,31
+117,dev.json,1871,脾肾两虚证,114,internal medicine,1,0,30
+118,dev.json,1934,正虚瘀结证,222,gynecology,0,0,32
+119,dev.json,1950,正虚瘀结证,222,oncology,1,1,33
+120,dev.json,1966,正虚瘀结证,222,oncology,1,0,34
+121,dev.json,1978,正虚瘀结证,222,oncology,1,1,33
+122,dev.json,1997,正虚瘀结证,222,oncology,1,1,33
+123,dev.json,2007,正虚瘀结证,222,oncology,1,1,35
+124,dev.json,2015,正虚瘀结证,222,oncology,1,1,33
+125,dev.json,2027,正虚瘀结证,222,oncology,1,1,33
+126,dev.json,2034,正虚瘀结证,222,oncology,1,1,33
+127,dev.json,2049,正虚瘀结证,222,oncology,0,0,36
+128,dev.json,2066,正虚瘀结证,222,oncology,1,1,33
+129,dev.json,2085,正虚瘀结证,222,oncology,1,1,33
+130,dev.json,2109,正虚瘀结证,222,oncology,1,1,33
+131,dev.json,2132,正虚瘀结证,222,oncology,1,0,34
+132,dev.json,2138,正虚瘀结证,222,oncology,1,0,34
+133,dev.json,2176,气滞血瘀证,533,internal medicine,1,0,37
+134,dev.json,2185,气滞血瘀证,533,internal medicine,1,1,38
+135,dev.json,2212,气滞血瘀证,533,oncology,0,0,39
+136,dev.json,2215,气滞血瘀证,533,orthopedics,0,0,40
+137,dev.json,2240,气滞血瘀证,533,orthopedics,1,1,41
+138,dev.json,2242,气滞血瘀证,533,internal medicine,1,1,42
+139,dev.json,2260,气滞血瘀证,533,surgery,0,0,43
+140,dev.json,2271,气滞血瘀证,533,internal medicine,1,0,44
+141,dev.json,2279,气滞血瘀证,533,gynecology,1,1,45
+142,dev.json,2285,气滞血瘀证,533,surgery,1,1,46
+143,dev.json,2295,气滞血瘀证,533,orthopedics,1,1,41
+144,dev.json,2315,气滞血瘀证,533,orthopedics,1,1,47
+145,dev.json,2330,气滞血瘀证,533,orthopedics,0,0,48
+146,dev.json,2341,气滞血瘀证,533,orthopedics,1,1,47
+147,dev.json,2346,气滞血瘀证,533,orthopedics,1,1,41
+148,dev.json,2348,气滞血瘀证,533,oncology,0,0,39
+149,dev.json,2368,气滞血瘀证,533,surgery,0,0,43
+150,dev.json,2374,气滞血瘀证,533,oncology,1,0,49
+151,dev.json,2402,气滞血瘀证,533,gynecology,1,1,45
+152,dev.json,2434,气滞血瘀证,533,gynecology,1,1,45
+153,dev.json,2458,气滞血瘀证,533,internal medicine,1,1,23
+154,dev.json,2476,气滞血瘀证,533,internal medicine,1,1,50
+155,dev.json,2494,气滞血瘀证,533,orthopedics,1,1,41
+156,dev.json,2506,气滞血瘀证,533,surgery,0,0,51
+157,dev.json,2522,气滞血瘀证,533,orthopedics,1,1,41
+158,dev.json,2535,气滞血瘀证,533,orthopedics,0,0,52
+159,dev.json,2567,气滞血瘀证,533,internal medicine,1,1,50
+160,dev.json,2572,气滞血瘀证,533,gynecology,1,1,45
+161,dev.json,2595,气滞血瘀证,533,orthopedics,1,1,47
+162,dev.json,2618,气滞血瘀证,533,orthopedics,1,1,41
+163,dev.json,2624,气滞血瘀证,533,oncology,0,0,39
+164,dev.json,2642,气滞血瘀证,533,internal medicine,1,1,2
+165,dev.json,2659,气滞血瘀证,533,orthopedics,1,1,53
+166,dev.json,2667,气滞血瘀证,533,internal medicine,1,1,50
+167,dev.json,2673,气滞血瘀证,533,gynecology,1,1,45
+168,dev.json,2691,湿热蕴结证,58,surgery,1,1,54
+169,dev.json,2709,湿热蕴结证,58,internal medicine,1,1,26
+170,dev.json,2731,湿热蕴结证,58,surgery,1,1,54
+171,dev.json,2749,风痰瘀阻证,374,internal medicine,1,1,1
+172,dev.json,2756,风痰瘀阻证,374,internal medicine,1,1,1
+173,dev.json,2785,风痰瘀阻证,374,internal medicine,1,1,1
+174,dev.json,2805,风痰瘀阻证,374,internal medicine,1,1,1
+175,dev.json,2808,风痰瘀阻证,374,internal medicine,1,1,1
+176,dev.json,2833,风痰瘀阻证,374,internal medicine,1,1,12
+177,dev.json,2866,风痰瘀阻证,374,internal medicine,1,1,1
+178,dev.json,2884,风痰瘀阻证,374,internal medicine,1,1,1
+179,dev.json,2902,风痰瘀阻证,374,internal medicine,1,1,10
+180,dev.json,2922,风痰瘀阻证,374,internal medicine,1,1,1
+181,dev.json,2944,风痰瘀阻证,374,internal medicine,1,1,12
+182,dev.json,2962,风痰瘀阻证,374,internal medicine,1,1,10
+183,dev.json,2976,风痰瘀阻证,374,internal medicine,1,1,1
+184,dev.json,2984,风痰瘀阻证,374,internal medicine,1,1,10
+185,dev.json,3010,风痰瘀阻证,374,internal medicine,1,1,10
+186,dev.json,3041,风痰瘀阻证,374,internal medicine,1,1,12
+187,dev.json,3052,风痰瘀阻证,374,internal medicine,1,1,1
+188,dev.json,3056,风痰瘀阻证,374,internal medicine,1,1,1
+189,dev.json,3066,风痰瘀阻证,374,internal medicine,1,1,12
+190,dev.json,3075,风痰瘀阻证,374,internal medicine,1,1,12
+191,dev.json,3099,风痰瘀阻证,374,internal medicine,1,1,1
+192,dev.json,3112,湿热瘀阻证,70,internal medicine,1,0,55
+193,dev.json,3122,湿热瘀阻证,70,internal medicine,1,0,50
+194,dev.json,3150,湿热瘀阻证,70,internal medicine,1,0,55
+195,dev.json,3165,湿热瘀阻证,70,internal medicine,1,0,50
+196,dev.json,3172,湿热瘀阻证,70,internal medicine,1,0,55
+197,dev.json,3177,湿热瘀阻证,70,internal medicine,1,0,50
+198,dev.json,3184,阳虚水泛证,56,internal medicine,1,1,5
+199,dev.json,3203,阳虚水泛证,56,internal medicine,1,1,5
+200,dev.json,3221,阳虚水泛证,56,internal medicine,1,1,5
+201,dev.json,3257,心脉痹阻证,50,internal medicine,1,0,2
+202,dev.json,3287,肺肾气虚证,8,internal medicine,1,0,15
+203,dev.json,3302,痰瘀痹阻证,54,internal medicine,1,1,2
+204,dev.json,3336,痰瘀痹阻证,54,internal medicine,1,1,2
+205,dev.json,3351,湿热阻络证,14,internal medicine,1,0,56
+206,dev.json,3364,肝胃郁热证,224,internal medicine,1,1,7
+207,dev.json,3375,肝胃郁热证,224,internal medicine,1,1,57
+208,dev.json,3379,肝胃郁热证,224,internal medicine,1,0,58
+209,dev.json,3391,肝胃郁热证,224,internal medicine,1,1,57
+210,dev.json,3406,肝胃郁热证,224,internal medicine,1,1,59
+211,dev.json,3423,肝胃郁热证,224,internal medicine,1,1,57
+212,dev.json,3433,肝胃郁热证,224,"pediatrics, ophthalmology and otorhinolaryngology",1,0,60
+213,dev.json,3443,肝胃郁热证,224,internal medicine,1,0,50
+214,dev.json,3454,肝胃郁热证,224,internal medicine,1,1,57
+215,dev.json,3475,肝胃郁热证,224,internal medicine,1,0,61
+216,dev.json,3483,肝胃郁热证,224,internal medicine,0,0,62
+217,dev.json,3500,肝胃郁热证,224,internal medicine,1,1,59
+218,dev.json,3510,肝胃郁热证,224,internal medicine,1,1,57
+219,dev.json,3516,肝胃郁热证,224,internal medicine,1,0,63
+220,dev.json,3522,肝胃郁热证,224,internal medicine,1,0,63
+221,dev.json,3535,肝胃郁热证,224,internal medicine,1,1,57
+222,dev.json,3542,肝胃郁热证,224,internal medicine,1,1,57
+223,dev.json,3560,肝胃郁热证,224,internal medicine,1,0,50
+224,dev.json,3586,肝胃郁热证,224,internal medicine,1,1,59
+225,dev.json,3603,肝阳上亢证,24,internal medicine,1,0,1
+226,dev.json,3609,肝阳上亢证,24,internal medicine,1,0,64
+227,dev.json,3627,风痰入络证,39,internal medicine,1,1,12
+228,dev.json,3636,风痰入络证,39,internal medicine,1,1,10
+229,dev.json,3652,风痰入络证,39,internal medicine,1,1,10
+230,dev.json,3659,肝肾亏虚证,162,internal medicine,1,0,65
+231,dev.json,3673,肝肾亏虚证,162,internal medicine,1,0,65
+232,dev.json,3678,肝肾亏虚证,162,internal medicine,1,0,66
+233,dev.json,3715,肝肾亏虚证,162,internal medicine,1,0,65
+234,dev.json,3745,肝肾亏虚证,162,internal medicine,1,0,65
+235,dev.json,3767,肝肾亏虚证,162,"pediatrics, ophthalmology and otorhinolaryngology",0,0,67
+236,dev.json,3805,肝肾亏虚证,162,internal medicine,1,1,23
+237,dev.json,3838,瘀血阻络证,35,internal medicine,1,0,1
+238,dev.json,3856,气血两虚证,7,internal medicine,1,0,28
+239,dev.json,3865,热毒蕴结证,144,surgery,1,1,68
+240,dev.json,3874,热毒蕴结证,144,surgery,1,1,68
+241,dev.json,3886,热毒蕴结证,144,surgery,1,1,68
+242,dev.json,3917,热毒蕴结证,144,surgery,1,1,69
+243,dev.json,3948,热毒蕴结证,144,surgery,1,1,68
+244,dev.json,3952,热毒蕴结证,144,surgery,1,1,68
+245,dev.json,3968,热毒蕴结证,144,surgery,1,1,69
+246,dev.json,3986,热毒蕴结证,144,surgery,1,1,68
+247,dev.json,3994,热毒蕴结证,144,surgery,1,1,69
+248,dev.json,3999,热毒蕴结证,144,surgery,1,1,68
+249,dev.json,4003,热毒蕴结证,144,surgery,1,1,68
+250,dev.json,4014,痰湿蕴肺证,209,internal medicine,1,0,70
+251,dev.json,4025,痰湿蕴肺证,209,internal medicine,1,1,71
+252,dev.json,4031,痰湿蕴肺证,209,oncology,1,0,34
+253,dev.json,4047,痰湿蕴肺证,209,internal medicine,1,0,15
+254,dev.json,4055,痰湿蕴肺证,209,internal medicine,1,1,71
+255,dev.json,4065,痰湿蕴肺证,209,internal medicine,1,0,15
+256,dev.json,4084,痰湿蕴肺证,209,oncology,1,0,34
+257,dev.json,4107,痰湿蕴肺证,209,internal medicine,1,0,15
+258,dev.json,4118,痰湿蕴肺证,209,internal medicine,1,1,72
+259,dev.json,4122,痰湿蕴肺证,209,internal medicine,1,0,70
+260,dev.json,4131,痰湿蕴肺证,209,internal medicine,1,0,15
+261,dev.json,4145,痰湿蕴肺证,209,internal medicine,1,0,15
+262,dev.json,4158,痰湿蕴肺证,209,internal medicine,1,0,15
+263,dev.json,4166,痰湿蕴肺证,209,internal medicine,1,0,70
+264,dev.json,4171,痰湿蕴肺证,209,internal medicine,1,0,15
+265,dev.json,4175,痰湿蕴肺证,209,internal medicine,1,1,72
+266,dev.json,4215,气虚证,4,gynecology,1,1,73
+267,dev.json,4221,脾肾阳虚证,11,internal medicine,1,0,59
+268,dev.json,4237,阴虚火旺证,21,internal medicine,1,0,8
+269,dev.json,4259,肾虚证,66,gynecology,1,1,74
+270,dev.json,4267,肾虚证,66,gynecology,1,1,75
+271,dev.json,4279,肾虚证,66,gynecology,1,0,76
+272,dev.json,4312,肾虚证,66,gynecology,1,1,75
+273,dev.json,4319,肝郁气滞证,14,internal medicine,1,1,77
+274,dev.json,4332,肾气虚证,5,gynecology,1,0,78
+275,dev.json,4342,风痰上扰证,47,internal medicine,1,1,6
+276,dev.json,4358,风痰上扰证,47,internal medicine,1,1,6
+277,dev.json,4367,风痰上扰证,47,internal medicine,1,1,1
+278,dev.json,4377,风痰上扰证,47,internal medicine,1,1,6
+279,dev.json,4384,风痰上扰证,47,internal medicine,1,1,6
+280,dev.json,4423,脾胃虚寒证,58,internal medicine,1,1,57
+281,dev.json,4442,脾胃虚寒证,58,internal medicine,1,0,26
+282,dev.json,4461,痰热壅肺证,16,internal medicine,1,1,72
+283,dev.json,4483,风寒袭肺证,59,internal medicine,1,1,72
+284,dev.json,4496,风寒袭肺证,59,internal medicine,1,1,72
+285,dev.json,4539,气血亏虚证,25,internal medicine,1,0,79
+286,dev.json,4549,气血亏虚证,25,internal medicine,1,0,79
+287,dev.json,4555,气阴两虚证,96,internal medicine,1,1,7
+288,dev.json,4576,气阴两虚证,96,internal medicine,1,1,7
+289,dev.json,4588,气阴两虚证,96,internal medicine,1,1,7
+290,dev.json,4605,气阴两虚证,96,internal medicine,1,1,7
+291,dev.json,4610,气阴两虚证,96,internal medicine,1,1,80
+292,dev.json,4625,气阴两虚证,96,internal medicine,1,1,7
+293,dev.json,4635,气阴两虚证,96,internal medicine,1,1,2
+294,dev.json,4645,气阴两虚证,96,internal medicine,1,1,7
+295,dev.json,4650,心肾不交证,8,internal medicine,1,1,81
+296,dev.json,4668,阴虚血瘀证,15,internal medicine,1,0,7
+297,dev.json,4685,阴虚阳亢证,34,internal medicine,1,1,6
+298,dev.json,4697,阴虚阳亢证,34,internal medicine,1,1,6
+299,dev.json,4699,阴虚阳亢证,34,internal medicine,0,0,82
+300,dev.json,4726,痰浊蒙窍证,32,internal medicine,1,0,64
+301,dev.json,4730,痰浊蒙窍证,32,internal medicine,1,0,12
+302,dev.json,4741,肝气犯胃证,9,internal medicine,1,1,57
+303,dev.json,4773,瘀阻心脉证,11,internal medicine,1,1,83
+304,dev.json,4780,脾胃积热证,8,internal medicine,1,0,57
+305,dev.json,4792,脾胃虚弱证,20,internal medicine,1,0,57
+306,dev.json,4806,脾胃虚弱证,20,internal medicine,1,0,0
+307,dev.json,4817,肝肾阴虚证,22,internal medicine,1,0,4
+308,dev.json,4835,痰瘀滞络证,10,internal medicine,1,1,84
+309,dev.json,4848,风寒外袭证,44,internal medicine,0,0,85
+310,dev.json,4892,痰湿内阻证,7,internal medicine,1,0,6
+311,dev.json,4918,脾胃不和证,16,internal medicine,1,0,57
+312,dev.json,4948,痰瘀互结证,35,internal medicine,1,0,72
+313,dev.json,4959,血热证,18,surgery,0,0,86
+314,dev.json,4964,血热证,18,gynecology,1,1,87
+315,dev.json,4978,痰浊中阻证,4,internal medicine,1,0,4
+316,dev.json,4995,阴虚风动证,4,internal medicine,1,1,1
+317,dev.json,5005,正虚毒瘀证,18,oncology,1,0,35
+318,dev.json,5025,脾肾气虚证,2,internal medicine,1,0,61
+319,dev.json,5031,肝胃不和证,61,internal medicine,1,1,88
+320,dev.json,5048,肝胃不和证,61,internal medicine,1,0,50
+321,dev.json,5053,肝胃不和证,61,internal medicine,1,1,63
+322,dev.json,5066,肝胃不和证,61,internal medicine,1,1,88
+323,dev.json,5071,肝胃不和证,61,gynecology,1,0,89
+324,dev.json,5090,湿热内蕴证,13,internal medicine,1,0,66
+325,dev.json,5093,湿热内蕴证,13,internal medicine,1,0,66
+326,dev.json,5100,痰火扰心证,6,internal medicine,1,1,83
+327,dev.json,5126,痰湿蒙窍证,24,internal medicine,1,0,1
+328,dev.json,5133,痰湿蒙窍证,24,internal medicine,1,0,90
+329,dev.json,5146,痰湿蒙窍证,24,internal medicine,1,0,1
+330,dev.json,5162,肝郁血瘀证,11,internal medicine,1,0,6
+331,dev.json,5166,寒凝血瘀证,11,orthopedics,0,0,91
+332,dev.json,5195,脾虚湿蕴证,5,surgery,1,1,46
+333,dev.json,5215,气不摄血证,3,surgery,1,0,92
+334,dev.json,5227,肝郁脾虚证,6,internal medicine,1,0,93
+335,dev.json,5248,心血虚证,13,internal medicine,1,0,83
+336,dev.json,5255,痰湿中阻证,21,internal medicine,1,1,6
+337,dev.json,5272,风湿热证,3,internal medicine,0,0,94
+338,dev.json,5308,肝经湿热证,19,surgery,1,1,46
+339,dev.json,5341,津亏热结证,6,surgery,1,0,95
+340,dev.json,5347,大肠湿热证,5,internal medicine,1,1,0
+341,dev.json,5354,风寒湿痹证,11,internal medicine,1,0,96
+342,dev.json,5379,风热伤络证,3,"pediatrics, ophthalmology and otorhinolaryngology",1,1,97
+343,dev.json,5385,气滞证,9,internal medicine,1,1,98
+344,dev.json,5395,肝肾两虚证,2,gynecology,1,0,16
+345,dev.json,5416,肾虚寒凝证,4,internal medicine,1,0,56
+346,dev.json,5476,湿毒蕴结证,2,surgery,1,0,99

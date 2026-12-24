@@ -1,0 +1,22 @@
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+\multicolumn{5}{@{}l}{\textit{Obesity (Macro-F1)}} \\
+ & \multicolumn{2}{c}{Confirmation set} & \multicolumn{2}{c}{Test set} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Model & Score & 4B + tools $-$ model & Score & 4B + tools $-$ model \\
+\midrule
+Qwen3.5-4B + tools & 0.714 & -- & 0.724 & -- \\
+Qwen3.5-4B ZS & 0.636 & -- & 0.652 & -- \\
+Qwen3.8-Max ZS & 0.657 & +0.057 (+0.046, +0.067) & 0.678 & +0.046 (+0.026, +0.066) \\
+DeepSeek-V4-Pro ZS & 0.687 & +0.027 (+0.016, +0.037) & 0.706 & +0.018 ($-$0.002, +0.039) \\
+GLM-5.3 ZS & 0.665 & +0.049 (+0.038, +0.060) & 0.684 & +0.041 (+0.021, +0.060) \\
+\midrule
+\multicolumn{5}{@{}l}{\textit{TCM-SD development set (accuracy, \%)}} \\
+Model & ZS & 4B + tools $-$ model & Lookup & Lookup $-$ ZS \\
+\midrule
+Qwen3.5-4B & 36.2 & -- & -- & -- \\
+Qwen3.5-4B + tools & 47.5 & -- & -- & -- \\
+Qwen3.8-Max & 42.9 & +4.5 ($-$2.6, +11.6) & 50.1 & +7.2 (+2.3, +12.1) \\
+DeepSeek-V4-Pro & 37.5 & +10.0 (+3.0, +17.0) & 51.0 & +13.5 (+9.2, +18.2) \\
+\bottomrule
+\end{tabular}

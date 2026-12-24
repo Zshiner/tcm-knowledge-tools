@@ -1,0 +1,17 @@
+model,name_in_paper,family,parameters_billion,modelscope_id,mode,vllm_parsers,weights_gib
+Qwen3.5-0.8B,Qwen3.5-0.8B,Qwen,0.8,Qwen/Qwen3.5-0.8B,raw,,1.63
+MiniCPM5-1B,MiniCPM5-1B,MiniCPM,1,OpenBMB/MiniCPM5-1B,raw,,2.09
+MiniCPM5-2B,MiniCPM5-2B,MiniCPM,2,OpenBMB/MiniCPM5-2B,raw,,4.75
+Qwen3.5-2B,Qwen3.5-2B,Qwen,2,Qwen/Qwen3.5-2B,raw,,4.18
+gemma-4-E2B-it,Gemma-4-E2B,Gemma,2,google/gemma-4-E2B-it,chat,gemma4 / gemma4,9.86
+granite-4.2-3b,Granite-4.2-3B,Granite,3,ibm-granite/granite-4.2-3b,raw,,6.85
+Qwen3.5-4B,Qwen3.5-4B,Qwen,4,Qwen/Qwen3.5-4B,raw,,8.56
+gemma-4-E4B-it,Gemma-4-E4B,Gemma,4,google/gemma-4-E4B-it,chat,gemma4 / gemma4,15.2
+granite-4.2-8b,Granite-4.2-8B,Granite,8,ibm-granite/granite-4.2-8b,raw,,16.42
+Qwen3.5-9B,Qwen3.5-9B,Qwen,9,Qwen/Qwen3.5-9B,raw,,17.57
+gemma-4-12B-it,Gemma-4-12B,Gemma,12,google/gemma-4-12B-it,chat,gemma4 / gemma4,22.83
+ERNIE-4.5-21B-A3B-Thinking,ERNIE-4.5-21B-A3B,ERNIE,21,baidu/ERNIE-4.5-21B-A3B-Thinking,chat,ernie45 / ernie45,40.74
+Qwen3.5-27B,Qwen3.5-27B,Qwen,27,Qwen/Qwen3.5-27B,raw,,51.01
+GLM-4.7-Flash,GLM-4.7-Flash,GLM,30,ZhipuAI/GLM-4.7-Flash,chat,glm47 / glm45,55.83
+granite-4.2-30b,Granite-4.2-30B,Granite,30,ibm-granite/granite-4.2-30b,raw,,54.58
+gemma-4-31B-it,Gemma-4-31B,Gemma,31,google/gemma-4-31B-it,chat,gemma4 / gemma4,58.99
